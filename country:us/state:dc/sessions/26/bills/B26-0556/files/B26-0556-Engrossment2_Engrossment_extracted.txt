@@ -1,0 +1,139 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+A BILL
+26-556
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+_________________________
+1 To require the Mayor to establish 5-year targets for housing production and affordable housing
+2 and track progress towards housing targets on a quarterly basis; and to establish
+3 procedures for analysis and remedy for any Planning Area that does not meet a housing
+4 target.
+5
+6 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+7 act may be cited as the “Fair Share Housing Targets Act of 2026.”.
+8 Sec. 2. Definitions.
+9 For the purposes of this act, the term:
+10 (1) "Affordable housing" means income- and rent-restricted housing for
+11 households earning less than 80 percent of the area median income, as that term is defined in
+12 Section 2(1) of the Housing Production Trust Fund Act of 1988, effective March 16, 1989 (D.C.
+13 Law 7-202; D.C. Official Code § 42-2801(1)).
+14 (2) "Housing target" means a housing production target or affordable housing
+15 target established pursuant to paragraphs (B) and (C) of section 3(a)(1).
+16 (3) "Planning area" means:
+1
+
+ENGROSSED ORIGINAL
+17 (A) A geographic area defined in the Comprehensive Plan for the National
+18 Capital, as established by the Comprehensive Plan Amendment Act of 2020 (D.C. Law 24-0020;
+19 68 DCR 10052); or
+20 (B) A geographic area defined by a future Comprehensive Plan approved
+21 pursuant to the District of Columbia Comprehensive Plan Act of 1984 (D.C. Law 5-76; D.C.
+22 Official Code § 1-306.01 et seq.).
+23 (4) "Target date" means the date 5 years from the effective date of a housing
+24 target established pursuant to section 3.
+25 Sec. 3. Housing production and affordable housing targets.
+26 (a) No later than 180 days from the effective date of this section, and every 5 years
+27 thereafter, the Mayor shall publish and transmit to Council housing targets for each planning area
+28 of the District, which shall include:
+29 (1) A housing production target encompassing all new housing units produced;
+30 (2) An affordable housing target, which shall include both newly produced
+31 affordable housing and conversions from market rate units to affordable housing units;
+32 (3) The effective start date of the targets, which shall be within the same calendar
+33 year as the date of transmittal to Council; and
+34 (4) The methodology that shall be used to track and enumerate units that shall
+35 count towards the fulfillment of each of the housing targets.
+2
+
+ENGROSSED ORIGINAL
+36 (A) The addition of new affordable housing covenants on existing units
+37 may be counted towards fulfillment of the affordable housing target as established in subsection
+38 (a)(1) but shall not be counted towards fulfillment of the housing production target as established
+39 in subsection (a)(2).
+40 (B) Subsidy or other support provided to preserve an existing affordable
+41 housing unit shall not be counted towards fulfillment of the affordable housing target as
+42 established in subsection (a)(2).
+43 (b)(1) A housing production target established pursuant to subsection (a)(1) shall include
+44 goals for the production of units with a specific bedroom count.
+45 (2) An affordable housing target established pursuant to subsection (a)(2) shall
+46 include goals for the delivery of affordable housing units at specific affordability levels.
+47 (3) Goals established pursuant to this subsection shall be considered subordinate
+48 to the targets established pursuant to subsection (a). Failure to meet goals in a planning area to
+49 established pursuant to this subsection shall not be used as a basis for requiring analysis and
+50 remedy procedures set forth in section 4, provided that targets are otherwise met in the planning
+51 area established pursuant to subsection (a).
+52 (c) The Mayor shall maintain a publicly accessible dashboard to track progress towards
+53 the fulfillment of housing targets established under this section, which shall be updated no less
+54 than once per quarter and shall:
+3
+
+ENGROSSED ORIGINAL
+55 (1) Provide information about the affordability level and number of bedrooms of
+56 each unit in each planning area; and
+57 (2) Distinguish between affordable housing created as a result of new construction
+58 and new affordable housing created through subsidy or the establishment of a covenant on an
+59 existing unit.
+60 Sec. 4. Fair share analysis and remedy.
+61 (a) This section shall apply to any planning area which:
+62 (1) Housing targets are not met by the corresponding target date, as determined by
+63 the methodology established pursuant to section 3(a)(4); or
+64 (2) As of January 1, 2026, targets were not met established under Mayor's Order
+65 2019-036 and Figure 6 or Appendix 2 of the "Housing Equity Report: Creating Goals for Areas
+66 of Our City", published October 2019.
+67 (b)(1) For each planning area subject to this section, the Mayor shall, within 120 days
+68 after the target date, select the Office of the Attorney General or a qualified third-party evaluator
+69 (“evaluator”) to analyze and remedy impediments to housing production and housing
+70 affordability in the planning area.
+71 (2) The evaluator shall transmit to the Council and the Mayor a report on
+72 impediments that contributed to the planning area's failure to meet housing production or
+73 affordable housing targets, and proposed remedies.
+4
+
+ENGROSSED ORIGINAL
+74 (3) In order to address impediments to housing production and affordable
+75 housing, and advance proposed remedies outlined pursuant to paragraph (2), the evaluator may,
+76 on behalf of the District:
+77 (A) Petition the Zoning Commission for amendments within or related to
+78 the planning area, pursuant to Chapters 4, 5, and 13 of Subtitle X of Title 11 of the District of
+79 Columbia Municipal Regulations;
+80 (B) Submit filings to the Historic Preservation Review Board pursuant to
+81 10 DCMR § C221; or
+82 (C) Testify, provide comment, or otherwise engage in proceedings before
+83 the Zoning Commission, the Board of Zoning Adjustment, the Historic Preservation Review
+84 Board, or the Council. The evaluator shall be granted party status in such proceedings as
+85 applicable, provided that the evaluator’s engagement is related to analysis and remedies provided
+86 pursuant to paragraph (2).
+87 (4) Authorities assigned to an evaluator under paragraph (3) shall be in effect
+88 from the date the report required by subsection (b)(2) is transmitted to the Council and shall end
+89 on the target date of the subsequent housing targets established pursuant to section 3.
+90
+91 Sec. 5. Applicability.
+92 (a) Section 4 of this act shall apply upon the date of inclusion of its fiscal effect in
+5
+
+ENGROSSED ORIGINAL
+93 an approved budget and financial plan.
+94 (b) The Chief Financial Officer shall certify the date of the inclusion of the fiscal
+95 effect in an approved budget and financial plan and provide notice to the Budget Director of the
+96 Council of the certification.
+97 (c)(1) The Budget Director shall cause the notice of the certification to be
+98 published in the District of Columbia Register.
+99 (2) The date of publication of the notice of the certification shall not affect
+100 the applicability of this act.
+101 Sec. 6. Fiscal impact statement.
+102 The Council adopts the fiscal impact statement in the committee report as the fiscal
+103 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+104 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+105 Sec. 7. Effective date.
+106 This act shall take effect after approval by the Mayor (or in the event of veto by the
+107 Mayor, action by the Council to override the veto), a 30-day period of congressional review as
+108 provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+109 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)), and publication in the District of
+110 Columbia Register.
+6

@@ -1,0 +1,533 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-625
+4
+5
+6 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+7
+8 __________________
+9
+10
+11 To amend the District of Columbia Comprehensive Plan Act of 1984, including by updating the
+12 Future Land Use Map, to provide for a sales tax exemption for certain major
+13 championship sporting event tickets, to establish sign regulations for the RFK campus,
+14 and to amend Title 25 of the District of Columbia Official Code to define the Football
+15 Stadium, authorize the issuance of retailer’s licenses, class Arena C/X, for the Football
+16 Stadium, authorize the Mayor to establish the annual fee for such licenses, and extend
+17 certain alcoholic beverage licensing and beverage-container provisions applicable to the
+18 DC Arena and Soccer Stadium to the Football Stadium.
+19
+20 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+21 act may be cited as the “RFK Campus Planning Amendment Act of 2026”.
+22 Sec. 2. (a) Notwithstanding any other provision of law, and pursuant to section 423 of the
+23 District of Columbia Home Rule Act, approved December 24, 1973 (87 Stat. 803; D.C. Official
+24 Code § 1-204.23), the District of Columbia Comprehensive Plan Act of 1984, effective April 10,
+25 1984 (D.C. Law 5-76; D.C. Official Code § 1-306.01 et seq.), is amended as follows:
+26 (1) Chapter 15 (10A DCMR § 1500.1 et seq.) is amended as follows:
+27 (A) Existing subsections 1513.12 and 1513.13 are redesignated as
+28 subsections 1513.13 and 1513.14, respectively.
+29 (B) A new subsection 1513.12 is added to read as follows:
+1
+
+ENGROSSED ORIGINAL
+30 “1513.12 Policy CH-2.4.7: RFK Stadium Area Parking Structures
+31 “Preserve sufficient planning and site flexibility, including in the vicinity of the
+32 intersection of Oklahoma Avenue and Benning Road NE and through utility design and
+33 construction for the RFK Campus, so as not to preclude any potential connections to or extension
+34 of WMATA’s Metrorail regional transit network serving the RFK Campus as well as high-
+35 density Activity Centers in the Northeast neighborhoods of the District. Ensure that structured
+36 parking facilities within the RFK Stadium redevelopment area are designed at heights and scales
+37 appropriate to their surrounding land uses, with particular attention paid to ensuring that the
+38 above-grade height and massing of parking structures in areas designated for medium-density
+39 development on the Future Land Use Map reflect the intended scale and intensity of those
+40 designations. Prioritize reducing the above-grade height and visual impact of parking structures
+41 through below-grade parking, alternative configurations, or other design measures. Encourage
+42 ground-level activation of structured parking facilities through small-scale, flexible retail,
+43 community-serving uses, public art, and other pedestrian-oriented features, where appropriate to
+44 the surrounding streetscape.”.
+45 (2) The District of Columbia Future Land Use Map, enacted as part of the
+46 Comprehensive Plan Amendment Act of 2021, effective August 21, 2021 (D.C. Law 24-20; 68
+47 DCR 6918), and approved pursuant to the Comprehensive Plan Future Land Use Map and
+48 Generalized Policy Map Approval Resolution of 2021, effective August 21, 2021 (Res. 24-292,
+49 71 DCMR 14534), is amended by incorporating the changes depicted in the Proposed Future
+2
+
+ENGROSSED ORIGINAL
+50 Land Use Map for the Robert F. Kennedy Campus submitted by the Mayor to the Council on
+51 August 21, 2026 (RC 26-436), amended as follows:
+52 (A)(i) The area bounded as described in sub-subparagraph
+53 (ii) of this subparagraph is changed from High Density Commercial and High Density
+54 Residential to Medium Density Commercial, Medium Density Residential, and Local Public
+55 Facilities.
+56 (ii) The area referenced in sub-subparagraph (i) of
+57 this subparagraph is the area starting at the intersection of Benning Road, NE, and Oklahoma
+58 Avenue NE; thence in a southwesterly direction along said Oklahoma Avenue, NE, to its
+59 intersection with E Street, NE; thence continuing in a southwesterly direction along a line
+60 projected from said alignment of Oklahoma Avenue, NE, to its intersection with C Street, NE;
+61 thence in a southeasterly direction along said C Street, NE, to its intersection with the
+62 Washington Metropolitan Area Transit Authority Metrorail track alignment; thence in a
+63 northeasterly direction along said track alignment to its intersection with Benning Road, NE,
+64 thence in a westerly direction along said Benning Road, NE, to the point of beginning at its
+65 intersection with Oklahoma Avenue, NE.
+66 (A)(i) The area bounded as described in sub-subparagraph (ii) of
+67 this subparagraph is changed from High Density Commercial and High Density Residential to
+68 Parks, Recreation, and Open Space.
+3
+
+ENGROSSED ORIGINAL
+69 (ii) The area referenced in sub-subparagraph (i) of this
+70 subparagraph is the area starting at the intersection of Benning Road, NE, and the Washington
+71 Metropolitan Area Transit Authority Metrorail track alignment; thence in a southwesterly
+72 direction along said track alignment to the its intersection with C Street, NE; thence in a
+73 southeasterly direction along said C Street, NE, becoming East Capitol Street to its intersection
+74 with the western shoreline of Kingman Lake and the Anacostia River; thence in a northerly
+75 direction along said shoreline to its intersection with Benning Road, NE, thence in a westerly
+76 direction along said Benning Road, NE, to the point of beginning at its intersection with
+77 Washington Metropolitan Area Transit Authority Metrorail track alignment.
+78 (b) No District Element of the Comprehensive Plan for the National Capital shall apply
+79 until it has been reviewed by the National Capital Planning Commission as provided in section
+80 2(a) of the National Capital Planning Act of 1952, approved June 6, 1924 (43 Stat. 463; D.C.
+81 Official Code § 2-1002(a)), and section 423 of the District of Columbia Home Rule Act,
+82 approved December 24, 1973 (87 Stat. 792; D.C. Official Code § 1-204.23).
+83 Sec. 3. The Robert F. Kennedy Campus Redevelopment Amendment Act of 2025,
+84 effective November 21, 2025 (D.C. Law 26-54; D.C. Official Code § 10-1605.01 et. seq.), is
+85 amended as follows:
+86 (a) Section 4 (D.C. Official Code § 10-1605.03) is amended as follows:
+87 (1) A new subsection (g) is added to read as follows:
+4
+
+ENGROSSED ORIGINAL
+88 “(g) Notwithstanding the provisions of section 1 of An Act regulating the retent on
+89 contracts with the District of Columbia, approved March 31, 1906 (34 Stat. 94; D.C. Official
+90 Code § 2-203.01), on construction contracts for the Stadium and the Parking Facilities, there
+91 shall be withheld, until 50% of the work paid from proceeds of bonds issued pursuant to section
+92 12(a) or section 16(a), respectively, has been completed, a retainage of 10% of the hard costs for
+93 such work completed, as a guaranty fund that the terms of such contracts shall be strictly and
+94 faithfully performed; provided, that:
+95 “(1) Upon completion of 50% of such work required under a construction contract
+96 for the Stadium or the Parking Facilities and payment therefor, the Developer may authorize
+97 subsequent payments to be made under such contract without further retainage withheld from
+98 such subsequent payments, or with retainage of less than 10% of the hard costs for such work
+99 completed;
+100 “(2) The Developer may authorize payments for general conditions costs,
+101 insurance costs, purchase orders, or contractors’ fees without retainage withheld from such
+102 payments; and
+103 “(3) The Developer may authorize release to the contractor of up to 100% of any
+104 retainage attributable to a subcontractor if the following conditions are met:
+105 “(A) The work performed by such subcontractor comprises a line item
+106 separate from the work performed by any prime contractor or other subcontractor;
+107 “(B) Such subcontractor has completed all such work; and
+5
+
+ENGROSSED ORIGINAL
+108 “(C) The Developer has delivered to the District all lien waivers and other
+109 documentation required of such subcontractor.”.
+110 (b) Section 15(a)(3) (D.C. Official Code § 10-1605.14(a)(3)) is amended as follows:
+111 (1) Subparagraph (A) is amended to read as follows:
+112 “(A) Financial information, including data from the design development
+113 period, that details hard and soft costs, including:
+114 “(i) Initial expected budgets;
+115 “(ii) Budget during the reporting period;
+116 “(iii) Any subsequent revised budgets;
+117 “(iv) Expenditures detailed by amount expended in each month of
+118 the reporting period;
+119 “(v) Total project expenditures to date; and
+120 “(vi) Any material change to the project or project costs;”.
+121 (2) Subparagraph (B) is amended by striking the semicolon and inserting the
+122 phrase “that shall be updated at each reporting period and include information on progress made
+123 during the reporting period, and any material changes, delays, or known risks to timely
+124 completion of the project; and” in its place.
+125 (3) A new subparagraph (C) is added to read as follows:
+126 “(C) A schedule detailing material procurements made during the
+127 reporting period, and anticipated for the reporting period that follows, including the status of
+6
+
+ENGROSSED ORIGINAL
+128 such material procurements and any material changes to those procurements from the prior
+129 report;”.
+130 (c) Section 19 (D.C. Official Cde § 50-921.29) is amended as follows:
+131 “(1) Subsection (c)(1) is amended to read as follows:
+132 “(c)(1) Money in the Transportation Improvement Fund shall be used to support public-
+133 transit related improvements for the RFK Campus, including Metrorail and Metrobus, related
+134 infrastructure, Metrorail stations and roadways, and investments to improve transportation access
+135 related to bicycle or pedestrian connections to the RFK Campus. Any roadway improvements
+136 shall be directly related to an improvement to public transit, bicycle, and pedestrian access to the
+137 RFK Campus.”.
+138 Sec. 4. Section 47-2002.08 of the District of Columbia Official Code is amended by
+139 adding a new subsection (e) to read as follows:
+140 “(e) Limited Ticket Tax Exemption. No tax shall apply to the sale of tickets to any event
+141 held at the Stadium that constitutes:
+142 (1) The championship game of the National Football League commonly known as
+143 the “Super Bowl” and any successor contest for which the National Football League designates
+144 the championship game;
+145 (2) NCAA Division I Men’s Basketball Tournament games or the NCAA
+146 Division I Women’s Basketball Tournament games; or
+147 (3) Men’s or women’s FIFA World Cup soccer matches.”.
+7
+
+ENGROSSED ORIGINAL
+148 Sec. 5. Appendix N of Title 12-A of the District of Columbia Municipal Regulations (12-
+149 A DCMR § N101 et seq.) is amended by adding a new subsection N101.21 to read as follows:
+150 “N101.21 Robert F. Kennedy (“RFK”) Campus Signage.
+151 “N101.21.1 RFK Stadium Naming Rights Signage. No more than eight (8) RFK Stadium
+152 Naming Rights Signs shall be permitted on the RFK Stadium, subject only to the requirements of
+153 this subsection.
+154 “N101.21.1.1 Signage on RFK Stadium Dome.
+155 “(a) One (1) RFK Stadium Naming Rights Sign, measuring no more than 50 feet in
+156 height and 522 feet in width shall be permitted on the exterior of the dome of the RFK Stadium
+157 above 130 feet in height measured from the RFK Stadium’s building height measuring point,
+158 facing north.
+159 “(b) One (1) RFK Stadium Naming Rights Sign, measuring no more than 50 feet in
+160 height and 522 feet in width shall be permitted on the exterior of the dome of the RFK Stadium
+161 above 130 feet in height measured from the RFK Stadium’s building height measuring point,
+162 facing south.
+163 “(c) One (1) RFK Stadium Naming Rights Sign, measuring no more than 30 feet in
+164 height and 300 feet in width shall be permitted on the exterior of the dome of the RFK Stadium,
+165 facing east.
+8
+
+ENGROSSED ORIGINAL
+166 “(d) One (1) RFK Stadium Naming Rights Sign, measuring no more than 30 feet in
+167 height and 300 feet in width shall be permitted on the exterior of the dome of the RFK Stadium,
+168 facing west.
+169 “N101.21.1.2 Signage on RFK Stadium Vertical Facades.
+170 “(a) One (1) RFK Stadium Naming Rights Sign, measuring no more than 14 feet in
+171 height and 260 feet in width shall be permitted on the RFK Stadium’s north-facing facade below
+172 130 feet in height measured from the RFK Stadium’s building height measuring point.
+173 “(b) One (1) RFK Stadium Naming Rights Sign, measuring no more than 14 feet in
+174 height and 260 feet in width shall be permitted on the RFK Stadium’s south-facing façade below
+175 130 feet in height measured from the RFK Stadium’s building height measuring point.
+176 “(c) One (1) RFK Stadium Naming Rights Sign, measuring no more than 25 feet in
+177 height and 120 feet in width shall be permitted on the RFK Stadium’s east-facing façade below
+178 130 feet in height measured from the RFK Stadium’s building height measuring point.
+179 “(d) One (1) RFK Stadium Naming Rights Sign, measuring no more than 25 feet in
+180 height and 120 feet in width shall be permitted on the RFK Stadium’s west-facing façade below
+181 130 feet in height measured from the RFK Stadium’s building height measuring point.
+182 “N101.21.2. RFK Stadium Property Signage.
+183 “RFK Stadium Property Signs, which may include naming rights signs in addition to the
+184 RFK Stadium Naming Rights Signs authorized by N101.21.1, shall be permitted in the RFK
+185 Stadium Property, subject only to the requirements of this subsection.
+9
+
+ENGROSSED ORIGINAL
+186 “N101.21.2.1 RFK Stadium Property Signage Permitted.
+187 “The code official is authorized to approve RFK Stadium Property Signage Permits
+188 within the RFK Stadium Property for the erection, installation, hanging, mounting, placement,
+189 painting, or display of outdoor signs, graphics, visuals, static displays, and digital screens. Such
+190 RFK Stadium Property Signage Permits may be affixed to buildings or structures or affixed to
+191 the ground as set forth in this section N101.21.2. There shall be no limit on the number of RFK
+192 Stadium Property Signs permitted.
+193 “N101.21.2.2 RFK Stadium Property Signage Affixed to Buildings and Structures.
+194 “The code official is authorized to approve RFK Stadium Property Signage Permits
+195 affixed to any building or structure, including on the RFK Stadium in addition to the RFK
+196 Stadium Naming Rights Signs authorized by N101.21.1. Other than an RFK Stadium Naming
+197 Rights Sign, the maximum size of an RFK Stadium Property Sign affixed to any building or
+198 structure, including the RFK Stadium, shall not exceed a maximum area of 300 square feet.
+199 “N101.21.2.3 RFK Stadium Property Signage Affixed to the Ground.
+200 “The code official is authorized to approve RFK Stadium Property Signage Permits for
+201 any free-standing sign or other fixture serving as a sign affixed to the ground, which shall not
+202 include fixtures intended for site activation. The maximum size of an RFK Stadium Property
+203 Sign affixed to the ground shall not exceed 12 feet in height and 142 feet in width for horizontal
+204 signs, or 45 feet in height and 12 feet in width for vertical signs.
+205 “N101.21.2.4 RFK Stadium Property Signage Luminance.
+10
+
+ENGROSSED ORIGINAL
+206 “No RFK Stadium Property Sign shall exceed a maximum luminance of:
+207 “(a) 500 nits between sunset and sunrise; and
+208 “(b) 7,000 nits between sunrise and sunset.
+209 “N101.21.2.5 RFK Stadium Property Signage Intensity and Brilliance.
+210 “No RFK Stadium Property Sign shall have such intensity or brilliance that it creates an
+211 unreasonable risk for vehicular traffic safety as determined by the Director of the District
+212 Department of Transportation (“DDOT”).
+213 “N101.21.2.6 RFK Stadium Property Signage Sound.
+214 “No RFK Stadium Property Sign Permit may authorize audio or sound other than de
+215 minimis sound caused by the operation of the sign. Any audio or sound produced by an RFK
+216 Stadium Property Sign that is associated with the operation of or activity within the RFK
+217 Campus is not regulated by this Appendix N.
+218 “N101.21.2.7 RFK Stadium Property Signage Full-Motion Video.
+219 “Digital signs within the RFK Stadium Property are permitted to have full-motion video
+220 capabilities with no limit on the minimum or maximum refresh rates, subject to the other
+221 limitations set forth herein.
+222 “N101.21.2.8 Flexibility on Character of Advertisement on RFK Stadium Property
+223 Signage.
+11
+
+ENGROSSED ORIGINAL
+224 “RFK Stadium Property Signage may advertise businesses located on or off the RFK
+225 Stadium Property, including the goods and services sold at such businesses, as well as the
+226 businesses of partners and/or sponsors.
+227 “N101.21.3 RFK Campus Entertainment Area Signage.
+228 “RFK Campus Entertainment Area Signs shall be permitted in the RFK Campus
+229 Entertainment Area, subject only to the requirements of this subsection.
+230 “N101.21.3.1 RFK Campus Entertainment Area Signage Permitted.
+231 “The code official is authorized to approve RFK Campus Entertainment Area Signage
+232 Permits within the RFK Campus Entertainment Area for the erection, installation, hanging,
+233 mounting, placement, painting, or display of outdoor signs, graphics, visuals, static displays, and
+234 digital screens. Such RFK Campus Entertainment Area Signage Permits may be affixed to
+235 buildings or structures or affixed to the ground as set forth in this section N101.21.3. Except as
+236 otherwise limited below, there shall be no limit on the number of RFK Campus Entertainment
+237 Area Signs permitted.
+238 “N101.21.3.2 Naming Rights for Parking Facilities in the RFK Campus Entertainment
+239 Area.
+240 “No more than three (3) RFK Campus Entertainment Area Naming Rights Sign Permits,
+241 for signs measuring no more than 20 feet in height and 35 feet in width each, shall be allowed on
+242 each of the Parking Facilities buildings.
+12
+
+ENGROSSED ORIGINAL
+243 “N101.21.3.3 RFK Campus Entertainment Area Signage Affixed to Buildings and
+244 Structures.
+245 “The code official is authorized to approve RFK Campus Entertainment Area Signage
+246 Permits affixed to any building or structure, including on the Parking Facilities in addition to the
+247 RFK Campus Entertainment Area Naming Rights Sign Permits authorized by N101.21.3.2.
+248 Other than an RFK Campus Entertainment Area Naming Rights Sign, the maximum size of an
+249 RFK Campus Entertainment Area sign affixed to any building or structure, including on the
+250 Parking Facilities, shall not exceed a maximum area of 1,200 square feet, and the sign shall not
+251 have a width or height exceeding a maximum of 52 feet. The aggregate maximum allowable
+252 RFK Campus Entertainment Area Sign area shall not exceed 20% of a building wall or surface,
+253 not including the area of a RFK Campus Entertainment Area Naming Rights Sign.
+254 “N101.21.3.4 RFK Campus Entertainment Area Signage Affixed to the Ground.
+255 “The code official is authorized to approve RFK Campus Entertainment Area Signage
+256 Permits for any free-standing sign or other fixture serving as a sign affixed to the ground, which
+257 shall not include fixtures intended for site activation. The maximum size of an RFK Campus
+258 Entertainment Area Sign affixed to the ground shall not exceed 12 feet in height and 142 feet in
+259 width for horizontal signs, or 45 feet in height and 12 feet in width for vertical signs.
+260 “N101.21.3.5 RFK Campus Entertainment Area Signage Luminance.
+261 “An RFK Campus Entertainment Area Sign shall not exceed a maximum luminance of:
+262 “(a) 500 nits between sunset and sunrise; and
+13
+
+ENGROSSED ORIGINAL
+263 “(b) 7,000 nits between sunrise and sunset.
+264 “N101.21.3.6 RFK Campus Entertainment Area Signage Intensity and Brilliance.
+265 “No RFK Campus Entertainment Area Sign shall have such intensity or brilliance that it
+266 creates an unreasonable risk for vehicular traffic safety as determined by the Director of DDOT.
+267 “N101.21.3.7 RFK Campus Entertainment Area Signage Sound.
+268 “No RFK Campus Entertainment Area Sign Permit may authorize audio or sound other
+269 than de minimis sound caused by the operation of the sign. Any audio or sound produced by an
+270 RFK Campus Entertainment Area Sign that is associated with the operation of or activity within
+271 the RFK Campus is not regulated by this Appendix N.
+272 “N101.21.3.8 RFK Campus Entertainment Area Signage Full-Motion Video.
+273 “Digital signs within the RFK Campus Entertainment Area are permitted to have full-
+274 motion video capabilities with no limit on the minimum or maximum refresh rates, subject to the
+275 other limitations set forth herein.
+276 “N101.21.3.9 Flexibility on Character of Advertisement on RFK Campus Entertainment
+277 Area Signage.
+278 “RFK Campus Entertainment Area Signage may advertise businesses located on or off
+279 the RFK Campus Entertainment Area, including the goods and services sold at such businesses,
+280 as well as the businesses of partners and/or sponsors.
+281 “N101.21.4 Wayfinding.
+14
+
+ENGROSSED ORIGINAL
+282 “The code official is authorized to approve permits for directional wayfinding signage
+283 within the RFK Stadium Property and the RFK Campus Entertainment Area subject only to the
+284 requirements of this subsection. The maximum size of a wayfinding sign within the RFK
+285 Stadium Property and the RFK Campus Entertainment Area shall not exceed a maximum area of
+286 240 square feet, a maximum width of eight feet, or a maximum height of 30 feet. There shall be
+287 no limit on the number of wayfinding signs within the RFK Stadium Property or the RFK
+288 Campus Entertainment Area. Wayfinding signage may be in the form of a static display or digital
+289 screen. Wayfinding signs in public space shall be subject to approval by DDOT.
+290 “N101.21.5 Temporary Decorations and Banners.
+291 “N101.21.5.1 Temporary decorations and banners for buildings.
+292 “The code official is authorized to approve permits for temporary decorations or banners
+293 on the exterior of buildings or on legal projections from buildings within the RFK Stadium
+294 Property and the RFK Campus Entertainment Area that may depict the spirit of an event, holiday
+295 period, or similar occasion. Temporary decorations are permitted to include greetings, symbols,
+296 pictures, partnership/sponsorship graphics, and other markings consistent with the depicted
+297 event, holiday period or occasion and may be in the form of a static display or digital screen.
+298 Any structures, framework, and fastenings shall be subject to the requirements of this Appendix
+299 N. Authority is not granted in this section to approve applications for decorations on, over, along,
+300 or across any street or highway, except as provided for in section N101.21.5.2. Permits for
+301 temporary decorations shall be issued for periods not exceeding six (6) months.
+15
+
+ENGROSSED ORIGINAL
+302 “N101.21.5.2 Temporary decorations and banners for streets.
+303 “Temporary street decorations or banners shall not be installed on, over, along, or across
+304 any street or highway within the RFK Stadium Property or the RFK Campus Entertainment Area
+305 without approval from DDOT. Temporary street decorations or banners may be either (i) related
+306 to an event, holiday period, or similar occasion and (ii) may feature a partnership/sponsorship
+307 graphic. Temporary street decorations or banners may be in the form of a static display or digital
+308 screen. Permits for temporary street decorations shall be issued for periods not exceeding six (6)
+309 months.
+310 “N101.21.6 Signs on Public Space.
+311 “No structure used as a sign of any sort shall be built, placed, erected, hung, maintained,
+312 or left in public space unless approved by DDOT.
+313 “N101.21.7 Permits for Electrical Signs.
+314 “Any sign on or in which lighting of any type is to be used, or which will be illuminated
+315 by artificial means, or which will contain other electrical features, shall be designed in
+316 accordance with Chapter 27 of Title 12-A of the District of Columbia Municipal Regulations
+317 (12-A DCMR § 2702.1.7.) and require the issuance of a separate electrical installation permit.
+318 “N101.21.8. Permit Approvals.
+319 “The code official is authorized to issue a permit for an RFK Stadium Naming Rights
+320 Sign, an RFK Stadium Property Sign, or an RFK Campus Entertainment Area Sign in
+321 accordance with the permit application process set forth in N101.20.10 through N101.20.16,
+16
+
+ENGROSSED ORIGINAL
+322 which sections are otherwise applicable to Designated Entertainment Area signage.
+323 Notwithstanding anything to the contrary in N101.20 et seq., permits issued for an RFK Stadium
+324 Naming Rights Sign, an RFK Stadium Property Sign, or an RFK Campus Entertainment Area
+325 Sign shall authorize the construction of the sign for a period of three (3) years, within which time
+326 construction of the sign must begin. Renewal of a permit issued for an RFK Stadium Naming
+327 Rights Sign, an RFK Stadium Property Sign, or an RFK Campus Entertainment Area Sign is
+328 required only if construction of such sign has not begun within three years from issuance of the
+329 permit.
+330 “N101.21.9 Applicability.
+331 “N101.21.9.1. RFK Campus Signage shall not be subject to any provision of this
+332 Appendix N or any provisions of Titles 10 and 12 of the District of Columbia Municipal
+333 Regulations with regard to the permitting, approval, erection, placing, display, or maintenance of
+334 any types of signage or any other provision of this Appendix N that limits the maximum type,
+335 size, location, or feature of signs, other than the limitations specifically stated in or incorporated
+336 into this section N101.21.
+337 “N101.21.9.2. No signs or graphic displays of any kind within the RFK Stadium shall be
+338 subject to this Appendix N or this section N101.21, including media mesh, which may be used
+339 from time to time.
+340 “N101.21.9.3. Signage on temporary structures or within areas for site activation are not
+341 regulated by this Appendix N.
+17
+
+ENGROSSED ORIGINAL
+342 “N101.21.10 Rulemaking Authority. Notwithstanding section 10 of the Construction
+343 Codes Approval and Amendments Act of 1986, effective March 21, 1987 (D.C. Law 6-216; D.C.
+344 Official Code § 6-1409), the Director of the Department of Buildings may amend the provisions
+345 of this section N101.21 by rulemaking pursuant to section 6 of the District of Columbia
+346 Administrative Procedure Act, approved October 21, 1968 (82 Stat. 1206; D.C. Official Code §
+347 2-505). Proposed rules shall be submitted to the Council for a 45-day period of review. If the
+348 Council does not approve or disapprove the proposed rules, by resolution, within the 45-day
+349 period, the rules shall be deemed approved.
+350 “N101.21.11 Definitions. As used in this section N101.21, the following definitions
+351 apply:
+352 ““Festival Plaza Land” means Lot 803 in Square 1128.
+353 ““Plaza District Commercial Parcel” has the meaning set forth in section 3.2 of the Term
+354 Sheet.
+355 ““Parking Facilities” has the meaning set forth in section 2(16) of the RFK Act.
+356 ““RFK Act” means the Robert F. Kennedy Campus Redevelopment Act of 2025,
+357 effective November 21, 2025 (D.C. Law 26-54; D.C. Official Code § 10-1605.01 et. seq.).
+358 ““RFK Campus” means the parcels of land that are the subject of the Transfer of
+359 Jurisdiction Plat recorded in the Surveyor’s Office of the District of Columbia on February 5,
+360 2025, on page 13 of subdivision book 223, together with any public streets within or adjacent to
+361 such parcels that may be closed from time to time.
+18
+
+ENGROSSED ORIGINAL
+362 ““RFK Campus Entertainment Area” means the Stadium District, the Plaza District
+363 Commercial Parcel, the Parking Facilities, and the Riverfront District Commercial Parcel.
+364 ““RFK Stadium” means the structure defined as the “Stadium” in section 2(25) of the
+365 RFK Act.
+366 ““RFK Stadium Property” means the Stadium District Parcel and the Festival Plaza Land.
+367 ““Riverfront District Commercial Parcel” has the meaning set forth in section 3.2 of the
+368 Term Sheet.
+369 ““Stadium District” means the area of the RFK Campus shown on Exhibit A to the Term
+370 Sheet.
+371 ““Stadium District Parcel” has the meaning set forth in section 3.2 of the Term Sheet.
+372 ““Term Sheet” shall have the meaning set forth in section 2(33) of the RFK Act.”
+373 Sec. 6. Alcoholic Beverage Licensing Requirements.
+374 Title 25 of the District of Columbia Official Code is amended as follows:
+375 (a) Chapter 1 is amended as follows:
+376 (1) Section 25-101 is amended as follows:
+377 (A) Paragraph (22A) is redesignated as paragraph (22B).
+378 (B) Paragraph (22B) is redesignated as paragraph (22C).
+379 (C) A new paragraph (22A) is added to read as follows:
+380 “(22A) “Football Stadium” means the Stadium, as that term is defined in § 10-
+381 1605.01(25), including its seating bowl, field level, concourses, suites, club suites, clubs,
+19
+
+ENGROSSED ORIGINAL
+382 restaurants, and other areas located within the Stadium structure and within the controlled-access
+383 perimeter of the Stadium, as designated on a plan approved by the Board; except, that the term
+384 shall not include the Parking Facilities, as that term is defined in § 10-1605.01(16), the
+385 Sportsplex, as that term is defined in § 10-1605.01(24), or any other portion of the RFK Campus,
+386 as that term is defined in § 10-1605.01(18), located outside the Stadium or such perimeter.”.
+387 (2) Section 25-114 is amended as follows:
+388 (A) The section heading is amended by striking the phrase “at DC Arena”
+389 and inserting the phrase “at DC Arena, Soccer Stadium, and Football Stadium” in its place.
+390 (B) Subsection (a) is amended by striking the phrase “DC Arena or the
+391 Soccer Stadium” in both places that it appears and inserting the phrase “DC Arena, the Soccer
+392 Stadium, or the Football Stadium” in its place.
+393 (C) A new subsection (c-1) is added to read as follows:
+394 “(c-1)(1) Upon application by an applicant as set forth in Chapter 4, the Board shall issue
+395 one or more retailer’s licenses, class Arena C/X, to the Football Stadium operator.
+396 “(2) At the option of the Football Stadium operator, the licenses may be issued to
+397 concessionaires and tenants of the Football Stadium, as may be requested from time to time by
+398 the Football Stadium operator.
+399 “(3) Licenses may be canceled by the Board if the Football Stadium operator
+400 ceases to operate the Football Stadium; provided, that the Board shall not cancel a license under
+20
+
+ENGROSSED ORIGINAL
+401 this paragraph while an application to transfer the license under paragraph (4) of this subsection
+402 is pending.
+403 “(4) If the Football Stadium operator assigns or otherwise transfers its interest in
+404 the Football Stadium, or a successor Football Stadium operator is designated, the Board may
+405 transfer the licenses to the assignee, transferee, or successor Football Stadium operator, upon
+406 application under Chapter 4 and approval by the Board.
+407 “(5) For the purposes of this section, the term “Football Stadium operator” means
+408 the lessee of the Football Stadium under a lease entered into pursuant to § 10-1605.03(c)(1), or a
+409 person designated in writing by the lessee to operate the Football Stadium.”.
+410 (D) Subsection (d) is amended by striking the phrase “the DC Arena, the
+411 Soccer Stadium or individually” and inserting the phrase “the DC Arena, the Soccer Stadium, the
+412 Football Stadium, or individually” in its place.
+413 (E) Subsection (e) is amended by striking the phrase “DC Arena or the
+414 Soccer Stadium” both times it appears and inserting the phrase “DC Arena, the Soccer Stadium,
+415 or the Football Stadium” in its place.
+416 (F) New subsections (f), (g), and (h) are added to read as follows:
+417 “(f) A license issued pursuant to subsection (c-1) of this section shall authorize the sale,
+418 service, and consumption of alcoholic beverages only within the Football Stadium. Nothing in
+419 this section shall be construed to authorize the sale, service, or consumption of alcoholic
+21
+
+ENGROSSED ORIGINAL
+420 beverages under a retailer’s license, class Arena C/X, on any portion of the RFK Campus, as that
+421 term is defined in § 10-1605.01(18), located outside the Football Stadium.
+422 “(g) The Alcoholic Beverage and Cannabis Board may accept and process applications
+423 for a retailer’s license, class Arena C/X, for the Football Stadium before the issuance of a
+424 certificate of occupancy for the Football Stadium; provided, that no license shall be issued or
+425 become effective before the issuance of a certificate of occupancy.
+426 “(h) Nothing in this section shall be construed to limit, restrict, or supersede the authority
+427 of the Washington Convention and Sports Authority under § 10-1202.03(12).”
+428
+429 (b) Section 25-505 is amended by striking the phrase “DC Arena and the Soccer
+430 Stadium” and inserting the phrase “DC Arena, the Soccer Stadium, and the Football Stadium” in
+431 its place.
+432 (c) Section 25-1003 is amended as follows:
+433 (A) The section heading is amended by striking the phrase “DC Arena and
+434 Soccer Stadium” and inserting the phrase “DC Arena, Soccer Stadium, and Football Stadium” in
+435 its place.
+436 (B) Subsection (a) is amended by striking the phrase “DC Arena or the
+437 Soccer Stadium” and inserting the phrase “DC Arena, the Soccer Stadium, or the Football
+438 Stadium” in its place.
+439 (C) Subsection (b) is amended as follows:
+22
+
+ENGROSSED ORIGINAL
+440 (i) Strike the phrase “DC Arena or the Soccer Stadium; to” and
+441 insert the phrase “DC Arena, the Soccer Stadium, or the Football Stadium; to” in its place.
+442 (ii) Strike the phrase “DC Arena or the Soccer Stadium, by the
+443 lessee” and insert the phrase “DC Arena, the Soccer Stadium, or the Football Stadium, by the
+444 lessee” in its place.
+445 (iii) Strike the phrase “, or by the operator of the Soccer Stadium or
+446 its concessionaires and tenants.” and insert the phrase “, by the operator of the Soccer Stadium or
+447 its concessionaires and tenants, or by the Football Stadium operator, as that term is defined in §
+448 25-114(c-1)(5), or its concessionaires and tenants.” in its place.
+449 Sec. 7. Fiscal impact statement.
+450 The Council adopts the fiscal impact statement in the committee report as the fiscal
+451 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+452 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+453 Sec. 8. Effective date.
+454 This act shall take effect following approval by the Mayor (or in the event of veto by the
+455 Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+456 as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved
+457 December 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+23

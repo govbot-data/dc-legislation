@@ -1,0 +1,457 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-708
+4
+5 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+6
+7
+8
+9
+10 To amend Chapter 18 of Title 47 of the District of Columbia to implement the Finnigan method
+11 of apportionment for combined reporting.
+12
+13 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+14 act may cited as the “Combined Reporting Amendment Act of 2026”.
+15 Sec. 2. Chapter 18 of Title 47 of the District of Columbia Official Code is amended as
+16 follows:
+17 (a) The table of contents is amended by adding a new section designation to read as
+18 follows:
+19 “§ 47-1810.07a. Water’s-edge election; initiation and withdrawal.”.
+20 (b) Section 47-1801.04 is amended as follows:
+21 (1) Paragraph (7) is amended to read as follows:
+22 “(7) “Combined group” means the group of all persons that must file a combined
+23 return as required by § 47-1805.02c, including a group properly making a water’s edge election
+24 under § 47-1810.07a.”.
+1
+
+ENGROSSED ORIGINAL
+25 (2) A new paragraph (7A) is added to read as follows:
+26 “(7A) Combined return’ means a tax return required to be filed for a combined
+27 group containing the income and apportionment factors, determined under § 47-1810.05a, and
+28 other information required by the Chief Financial Officer for all members of the combined group
+29 wherever located or doing business..”.
+30 (3) Paragraph (10)(A) is amended by striking the phrase “, would be subject to the
+31 tax imposed by this chapter;” and inserting the phrase “, would be a taxpayer;” in its place.
+32 (4) Paragraph (28) is amended by striking the phrase “, approved October 22,
+33 1986 (100 Stat. 2085; 26 U.S.C. § 1 et seq.);” and inserting the phrase “approved October 22,
+34 1986 (100 Stat. 2085; 26 U.S.C. § 1 et seq.) and amendments thereto;” in its place.
+35 (5) A new paragraph (33A) is added to read as follows:
+36 “(33A) “Nexus” means the physical, economic, electronic, or virtual presence or
+37 connection between a taxpayer and the District of Columbia, whether the presence or connection
+38 is direct or indirect.”.
+39 (6) Paragraph (49)(A)(i) is amended to read as follows:
+40 “(i) Has laws or practices that prevent effective exchange of
+41 information for tax purposes with other governments regarding taxpayers benefitting from the
+42 tax regime;”.
+43 (7) Paragraph (55) is amended to read as follows:
+2
+
+ENGROSSED ORIGINAL
+44 “(55) “Unitary business” means a group of 2 or more persons related by common
+45 ownership that are sufficiently interdependent, integrated, or interrelated through their activities
+46 so as to provide synergy and mutual benefit and produce significant sharing or exchange of value
+47 among them or significant flow of value between the separate parts. The term “unitary business”
+48 shall be construed to the broadest extent permitted under the Constitution of the United States. A
+49 unitary business includes that part of the business that meets the definition set forth in this
+50 paragraph and is conducted by a taxpayer through the taxpayer’s interest in a partnership,
+51 whether the interest in that partnership is held directly or indirectly through a series of
+52 partnerships or other pass-through entities.”.
+53 (8) Paragraph (57) is amended to read as follows:
+54 “(57) “Water’s-edge combined group” is the group comprised of all entities
+55 includible in the combined report, as determined pursuant to § 47-1810.07a.”.
+56 (c) Section 47-1803.03(a) is amended as follows:
+57 (1) Paragraph (16) is repealed.
+58 (2) Paragraph (17) is amended to read as follows:
+59 “(17) Dividends from a wholly-owned subsidiary. — Notwithstanding paragraph
+60 (10) of this subsection and § 47-1810.01(a)(2), in computing the net income of a corporation,
+61 there shall be allowed a deduction for all dividends received on or after March 1, 1997, from a
+62 wholly-owned subsidiary subject to tax under Chapter 18.”.
+63 (d) Section 47-1805.02a is repealed.
+3
+
+ENGROSSED ORIGINAL
+64 (e) Section 47-1805.02b is repealed.
+65 (f) A new section 47-1805.02c is added to read as follows:
+66 “§ 47-1805.02c. Combined return required; joint and several liability.
+67 “(a)(1) For tax years beginning after December 31, 2026, except as provided in § 47-
+68 1810.07a, all persons, wherever incorporated, domiciled, organized, formed, or established, that
+69 are members of a unitary business shall file a combined return as a combined group.
+70 “(2) A return filed pursuant to paragraph (1) of this subsection must include the
+71 income and apportionment factors, determined under § 47-1810.05a, and other information
+72 required by the Chief Financial Officer for all members of the combined group wherever located
+73 or doing business.
+74 “(3)(A) The combined return must be filed under the name and federal employer
+75 identification number of the parent if the parent is a member of the combined group.
+76 “(B) If there is no parent, or if the parent is not a group member, the
+77 members of the combined group shall choose a member who the combined group reasonably
+78 expects will have the largest amount of District taxable net income on a recurring basis to file the
+79 return.
+80 “(4) The filing member must remain the same in subsequent years unless the
+81 filing member is no longer the parent or is no longer a member of the combined group.
+82 “(5) The return must be signed by a responsible officer of the filing member on
+83 behalf of the combined group members.
+4
+
+ENGROSSED ORIGINAL
+84 “(6) Members of the combined group are jointly and severally liable for the tax
+85 liability of the combined group included in the combined return.
+86 “(b)(1) The Chief Financial Officer may require that a combined return include the
+87 income and associated apportionment factors of persons that are not included pursuant to
+88 subsection (a) of this section, but that are members of a unitary business, in order to reflect
+89 proper apportionment of income of the entire unitary business. Authority to require combination
+90 under this subsection includes authority to require combination of the income and associated
+91 apportionment factors of persons that are not subject to District tax or would not be subject to
+92 District tax if doing business in the District.
+93 “(2) If the Chief Financial Officer determines that the reported income or loss of a
+94 taxpayer engaged in a unitary business with a person not included pursuant to subsection (a) of
+95 this section, or pursuant to an election under § 47-1810.07a, represents an avoidance or evasion
+96 of tax by such taxpayer, the Chief Financial Officer may, on a case by case basis, require all or
+97 part of the income and associated apportionment factors of such person be included in the
+98 taxpayer’s combined return.
+99 “(3) With respect to inclusion of associated apportionment factors pursuant to this
+100 subsection, the Chief Financial Officer may require the exclusion of one or more of the factors,
+101 the inclusion of one or more additional factors that will fairly represent the taxpayer’s business
+102 activity in the District, or the employment of any other method to effectuate a proper reflection
+5
+
+ENGROSSED ORIGINAL
+103 of the total amount of income subject to apportionment and an equitable allocation and
+104 apportionment of the taxpayer’s income.
+105 “(c) In the event of any inconsistency or conflict between any provision of Chapter 1 of
+106 Title 9 of the District of Columbia Municipal Regulations and any provision of Chapter 18 of
+107 Title 47 of the District of Columbia Official Code concerning combined reporting requirements,
+108 the provisions of Chapter 18 of Title 47 of the District of Columbia Official Code shall govern
+109 and control.
+110 “(d) The Chief Financial Officer shall adopt all regulations necessary:
+111 “(1) To implement combined reporting;
+112 “(2) To ensure that the tax liability and net income of any taxpayer, and of each
+113 entity included in a combined report, are properly reported, determined, computed, assessed,
+114 collected, and adjusted both during and after inclusion in the combined group; and
+115 “(3) To prescribe the form, manner, timing, place, and allowable extensions for all
+116 required returns and reports.”.
+117 (g) Section 47-1810.04 is repealed.
+118 (h) Section 47-1810.05 is repealed.
+119 (i) A new section 47-1810.05a is added to read as follows:
+120 “§ 47-1810.05a. Determination of the business income of the combined group.
+121 “(a) The combined group shall determine its District taxable net income as follows:
+6
+
+ENGROSSED ORIGINAL
+122 “(1) Determine the total combined group income or loss, before net operating loss
+123 deduction, as follows:
+124 “(A) Each member of the combined group determines its separate income
+125 or loss before net operating loss deduction, as follows:
+126 “(i) For a member incorporated in the United States or included in
+127 a consolidated federal corporate income tax return, the member’s income or loss is the taxable
+128 income for the member under the Internal Revenue Code of 1986, on a separate entity basis, after
+129 making appropriate adjustments under District tax provisions.
+130 “(ii) For any member not included in sub-subparagraph (i) of this
+131 subparagraph :
+132 “(I) The member’s income or loss is determined from a
+133 profit and loss statement prepared for that member on a separate entity basis in the currency in
+134 which its books of account are regularly maintained; provided, that the profit and loss statement
+135 is subject to an independent audit, adjusted to conform to the accounting principles generally
+136 accepted in the United States for the preparation of such statements, and further modified to take
+137 into account any book-tax adjustments necessary to reflect federal and District law. Income or
+138 loss so computed includes all income wherever derived and is not limited to items of United
+139 States source income or effectively connected income within the meaning of the Internal
+140 Revenue Code of 1986. Items of income, expense, gain or loss and related apportionment factors
+141 that are denominated in a foreign currency must also be translated into United States dollars on a
+7
+
+ENGROSSED ORIGINAL
+142 reasonable basis consistently applied year-to-year and entity-by-entity. Unrealized foreign
+143 currency gains and losses are not recognized. Income apportioned to the District is to be
+144 expressed in United States dollars.
+145 “(II) In lieu of the procedures set forth in sub-sub-
+146 subparagraph (I) of this sub-subparagraph, or in any case where it is necessary to fairly and
+147 consistently reflect the income or loss and apportionment factors of foreign operations included
+148 in the unitary business, the Chief Financial Officer may provide for other procedures to
+149 reasonably approximate the income or loss and apportionment factors of members with foreign
+150 operations.
+151 “(B)(i) Unless otherwise provided by this chapter, or by regulation,
+152 income or loss of members as determined pursuant to subparagraph (A) of this paragraph
+153 combined, eliminating items of income, expense, gain, and loss from transactions between
+154 members of the combined group, applying the consolidated filing rules under Internal Revenue
+155 Code of 1986 and agency regulations as if the combined group was a consolidated filing group.
+156 “(ii) Dividends paid by one member of the combined group to
+157 another member within the combined group are excluded from that member’s income to the
+158 extent those dividends are paid out of the earnings and profits of the unitary business included in
+159 the combined report in the current or an earlier year.
+160 “(iii) A charitable expense incurred by a member of a combined
+161 group, to the extent allowable as a deduction pursuant to section 170 of the Internal Revenue
+8
+
+ENGROSSED ORIGINAL
+162 Code of 1986, is subtracted first from the apportionable income of the combined group subject to
+163 the income limitations of that section applied to the entire apportionable income of the group,
+164 and any excess may be carried over as provided in section 170, subject to limitations in that
+165 section.
+166 (2) Determine combined group ordinary apportionable income or loss by
+167 eliminating from the amount determined pursuant to paragraph (1) of this subsection:
+168 “(A) The amount of any net capital gain resulting from application of
+169 Subchapter P of the Internal Revenue Code of 1986, Treatment of capital gains and losses; and
+170 “(B) Any other income or loss, or item of income, expense, gain or loss,
+171 that is nonapportionable.
+172 “(3) Determine the District’s share of combined group ordinary apportionable
+173 income or loss by multiplying the amount determined under paragraph (2) of this subsection by
+174 the combined group apportionment factor determined under subsection (b) of this section.
+175 “(4) Determine the combined group District’s net capital gain or loss from the
+176 application of Subchapter P of the Internal Revenue Code of 1986, and the amount of any
+177 District’s net capital loss carryover, as follows:
+178 “(A) Each separate item of capital gain or loss for the combined group is
+179 determined following Subchapter P of the Internal Revenue Code of 1986.
+180 “(B) Each separate item of apportionable capital gain or loss is then
+181 apportioned using the combined group’s apportionment factor determined under subsection (b)
+9
+
+ENGROSSED ORIGINAL
+182 of this section, and each separate item of nonapportionable capital gain or loss is allocated under
+183 § 47-1810.02.
+184 “(C) The capital gains or losses allocated or apportioned to the District are
+185 then netted consistent with the provisions of Subchapter P of the Internal Revenue Code of 1986.
+186 “(D) If the amount determined in subparagraph (C) of this paragraph is a
+187 net capital gain, that gain is included in combined group taxable net income or loss before net
+188 operating loss deduction as computed under paragraph (6) of this subsection.
+189 “(E) If the amount determined pursuant to subparagraph (C) of this
+190 paragraph is a net capital loss, that loss may not be deducted from other income but may be
+191 carried over by the combined group and used to offset combined group capital gains, but only to
+192 the extent that the amount or use of such capital loss carryover is not subject to limitations under
+193 any provision of the Internal Revenue Code of 1986 or applicable federal regulations, or would
+194 not be subject to such limitations applied as if the combined group were the consolidated group.
+195 “(F) If the combined group capital loss carryover must be attributed to
+196 particular members of the group for purposes of determining limitations applicable to the amount
+197 or use of the capital loss under subparagraph (E) of this paragraph, then this will be done by
+198 multiplying the combined group net capital loss generated for any applicable year by a fraction,
+199 the numerator of which is the separate entity net capital loss of the member for that year, if any,
+200 and the denominator of which is the total separate entity net capital losses for all the members of
+10
+
+ENGROSSED ORIGINAL
+201 the combined group that had net capital losses for that year. A member’s separate entity net
+202 capital loss carryover will be determined as follows:
+203 “(i) For each year in which the combined group recognized a net
+204 capital loss, multiply the combined group net apportionable gains and losses by the member’s
+205 separate entity apportionment factor determined under subsection (b) of this section, netting the
+206 resulting apportioned gains and losses as pursuant to this section, then adding any
+207 nonapportionable gains and subtracting any losses allocated to the District that were generated
+208 by that member.
+209 “(ii) In no case may members of the combined group be attributed
+210 total capital losses under this paragraph in excess of the combined group net capital loss properly
+211 reported to the District in the tax year.
+212 “(iii) In computing the net capital loss carryover for the member of
+213 the combined group, the separate entity capital losses for all members computed under this
+214 paragraph will be deemed to be used to offset combined group capital gains in other years, as
+215 allowed under federal law, on a pro-rata basis, starting with the earliest year.
+216 “(5) Determine the amount of any combined group nonapportionable items of
+217 income, expense, gain or loss not allocated under paragraph (4)(B) of this subsection that are
+218 allocable to the District under § 47-1810.02.
+11
+
+ENGROSSED ORIGINAL
+219 “(6) Determine the combined group District net income or loss before net
+220 operating loss deduction by combining and netting the results from paragraphs (3), (4)(D), and
+221 (5) of this subsection.
+222 “(7) Determine the combined group District taxable net income after any net
+223 operating loss deduction, by deducting from the amount of combined group District net income
+224 computed under paragraph (4) of this section an allowable amount of the combined group’s net
+225 operating loss carryover, determined under this paragraph, as follows:
+226 “(A) The allowable amount of the combined group net operating loss
+227 carryover in any tax year is:
+228 “(i) The total of the combined group District losses determined
+229 under paragraph (6) of this subsection for prior years to the extent such losses have not been used
+230 to offset the combined group’s District net income and to the extent those losses are not
+231 otherwise limited by District law or this section; plus:
+232 “(ii) The net operating loss carryover of any members of the group
+233 created before the member became a part of the group, but only to the extent that the net
+234 operating loss carryover:
+235 “(I) Represents net operating losses that were properly
+236 attributed to the member under subparagraph (B) of this paragraph if the member was part of a
+237 separate District combined group when the losses were created;
+12
+
+ENGROSSED ORIGINAL
+238 “(II) Represents net operating losses properly allocated or
+239 apportioned to the District in the year created;
+240 “(III) Has not been used to offset income of any taxpayer;
+241 “(IV) Would not be subject to limitations as to the amount
+242 or use applicable under any provision of the Internal Revenue Code of 1986 or federal
+243 regulations, or would not be subject to such limitations applied as if the combined group was the
+244 consolidated group; and
+245 “(V) Is not otherwise not limited by District law; minus
+246 “(iii) The net operating loss carryover of a member of the
+247 combined group attributed to that member under subparagraph (B) of this paragraph, that has not
+248 been used to offset income and is not otherwise limited by District law as of the date that
+249 member is no longer part of the combined group.
+250 “(B) If the combined group net operating loss carryover must be attributed
+251 to particular members of the group for purposes of determining limitations applicable to the
+252 amount or use of the net operating loss carryover under this paragraph, then this will be done by
+253 multiplying the combined group net loss generated for any applicable year by a fraction, the
+254 numerator of which is the separate entity net loss of the member for that year, if any, and the
+255 denominator of which is the total separate entity net losses for all the members of the combined
+256 group that had net losses for that year. A member’s separate entity net loss will be determined as
+257 follows:
+13
+
+ENGROSSED ORIGINAL
+258 “(i) The amount of combined group ordinary apportionable income
+259 determined under paragraph (2) of this subsection multiplied by the member’s separate entity
+260 apportionment factor as determined under subsection (b) of this section; plus
+261 “(ii) The amount of any combined group net gain determined under
+262 paragraph (4) of this subsection multiplied by the member’s separate entity apportionment factor
+263 as determined under subsection (b) of this section; plus or minus
+264 “(iii) The amount of any nonapportionable items of income,
+265 expense, gain or loss allocated to the District under paragraph (5) of this subsection that were
+266 generated by the member; plus or minus
+267 “(iv) Any adjustments to properly reflect the member’s separate
+268 entity loss.
+269 “(v) In no case shall members be attributed total losses under this
+270 section in excess of the combined group loss properly reported to the District in the tax year.
+271 “(vi) In computing the net operating loss carryover for the member
+272 of the combined group, the separate entity net operating losses for all members computed under
+273 paragraph (4)(F) of this subsection will be deemed to be used to offset combined group net
+274 income in other years, as allowed under federal law, on a pro-rata basis, starting with the earliest
+275 year.
+14
+
+ENGROSSED ORIGINAL
+276 “(8) Application of District tax credit. If the use of a tax credit provided in any
+277 other section of this chapter is limited to District tax attributed to a member of a combined group,
+278 then the tax that may be offset by the credit is calculated as follows:
+279 “(A) The amount of combined group ordinary apportionable income
+280 determined under paragraph (2) of this subsection multiplied by the member’s separate entity
+281 apportionment factor as determined under subsection (b) of this section; plus
+282 “(B) The amount of any combined group net gain determined under
+283 paragraph (4) of this subsection multiplied by the member’s separate entity apportionment factor
+284 as determined under subsection (b) of this section; plus or minus
+285 “(C) The amount of any nonapportionable items of income, expense, gain
+286 or loss allocated to the District under paragraph (5) of this subsection that were generated by the
+287 member; plus or minus
+288 “(D) Any adjustments to properly reflect the member’s separate entity
+289 loss; multiplied by
+290 “(E) The applicable tax rate.
+291 “(b)(1) Allocation and apportionment - Unless otherwise provided in this chapter, § 47–
+292 1810.02 determines how income or loss, or items making up income or loss, are allocated and
+293 apportioned to the District.
+294 “(2) Combined group apportionment factor - The combined group apportionment
+295 factor is a percentage determined under § 47-1810.02, where the numerator of the factor(s)
+15
+
+ENGROSSED ORIGINAL
+296 include(s) amounts sourced to the District for the combined group’s unitary business, regardless
+297 of the separate entity to which those factors may be attributed, and the denominator of the
+298 factor(s) include(s) amounts associated with the combined group’s unitary business wherever
+299 located.
+300 “(3) Separate entity apportionment factor - The separate entity apportionment
+301 factor for a member of the combined group is a percentage determined under § 47-1810.02,
+302 where the numerator of the factor(s) include(s) amounts sourced to the District for the member,
+303 and the denominator of the factor(s) include(s) amounts associated with the combined group’s
+304 unitary business wherever located.
+305 “(4)(A) If a member of the combined group holds a partnership interest, that is not
+306 an unincorporated business under District law, from which it derives apportionable income, the
+307 share of the partnership’s apportionment factor(s) to be included in the apportionment factor(s)
+308 of the group is determined by multiplying the partnership’s factor(s) by a ratio, the numerator of
+309 which is the amount of the partnership’s apportionable income properly included in the
+310 member’s income, whether received directly or indirectly, and including any guaranteed
+311 payments, and the denominator of which is the amount of the partnership’s total apportionable
+312 income.
+313 “(B) If a member of the combined group directly or indirectly receives an
+314 allocation of a partnership tax item, such as an item of loss or expense, so that it is not possible to
+315 determine the member’s share of apportionable income, the Chief Financial Officer may provide
+16
+
+ENGROSSED ORIGINAL
+316 rules for inclusion of particular partnership factors, or portions of factors, in the combined
+317 group’s factors.”.
+318 (j) Section 47-1810.06 is repealed.
+319 (k) Section 47-1810.07 is repealed.
+320 (l) A new section 47-1810.07a is added to read as follows:
+321 “§ 47-1810.07a. Water’s-edge election; initiation and withdrawal.
+322 “(a) For tax years beginning after December 31, 2026, members of a unitary group that
+323 meet the requirements of subsection (b) of this section may elect to file as
+324 a combined group pursuant to a water’s-edge election. Under such election, the combined group
+325 takes into account the following income and apportionment factors:
+326 “(1) The entire income and apportionment factors of a member incorporated or
+327 formed in the United States under the laws of any state, the District of Columbia, or any territory
+328 or possession of the United States;
+329 “(2) The entire income and apportionment factors of a member, regardless of the
+330 place incorporated or formed, if the average of its property, payroll, and receipts factors within
+331 the United States is 20 percent or more;
+332 “(3) The entire income and apportionment factors of a member which is:
+333 (A) A domestic international sales corporation, as described in sections
+334 991 through 994 of the Internal Revenue Code of 1986, inclusive;
+17
+
+ENGROSSED ORIGINAL
+335 (B) A foreign sales corporation, as described in sections 921 through 927
+336 of the Internal Revenue Code of 1986, inclusive; or
+337 (C) An export trade corporation, as described in sections 970 through 971
+338 of the Internal Revenue Code of 1986, inclusive;
+339 “(4) The portion of the income of a member not described in paragraphs (1), (2),
+340 or (3) of this subsection that is derived from or attributable to sources within the United States, as
+341 determined under the provisions of the Internal Revenue Code of 1986 without regard to federal
+342 treaties, and its apportionment factors related thereto;
+343 “(5) Income of a member that is a “controlled foreign corporation,” as defined in
+344 section 957 of the Internal Revenue Code of 1986, to the extent it is defined in section 952 of
+345 Subpart F of the Internal Revenue Code of 1986 (“Subpart F income”), not excluding lower-tier
+346 subsidiaries’ distributions of such income that were previously taxed, determined without regard
+347 to federal treaties, and the apportionment factors related to that income; provided, that any item
+348 of income received by a controlled foreign corporation is excluded if such income was subject to
+349 an effective rate of income tax imposed by a foreign country greater than 90 percent of the
+350 maximum rate of tax specified in section 11 of the Internal Revenue Code of 1986;
+351 “(6) The income and apportionment factors of a member that earns more than 20
+352 percent of its income, directly or indirectly, from intangible property or service-related activities
+353 that are deductible against the apportionable income of other members of the combined group;
+354 and
+18
+
+ENGROSSED ORIGINAL
+355 “(7) The entire income and apportionment factors of a member that is doing
+356 business in a tax haven, where “doing business in a tax haven” is defined as being engaged in
+357 activity sufficient for that tax haven jurisdiction to impose a tax under United States
+358 constitutional standards. If the member’s business activity within a tax haven is entirely outside
+359 the scope of the laws, provisions and practices that would otherwise cause the jurisdiction to
+360 meet the criteria established in § 47-1801.04(49), the activity of the member shall be treated as
+361 not having been conducted in a tax haven.
+362 “(b)(1) A water’s-edge election is effective only if made on a timely-filed, original return
+363 for a tax year by the members of the unitary business. The Chief Financial Officer shall develop
+364 rules and regulations governing the impact, if any, on the scope or application of a water’s-edge
+365 election, including the procedures for election and termination or deemed election, resulting from
+366 a change in the composition of the unitary group, the combined group, the members, and any
+367 other similar change.
+368 “(2) Such election constitutes consent to the reasonable production of documents
+369 and taking of depositions in accordance with District law.
+370 “(3) In the discretion of the Chief Financial Officer, a water’s-edge election may
+371 be disregarded, in part or in whole, and the income and apportionment factors of any member of
+372 the unitary group may be included in or excluded from the combined report without regard to the
+373 provisions of this section, if any member of the unitary group fails to comply with any provision
+19
+
+ENGROSSED ORIGINAL
+374 of this chapter, or if a person otherwise not included in the water’s edge combined group was
+375 availed of with a substantial objective of avoiding District income tax.
+376 “(4) A water’s-edge election is binding for and applicable to the tax year it is
+377 made and all tax years thereafter for a period of 10 years, subject to regulations adopted by the
+378 Chief Financial Officer.
+379 “(c) The election under this chapter has no effect on whether entities that are excluded
+380 from the water’s-edge combined group may be separately liable for tax under District law.
+381 Entities subject to the District tax must separately file and pay tax in the District.”.
+382 Sec. 3. Fiscal impact statement.
+383 The Council adopts the fiscal impact statement in the committee report as the fiscal
+384 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+385 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code§ 1-301.47a).
+386 Sec. 4. Effective date.
+387 This act shall take effect following approval by the Mayor (or in the event of veto by the
+388 Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+389 as provided in 602(c)(1) of the District of Columbia Home Rule Act, approved December 24,
+390 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(l)).
+20

@@ -84,6 +84,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T14:14:04Z"
+    "logs_latest_update": "2026-12-05T14:14:04Z",
+    "text_extraction_latest_update": "2026-12-05T14:16:58.079805Z"
   }
 }

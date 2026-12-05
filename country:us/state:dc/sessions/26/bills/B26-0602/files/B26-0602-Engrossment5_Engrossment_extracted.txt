@@ -1,0 +1,1153 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-602
+4
+5 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+6
+7 _________________________
+8
+9
+10 To amend An Act Making appropriations to provide for the expenses of the District of Columbia
+11 for the fiscal year ending June thirtieth, nineteen hundred and fourteen, and for other
+12 purposes, approved March 4, 1913, the Retail Natural Gas Supplier Licensing and
+13 Consumer Protection Act of 2004, and the Retail Electric Competition and Consumer
+14 Protection Act of 1999 to streamline utility processes, including creating an ombudsperson
+15 office, for District residents and solar developers to connect their solar systems to the grid;
+16 instruct the Public Service Commission to adopt ratemaking reforms within certain
+17 timelines; change Public Service Commissioner residency requirements to match other
+18 senior appointees in the District and including energy and consumer protection expertise
+19 for appointees; expand the Public Service Commission to 5 members; revise and provide
+20 additional transparency on current utility ratemaking and planning processes; establish a
+21 17-month maximum delay for Public Service Commission dockets; establish caps to
+22 protect District ratepayers from elevated third-party electricity supplier rates, including
+23 alternate pathways for clean energy suppliers;
+24
+25 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+26 act may be cited as the “Guiding Renewable Interconnection and Distribution (GRID) Amendment
+27 Act of 2026”.
+28 TITLE I. PUBLIC SERVICE COMMISSION REFORMS.
+29 Sec. 101. Section 8 of An Act Making appropriations to provide for the expenses of the
+30 District of Columbia for the fiscal year ending June thirtieth, nineteen hundred and fourteen, and
+31 for other purposes, approved March 4, 1913 (37 Stat. 974; D.C. Official Code § 34-201 et seq.), is
+32 amended as follows:
+1
+
+ENGROSSED ORIGINAL
+33 (a) Paragraph 1 is amended as follows:
+34 (1) The 15th unnumbered paragraph, beginning with the phrase “The term
+35 ‘electrical company’” (D.C. Official Code § 34–207), is amended by striking the phrase “electric
+36 customers.” and inserting the phrase “electric customer. The term “electric company” also
+37 excludes microgrids.” in its place.
+38 (2) The 3rd unnumbered paragraph, beginning with the phrase “The term ‘public
+39 utility’” (D.C. Official Code § 34–214) is amended by striking the phrase “provider.” and inserting
+40 the phrase “provider. The term “public utility” also excludes microgrids.” in its place.
+41 (b) Paragraph 97(a) (D.C. Official Code § 34-801) is amended as follows:
+42 (1) Strike the phrase “3 commissioners” both times it appears and insert the phrase
+43 “5 commissioners” in its place.
+44 (2) Strike the phrase “No person shall be eligible to the office of commissioner of
+45 the Public Service Commission of the District of Columbia who has not been a bona fide resident
+46 of the District of Columbia for a period of at least 3 years next preceding his appointment or who
+47 has voted or claimed residence elsewhere during such period.” and insert the phrase “A person
+48 confirmed to the office of commissioner of the Public Service Commission of the District of
+49 Columbia shall become a resident of the District within 180 days after the effective date of the
+50 individual's confirmation and shall remain a resident of the District for the duration of the term.
+51 An appointee’s failure to become a District resident or to maintain District residency shall result
+52 in the forfeiture of the position to which the person has been appointed.” in its place.
+2
+
+ENGROSSED ORIGINAL
+53 (3) New subparagraphs (4) and (5) are added to read as follows:
+54 “(4)(A) The Commission shall include:
+55 “(i) One member with experience in electric grid modernization,
+56 renewable energy, and environmental policy; and
+57 “(ii) One other member with experience in consumer protection.
+58 “(B) Within 60 days after the applicability date of the Guiding Renewable
+59 Interconnection and Distribution (GRID) Amendment Act of 2026, as approved by the Committee
+60 on Transportation and the Environment on DATE, 2026 (Committee print of Bill 26-602), the
+61 Mayor shall:
+62 “(i) First nominate a person to serve as the member with experience
+63 in electric grid modernization, renewable energy, and environmental policy; and
+64 “(ii) Subsequently nominate a person to serve as the member with
+65 experience in consumer protection.
+66 “(5) The Electric Company or Gas Company may not recover through ratemaking
+67 any costs used for the following purposes:
+68 “(A) Membership, dues, sponsorships, or contributions to an industry trade
+69 association, group, or related entity exempt from taxation under § 501 of the Internal Revenue
+70 Code, unless the primary purpose of the entity, business or industry trade association, group, or
+71 related entity is to conduct research and development relating to the generation, transmission, or
+72 delivery and use of electricity for the benefit of the public;
+3
+
+ENGROSSED ORIGINAL
+73 “(B) The acquisition, use, or allocation of costs associated with a private
+74 plane that is owned or leased by the utility or its affiliate; or
+75 “(C) Lobbying or political activities, including supporting activities such as
+76 policy research, analysis, preparation, and planning.”.
+77 TITLE II. CLEAN ENERGY STREAMLINING.
+78 Sec. 201. Definitions.
+79 For the purposes of this title, the term:
+80 (1) “Capital expenditure” means an expenditure for a utility project, investment,
+81 facility, equipment, or other asset, including upfront capital costs and financing costs, that the
+82 Electric Company or Gas Company proposes to capitalize and recover from ratepayers through
+83 rates, charges, riders, surcharges, or any other cost-recovery mechanism approved by the
+84 Commission.
+85 (2) “Commission” means the Public Service Commission of the District of
+86 Columbia.
+87 (3) “DOEE” means the Department of Energy and the Environment.
+88 (4) “Electric Company” shall have the same meaning as provided in paragraph 1 of
+89 section 8 of An Act Making appropriations to provide for the expenses of the government of the
+90 District of Columbia for the fiscal year ending June thirtieth, nineteen hundred and fourteen, and
+91 for other purposes, approved March 4, 1913 (37 Stat. 976; D.C. Official Code § 34-207).
+4
+
+ENGROSSED ORIGINAL
+92 (5) “Gas Company” shall have the same meaning as provided in paragraph 1 of
+93 section 8 of An Act Making appropriations to provide for the expenses of the government of the
+94 District of Columbia for the fiscal year ending June thirtieth, nineteen hundred and fourteen, and
+95 for other purposes, approved March 4, 1913 (37 Stat. 975; D.C. Official Code § 34-209).
+96 (6) “Interconnection customer” means any individual, entity, or their representative
+97 who has submitted or is seeking to submit a request to connect to the electric distribution system.
+98 (7) “Microgrid” means a group of connected loads and distributed energy resources
+99 within clearly defined electrical boundaries that acts as a single controllable entity with respect to
+100 the electric grid, and can connect and disconnect from the grid to operate in grid-connected or
+101 island mode. The term “microgrid” does not include a single customer-generator with connected
+102 load and distributed energy resources.
+103 (8) “OPC” means the Office of People’s Counsel.
+104 (9) “Portable distributed generation device” means a device that:
+105 (A) Generates up to 1,200 watts of AC electricity and is designed to be
+106 connected to and disconnected from a building’s electrical system through a receptacle or other
+107 non-permanent electrical connection;
+108 (B) Is intended primarily to offset part of the customer’s electricity
+109 consumption or support load-shifting;
+110 (C) Meets the most recent version of the National Electrical Code and is
+111 certified by a Nationally Recognized Testing Laboratory, or a combination of standards that
+5
+
+ENGROSSED ORIGINAL
+112 together address plug-in generation safety and grid-parallel by a nationally recognized testing
+113 laboratory; and
+114 (D) Includes a device or feature that prevents the system from energizing
+115 the building's electrical system during a power outage.
+116 (10) “Public utility” shall have the same meaning as provided in paragraph 1 of
+117 section 8 of An Act Making appropriations to provide for the expenses of the government of the
+118 District of Columbia for the fiscal year ending June thirtieth, nineteen hundred and fourteen, and
+119 for other purposes, approved March 4, 1913 (37 Stat. 974; D.C. Official Code § 34-214).
+120 (11) “SEU” shall have the same meaning as provided in section 101(19) of the
+121 Clean and Affordable Energy Amendment Act of 2008, effective October 22, 2008 (D.C. Law 17-
+122 250; D.C. Official Code § 8–1773.01(19)).
+123 (12) “Small Generator Interconnection Rules” means the District of Columbia
+124 Small Generator Interconnection Rules in Chapter 40 of Title 15 of the District of Columbia
+125 Municipal Regulations (15 DCMR § 4000 et seq.).
+126 Sec. 202. Solar interconnection standards; solar permitting for small solar projects; cost
+127 transparency for electricity ratepayers.
+128 (a) Within 8 months after the applicability date of this title, the Commission shall update
+129 the Small Generator Interconnection Rules to be at least as stringent as the latest version of the
+130 model interconnection procedures issued by the Interstate Renewable Energy Council, or a
+131 successor organization. The Commission may include changes or departures from the model
+6
+
+ENGROSSED ORIGINAL
+132 interconnection procedures, if it determines that the changes will facilitate faster and more efficient
+133 interconnection or are required by the specific circumstances of the District’s grid.
+134 (b) When complying with subsection (a) of this section, and at least every 4 years
+135 thereafter, the Commission shall issue rules to facilitate faster and more efficient interconnection
+136 that shall include the following:
+137 (1) Rules relating to reporting, monitoring, evaluation, and enforcement, including
+138 the use of penalties, in order to facilitate the quickest and most cost-efficient interconnection
+139 processes practicable for the purposes of adding new capacity to the grid, via energizing customer-
+140 generators, community renewable energy facilities, energy storage facilities, or any other clean
+141 grid-connected technologies as determined by the Commission;
+142 (2) A cost-sharing methodology that assigns interconnection customers a pro rata
+143 share of the distribution system upgrade as a portion of the total hosting capacity provided by the
+144 upgrade, or provides another mechanism for assigning interconnection costs in an appropriate pro
+145 rata manner to interconnection customers;
+146 (3) Rules that provide that a cost-sharing tariff may be adjusted annually by
+147 the Electric Company through an expedited compliance filing to reflect the current
+148 distribution capital budget; provided, that the rules shall require the Commission to review
+149 and approve cost-sharing provisions every 3 years, at a minimum;
+150 (4) Provisions to ensure the Electric Company is transparent with interconnection
+151 customers regarding the reasons systems are elevated to higher levels of interconnection review or
+7
+
+ENGROSSED ORIGINAL
+152 assessed distributions system upgrades, including disclosing to the customer potential changes
+153 they can make that would enable them to avoid upgrades or higher levels of interconnection
+154 review;
+155 (5) A requirement that the Electric Company link to the Small Generator
+156 Interconnection Rules on its website;
+157 (6) A requirement that the Electric Company transmit invoices to interconnection
+158 customers for cost estimates within 10 business days after receipt of notification by the
+159 interconnection customer it accepts the cost estimate;
+160 (7) A requirement that the Electric Company finalize construction and installation
+161 of necessary equipment no later than 3 months after an approved temporary-pending-final or final
+162 inspection certificate from a District electric code official is submitted to the Electric Company by
+163 the interconnection customer, subject to procedures wherein the Commission may allow, in its
+164 discretion based on the information submitted, the Electric Company to extend this deadline based
+165 on documented circumstances, including safety and reliability requirements, equipment
+166 availability, permitting delays, access restrictions, or other circumstances beyond the Electric
+167 Company’s reasonable control;
+168 (8) A requirement that the Electric Company shall not assess interconnection
+169 customers for costs that are more than 20% above the initial cost estimate provided pursuant to the
+170 Small Generator Interconnection Rules, and any costs required beyond the 20% limit shall be borne
+171 by the Electric Company;
+8
+
+ENGROSSED ORIGINAL
+172 (9) A requirement that cost estimates and final invoices shall include separate line
+173 items covering, at a minimum, labor, equipment, and overhead with sufficient detail that customers
+174 can understand the sources of different costs;
+175 (10) A requirement that the Electric Company shall publish and regularly update a
+176 list of common interconnection upgrades and costs, adjusted to account for inflation;
+177 (11) A requirement that the Electric Company shall not invoice interconnection
+178 customers for more than 50% of the cost estimate at the time the Electric Company authorizes the
+179 installation, with the remainder invoiced at the time of the Electric Company approves the system
+180 for operation at the customer’s start date;
+181 (12) A requirement that the Electric Company shall be responsible for providing
+182 invoices to an interconnection customer within 60 days after the completion of the interconnection
+183 facility or distribution system upgrades;
+184 (13) A provision ensuring compliance with paragraph (13) of this subsection,
+185 including through the use of financial penalties where warranted;
+186 (14) The Commission may authorize recovery of additional costs from
+187 interconnection customers only upon a demonstration by the Electric Company that:
+188 (A) The additional costs resulted from circumstances that could not
+189 reasonably have been anticipated or avoided when the initial estimate was prepared;
+190 (B) The additional costs were not attributable to an unreasonable
+191 estimate, inadequate planning, imprudent conduct, or inefficiency by the Electric Company;
+9
+
+ENGROSSED ORIGINAL
+192 (C) The Electric Company promptly notified the interconnection
+193 customer of the circumstances giving rise to the additional costs and provided a revised
+194 estimate with supporting documentation; and
+195 (D) The interconnection customer was afforded a reasonable
+196 opportunity to review and contest the additional costs before the Commission.
+197 (c) On an annual basis, the Commission shall audit the Electric Company’s compliance
+198 with the Small Generator Interconnection Rules via a standardized, automated compliance
+199 reporting template. The automated compliance reporting template shall be proposed by the public
+200 utility, with an opportunity for public comment, and approved by the Commission The audit shall
+201 include the following, at a minimum:
+202 (1) A review of interconnection timelines and costs;
+203 (2) Current staffing levels and training for Electric Company staff processing
+204 interconnection requests;
+205 (3) Consideration of financial penalties where warranted, and any changes the
+206 Electric Company should make to improve the interconnection process;
+207 (4) An assessment of additional analysis needed to balance the safety and security
+208 of the distribution system with the timely and affordable interconnection of small generator
+209 facilities; and
+210 (5) Engagement with the DOEE and OPC at the conclusion of each audit to discuss
+211 the results.
+10
+
+ENGROSSED ORIGINAL
+212 (d) The Commission shall establish an interconnection ombudsperson office that reports to
+213 the Commission. The ombudsperson and relevant staff shall possess technical expertise related to
+214 distributed energy resources, interconnection of small solar generators and interconnection
+215 procedures. The interconnection ombudsperson shall provide technical assistance and facilitate
+216 informal resolution of interconnection disputes, but shall not exercise the Commission’s
+217 adjudicatory authority, issue binding determinations, or participate in the Commission’s
+218 deliberations concerning a contested matter in which the ombudsperson has provided assistance.
+219 Nothing in this subsection shall limit a party’s right to seek relief through the Commission’s
+220 established complaint or adjudicatory procedures. The duties of the ombudsperson shall include:
+221 (1) Tracking interconnection complaints and disputes;
+222 (2) Facilitating the efficient, quick, and fair resolution of disputes between
+223 customers seeking to interconnect to the distribution grid, including monitoring whether a legal
+224 representative for the Electric Company is present during final dispute resolution;
+225 (3) Reviewing the Electric Company’s utility interconnection practices and policies
+226 to assess opportunities for reducing interconnection disputes, delays, and costs; and
+227 (4) Preparing reports, in consultation with OPC and DOEE, that detail the number,
+228 type, resolution timeline and outcome of interconnection complaints and disputes.
+229 (e) The SEU may establish a rebate for portable distributed generation devices, and, if the
+230 SEU does establish a rebate, the SEU shall report on the energy savings through the quarterly
+11
+
+ENGROSSED ORIGINAL
+231 reporting required by section 202(k) of the Clean and Affordable Energy Amendment Act of 2008,
+232 effective October 22, 2008 (D.C. Law 17-250; D.C. Official Code § 8–1774.02(k)).
+233 (f)(1) Notwithstanding any other provision of law, a portable distributed generation device
+234 shall not be subject to interconnection or net metering requirements unless the owner of a portable
+235 distributed generation device chooses to voluntarily enter into an interconnection or net metering
+236 agreement for use of the portable distributed generation device for parallel grid-export operation.
+237 (2) The Electric Company shall not require a customer using a portable distributed
+238 generation device to:
+239 (A) Obtain approval before installing or using the system;
+240 (B) Be subject to utility application, review, or approval requirements under
+241 the Small Generator Interconnection Rules; provided, that the portable distributed generation
+242 device complies with the most recent version of the National Electrical Code and is certified by a
+243 Nationally Recognized Testing Laboratory, or a combination of standards that together address
+244 plug-in photovoltaic safety and grid-parallel by a nationally recognized testing laboratory;
+245 (C) Pay any fee or charge related to the system; or
+246 (D) Install any additional controls or equipment beyond what is integrated
+247 into the system.
+248 (3) A portable distributed generation device that has a maximum power output of
+249 not more than 391 watts shall be exempt from listing provisions that would require alterations to
+12
+
+ENGROSSED ORIGINAL
+250 the building’s premises, wiring, or electrical panels pursuant to Department of Buildings
+251 requirements.
+252 (4) DOEE shall consult with interested stakeholders to gather input and develop
+253 recommendations regarding the safety standards and requirements applicable to portable
+254 distributed generation devices to ensure safe operation. DOEE shall issue its recommendations
+255 within 8 months after the applicability date of this title and publicize results to guide consumer
+256 behavior and safety practices.
+257 (5) No residential property owner in the District shall prohibit a tenant from
+258 installing a portable distributed generation device; except, that the residential property owner
+259 may request reasonable restrictions. At least 14 days prior to installation, a tenant shall provide
+260 notice to the landlord of the tenant’s intent to install a portable distributed generation device and
+261 that identifies the proposed location for installation.
+262 (6) No tenant renting a unit that is subject to ratio utility billing system shall use
+263 or install a portable distributed generation device nor shall a tenant use or install a portable
+264 distributed generation device if it would require alterations to the building's premises, wiring, or
+265 electrical panels without express written approval of the tenant’s landlord.
+266 Sec. 203. Microgrids.
+267 (a) The Public Service Commission shall regulate microgrids as defined herein in
+268 accordance with the provisions of this Act. Within 18 months after the applicability date of this
+269 title, the Commission shall finalize a proceeding to issue rules that govern the interconnection,
+13
+
+ENGROSSED ORIGINAL
+270 compensation, and technical requirements for the operation of microgrids within the District,
+271 which shall exclude the use of fossil fuels except for emergency back-up power. The
+272 Commission’s rules shall:
+273 (1) Consider relevant best practices for encouraging microgrid deployment in other
+274 jurisdictions;
+275 (2) Address methods for:
+276 (A) Integrating microgrids into the District’s electric distribution system
+277 and ensuring that microgrids are appropriately compensated for their array of services;
+278 (B) Setting rules for the operators of microgrids that ensures efficient
+279 interconnection and deployment of microgrids while providing safeguards for consumer
+280 protection;
+281 (C) Ensure that the deployment of microgrids supports the District in
+282 meeting the Renewable Energy Portfolio Standards implemented pursuant to section 4 of the
+283 Renewable Energy Portfolio Standard Act of 2004, effective April 12, 2005 (D.C. Law 15-340;
+284 D.C. Official Code § 34–1432); and
+285 (D) Govern the Electric Company’s use of the services of a microgrid when
+286 needed for demand-response during times of limited grid capacity or to provide other grid services
+287 necessary for reliability;
+288 (3) Consider:
+14
+
+ENGROSSED ORIGINAL
+289 (A) The differences among single-customer, campus, and multiple-
+290 customer microgrids;
+291 (B) The safety and reliability of the electric distribution system and
+292 applicable retail electricity supplier requirements; and
+293 (C) The costs and benefits of services provided to the distribution system;
+294 (4) Evaluate whether microgrids provide identifiable and measurable benefits to the
+295 electric distribution system, including reliability improvements, peak demand reduction, avoided
+296 or deferred distribution investments, and other grid-support services;
+297 (5) Determine whether compensation is warranted, taking into account costs and
+298 benefits to ratepayers and the potential for duplicative compensation through other tariffs,
+299 programs, or wholesale electricity markets.
+300 Sec. 204. Virtual Power Plant Program.
+301 (a)(1) Within 6 months after the applicability date of this title, the DOEE shall submit a
+302 Virtual Power Plant Program (“Program”) with the Commission in collaboration with the Electric
+303 Company. No later than one year after the applicability date of this title, the Commission shall
+304 finalize a proceeding governing the Program to provide performance payments to enrolled
+305 participants that deploy distributed energy resources that benefit the District’s distribution grid or
+306 ratepayers.
+307 (b)(1) The Program shall apply to the following distributed energy resources:
+308 (A) Battery storage devices;
+15
+
+ENGROSSED ORIGINAL
+309 (B) Smart thermostats;
+310 (C) Electric vehicles; and
+311 (D) Any other distributed energy resources identified by the Commission or
+312 DOEE.
+313 (2) Under the Program, payments shall be based on the avoided costs associated
+314 with the deployment of the distributed energy resources and system savings shall be shared
+315 between program participants and ratepayers.
+316 (3) The Program design shall include compensation for peak load reduction and
+317 may include compensation for other grid services identified by DOEE.
+318 (4) The Program shall specify the duration, amount, and certainty of payments at
+319 levels that are sufficient to attract participation and investment in the Program, which shall seek to
+320 have enrolled distributed energy resources capacity equal to at least 5% of the District’s peak load.
+321 (5) The Program shall establish the minimum and maximum number of events for
+322 which a distributed energy resource may be utilized, as well as when and the duration for which
+323 they may occur, and the advance notification required.
+324 (6) The Program shall enable third party administrators and aggregators to operate
+325 as VPPs, automatically enroll and manage their customers’ participation, receive dispatch signals
+326 y, exchange performance measurement and verification data with the utility or other entities, and
+327 receive performance payments.
+16
+
+ENGROSSED ORIGINAL
+328 (7) The Program shall seek to minimize metering costs by allowing the use of
+329 device-level capabilities to measure deployment or discharges.
+330 (8) The Program shall describe the administrative roles and responsibilities for
+331 DOEE, the Electric Company, and any other relevant organizations, and provides for the recovery
+332 of reasonable costs by the Electric Company and DOEE, for reasonable administrative costs, to
+333 enable effective administration of the Program.
+334 (9) The Program shall establish goals for enrolling low-to-moderate income
+335 household participants as well as enhanced incentives and standardized disclosures for these
+336 households.
+337 (b) Within 18 months after the applicability date of this title, DOEE shall submit an updated
+338 Program design to the Commission. Within 2 years after the applicability date of this title, the
+339 Commission shall finalize a proceeding establishing an updated Virtual Power Plant Program that,
+340 at a minimum, establishes compensation services for deferral of transmission or distribution
+341 system upgrades, voltage support, or other elements of the locational value of distributed energy
+342 resources, which may also include compensation for other services provided by distributed energy
+343 resources that it determines are supportive of efficient operation of the electrical grid or otherwise
+344 provide savings to District ratepayers, or, if infeasible, the Commission shall request that DOEE
+345 analyze the relevant grid services, describe barriers or obstacles to including those grid services
+346 in the Program, and proposed a planned timeline for expanding the Program to include additional
+347 grid services.
+17
+
+ENGROSSED ORIGINAL
+348 Sec. 204a. Energy Storage Program.
+349 (a) Within 6 months after the applicability date of this title, the DOEE, in consultation
+350 with the Electric Company and the SEU, shall submit an Energy Storage Program
+351 (“Program”) with the Commission. Within 18 months of the applicability date of this title,
+352 the Commission shall finalize a proceeding establishing the Program that remains consistent
+353 with existing statutory requirements that the Electric Company remain divested from
+354 generation assets under the Retail Electric Competition and Consumer Protection Act of
+355 1999.
+356 (1) “Energy storage” means a resource capable of absorbing electrical energy,
+357 storing it for a period of time, and delivering the energy for use at a later time as needed,
+358 regardless of where the resource is located on the electric distribution system.
+359 (b) The cumulative size of the projects under the Program shall be no more than 20
+360 megawatt-hours.
+361 (c) The Commission shall require the Electric Company to solicit offers to develop
+362 energy storage projects for each of the following commercial and regulatory models, subject
+363 to any additional regulation that the Commission deems necessary:
+364 (1) A “utility-only” model under which the electric company would own the
+365 project, control the project for grid reliability, and operate the project in wholesale markets
+366 or other applications when not providing grid services;
+18
+
+ENGROSSED ORIGINAL
+367 (2) A “utility and third-party” model under which the electric company would
+368 own the project and control the project for grid reliability, and a third party would operate
+369 the project in wholesale markets or other applications when the project is not providing grid
+370 services;
+371 (3) A “third-party ownership” model under which the electric company
+372 would:
+373 (A) contract with a project owned by a third party for grid reliability;
+374 and
+375 (B) Allow the third party to operate the project in wholesale markets
+376 or other applications when the project is not providing grid services;
+377 (4) A “public-private partnership” model under which:
+378 (A) The electric company would contract with the Government of the
+379 District of Columbia on the construction and operation of projects at facilities owned or
+380 controlled by the Government of the District of Columbia to provide grid reliability or
+381 resilience benefits;
+382 (B) The projects may operate in wholesale market or serve other
+383 applications when the
+384 projects are not providing grid services;
+385 (C) Project ownership and operational control shall be determined
+386 jointly with the Government of the District of Columbia. Projects may be owned and
+19
+
+ENGROSSED ORIGINAL
+387 operated by any combination of the electric company, the Government of the District of
+388 Columbia, and third parties; and
+389 Sec. 205. Grid utilization metrics.
+390 Within one year after the applicability date of this title, the Commission shall require the
+391 Electric Company to submit to the Commission annual public grid utilization metrics, which shall
+392 include, at a minimum:
+393 (1) The ratio of distribution system peak load to total distribution electric grid
+394 capacity;
+395 (2) The ratio of current electric load delivered to total potential deliverable electric
+396 load over the distribution system;
+397 (3) The percentage of kilowatt-hours of electricity lost during the distribution
+398 process or by the distribution system;
+399 (4) An analysis of constrained circuits on the distribution system; and
+400 (5) An evaluation of the performance of the distribution system at system peaks.
+401 Sec. 206. Authority to regulate return-on-equity.
+402 (a) Within 6 months after the applicability date of this title, and periodically, the
+403 Commission shall recalculate the authorized return on equity for each public utility. In
+404 recalculating the return on equity, the Commission shall consider tying the return on equity to the
+405 current 10-year treasury bond rate plus 2%, or identify the use of an alternative benchmark the
+406 Commission determines will accomplish similar ratepayer savings.
+20
+
+ENGROSSED ORIGINAL
+407 (b) The burden of demonstrating that the default authorized return on equity, or an
+408 alternative benchmark as determined by the Commission, is insufficient to attract capital shall be
+409 exclusively with the public utility.
+410 (c) Nothing in this subsection shall preclude the Commission from establishing or
+411 maintaining a performance-based ratemaking plan for a public utility.
+412 Sec. 207. Building electrification incentive program.
+413 (a) Within 6 months of the applicability date of this title, DOEE, in consultation with the
+414 Electric Company and the SEU, shall submit program requirements for a building electrification
+415 incentive program (“Program”) with the Commission. Within 19 months of the applicability date
+416 of this title, the Commission shall finalize a proceeding establishing the Program for commercial
+417 and industrial customers pursuant to program requirements which shall include, at a minimum:
+418 (1) Beneficial Program targets expressed in the amount of on-site greenhouse gas
+419 emission reductions or another appropriate target;
+420 (2) Program design elements and minimum requirements for the Electric Company
+421 to implement in its building electrification plan program, including direct incentives for the
+422 installation of electric heat pumps and other technologies that support electrification;
+423 (3) Total expected Program costs and a description of whether to establish a
+424 performance incentive mechanism for the Electric Company as part of the Program;
+21
+
+ENGROSSED ORIGINAL
+425 (4) An explanation for how the Electric Company relevant implementing entity
+426 will coordinate with DOEE and the SEU in implementing the Program, including for the purposes
+427 of avoiding duplication;
+428 (5) A description of whether the Electric Company or DOEE, or its designee, would
+429 be responsible for implementation of building electrification programs as part of the Program; and
+430 (6) A requirement that the Electric Company relevant implementing entity
+431 submit an implementation plan, within 3 months after the date of the Commission’s order, which
+432 shall include:
+433 (A) A detailed description of how the Electric Company relevant
+434 implementing entity will administer the Program;
+435 (B) Additional information regarding the costs and cost recovery
+436 mechanism for the Program;
+437 (C) Measures to ensure the prudent use of ratepayer funds, including
+438 through the use of a cost-effectiveness test;
+439 (D) An evaluation, measurement, and verification process for the Program;
+440 and
+441 (E) Confirmation that DOEE has reviewed and agreed with the substance
+442 and timing of the implementation plan or a summary of any changes DOEE recommends to the
+443 proposed implementation plan.
+444 (b) The Commission shall review and approve, or approve with modifications, the Electric
+22
+
+ENGROSSED ORIGINAL
+445 Company’s implementation plan within 3 months after receiving the plan.
+446 (c) Nothing in this subsection shall preclude the Commission from developing and
+447 implementing parallel performance incentive mechanisms in addition to the Commission’s
+448 ongoing review and consideration of alternative forms of ratemaking.
+449 Sec. 208. Regional transmission organization.
+450 (a) The Electric Company, and any other person or entity that owns or operates a
+451 transmission line that is designed to carry a voltage in excess of 69,000 volts and is located in the
+452 District shall participate as a member in a regional transmission organization.
+453 (b) By February 1 and August 1 of each year, the Electric Company shall submit a report
+454 to the Commission, which shall also be posted on the Electric Company’s website, of each
+455 recorded vote cast by the Electric Company or an affiliate of the Electric Company at a meeting
+456 of the regional transmission organization during the immediately preceding 6 months.
+457 Sec. 209. Time-of-use tariffs.
+458 (a)(1) Within 6 months after the applicability date of this title, the Electric Company shall
+459 file one or more time-of-use tariffs, to be made available to customers on an opt-in basis, which
+460 shall establish a sufficient price discount for off-peak hours compared to peak hours. The filing
+461 shall include:
+462 (A) An enrollment target to be achieved within 2 years of filing a time-of-
+463 use tariff;
+23
+
+ENGROSSED ORIGINAL
+464 (B) Provisions to ease the transition to a time-of-use tariff for customers in
+465 low-and-moderate income households;
+466 (C) The methodology and relevant grid data sets that were analyzed; and
+467 (D) An assessment of the energy usage implications of the distinction
+468 between different seasons, the costs and benefits of alternative enrollment targets, the need for
+469 customer education, and alignment of rate design with the utility’s cost of serving customers.
+470 (2) The Commission may require the Electric Company to automatically enroll
+471 customers that receive an incentive from the Electric Company in a time-of-use tariff program.
+472 (b)(1) Within 180 days after receiving a proposal filed by the Electric Company to offer a
+473 new time-of-use tariff, the Commission shall finalize a proceeding on the proposal. The
+474 Commission may approve the proposal, approve the proposal with modifications, or deny the
+475 proposal.
+476 (2) The Commission shall issue an order describing the reasons for its decision. If
+477 the Electric Company files its proposal as part of an application for a general rate change, the
+478 Commission may issue its written decision either within the 6-month timeframe specified in this
+479 paragraph or another timeframe that coincides with the Commission’s final decision on the Electric
+480 Company’s application for a general rate change.
+481 (c) Beginning one year after a filing under this section, and on an annual basis thereafter,
+482 the Electric Company shall submit one or more reports based on references to grid data to the
+483 Commission evaluating, at a minimum:
+24
+
+ENGROSSED ORIGINAL
+484 (1) The potential to avoid or defer electric distribution system capital projects, or
+485 achieve other savings for ratepayers, through the use of time-of-use rates, demand-response and
+486 demand-side programs, and renewable on-site generation;
+487 (2) Changes to its existing time-of-use rates, or implementation of new rates, to
+488 enhance customer participation, increase savings for ratepayers, or better align rate design with the
+489 Electric Company’s cost of service; and
+490 (3) The merits and feasibility of transitioning all customers to a time-of-use tariff
+491 on an opt-out basis.
+492 Sec. 210. Public Service Commission certainty and budget constrained consideration of
+493 rates.
+494 (a)(1) Upon the filing of a new rate or change in rate proposed by a public utility and once
+495 the application has been deemed factually sufficient by the Commission, the filing shall take effect
+496 on the date specified in the filing; except, that, if necessary, the Commission may delay the
+497 effective date of the filing not more than 17 months after the date specified in the filing.
+498 (2) Prior to the conclusion of the 17-month delay, the Commission may, after
+499 appropriate notice and an opportunity to be heard, establish a supported temporary rate or charge
+500 that may exceed the existing rate or charge; provided, that the Commission finds such interim relief
+501 is justified by the evidence of record and necessary to ensure safe, adequate, and financially stable
+502 utility service in the District.
+25
+
+ENGROSSED ORIGINAL
+503 (3) Upon the expiration of the suspension or extension period, if the Commission
+504 has not entered a final order, the new rate or change in rate proposed by the public utility shall take
+505 effect on an interim basis until the Commission issues a final order and all revenues collected under
+506 such interim rates shall be subject to accounting, true-up, and refund to the extent the Commission's
+507 eventual final order rejects or modifies the proposed increase.
+508 (b) The Commission shall require each filing for a major change in rates made by a utility
+509 to include, in addition to the recommended proposal, a budget constrained proposal based on
+510 inflation that separately addresses operating expenses, capital expenditures, programmatic or
+511 policy expenditures, commodity supply costs, and taxes. The Commission shall consider whether
+512 the constrained proposal increases the applicant's aggregate revenues by more than the average of
+513 the annual consumer price index increases over the prior 3 years, or an alternative metric that the
+514 Commission’s deems necessary to allow for sufficient ratepayer savings.
+515 Sec. 211. Consideration of capital expenditures in rate proceedings.
+516 (a) As a separate and distinct part of any filing by the Electric Company or the Gas
+517 Company proposing a change in rates or capital expenditures, including accelerated pipeline
+518 replacement programs, pursuant to paragraph 24 or 94 of section 8 of An Act Making
+519 appropriations to provide for the expenses of the government of the District of Columbia for the
+520 fiscal year ending June thirtieth, nineteen hundred and fourteen, and for other purposes, approved
+521 March 4, 1913 (37 Stat. 994; D.C. Official Code § 34-901 or 34-1123), the Electric Company or
+26
+
+ENGROSSED ORIGINAL
+522 Gas Company shall provide a detailed description of any proposed capital expenditure to be
+523 considered in the proceeding.
+524 (b) The description required by subsection (a) of this section shall be provided on a per-
+525 project basis and shall include:
+526 (1) The purpose of and the specific necessity for each proposed capital expenditure;
+527 (2) The total estimated cost of the project;
+528 (3) The expected period of usefulness or asset life of the investment;
+529 (4) The specific location of the project within the District;
+530 (5) The rationale for including the expenditure in the current rate proceeding;
+531 (6) The anticipated benefits to ratepayers and the impact on the safety and reliability
+532 of the distribution system;
+533 (7) The alternative approaches considered to address the purpose or necessity
+534 described in paragraph (1) of this subsection, and the basis for selecting the proposed capital
+535 expenditure over those alternatives;
+536 (8) The current completion status of the project, including whether the project is
+537 complete, under construction, or planned, and the actual or projected in-service date;
+538 (9) Whether the capital expenditure is required to comply with a specific federal,
+539 District, or Commission mandate, and, if so, a citation to that mandate, or whether the expenditure
+540 is discretionary;
+27
+
+ENGROSSED ORIGINAL
+541 (10) If the project has previously been included in a rate proceeding, capital plan,
+542 or cost-recovery filing at a different estimated cost, the original estimated cost and an explanation
+543 for any material variance from the current estimated cost;
+544 (11) Whether any portion of the cost of the capital expenditure has been or will be
+545 recovered through a separate rate, rider, surcharge, or cost-recovery mechanism;
+546 (12) For any capital expenditure related to the safety or reliability of the
+547 distribution system, the risk-based methodology or criteria used to prioritize the project relative to
+548 other candidate projects;
+549 (13) A statement as to how the project impacts the District's climate goals;
+550 (14) Identification of a minimum of one viable non-capital expenditure, non-wires
+551 alternative, or non-pipeline alternative to the proposed expenditure; provided, that, if a capital
+552 expenditure is necessary despite identifying an alternative, the public utility shall explain why it
+553 has proposed a capital expenditure instead of a non-capital expenditure, non-wires alternative, or
+554 non-pipeline alternative; and
+555 (15) For any project proposed to improve electricity reliability in the District, the
+556 utility must quantify how much the project is expected to improve reliability, measured at the
+557 overall system, neighborhood, feeder and substation level.; and
+558 (16) A detailed plan describing how the capital project will include workforce
+559 development opportunities for District residents, and a detailed plan describing how the
+28
+
+ENGROSSED ORIGINAL
+560 capital project will include District Certified Business Enterprises and hiring District
+561 residents.
+562 (c) The Commission shall post the per-project descriptions required by this section on its
+563 public website within 7 days after the Electric Company or Gas Company’s filing.
+564 (d) In any proceeding involving a change in rates, the burden of proof to show that the
+565 proposed rate change related to each specific capital expenditure is reasonable, just, and
+566 nondiscriminatory, shall be on the Electric Company or Gas Company.
+567 (e) Nothing in this section shall be construed to limit or restrict the existing regulatory
+568 authority of the Commission.
+569 Sec. 212. Commission to conduct regular audits of public utilities.
+570 (a) Beginning at the end of the fiscal year of the applicability date of this title, and every 3
+571 years thereafter, the Commission shall conduct a regular audit of each public utility, including:
+572 (1) Market information;
+573 (2) Quality of services and customer satisfaction;
+574 (3) Utility financial information, including:
+575 (A) Valuation schedules,
+576 (B) Capital expenditures and depreciation schedules, and
+577 (C) Operational and other expenses;
+578 (4) Societal impact data;
+579 (5) Affiliate transaction information;
+29
+
+ENGROSSED ORIGINAL
+580 (6) Cost of equity;
+581 (7) Cost of debt; and
+582 (8) Information on compliance with plans for workforce development,
+583 Certified Business Enterprise participation and local hiring.
+584 (89) Any additional information as deemed appropriate by the Commission.
+585 (b) The information collected during an audit required by this section shall be transmitted
+586 to DOEE, OPC, and the Council within 30 days after the completion of the audit.
+587 Sec. 213. Multiyear utility ratemaking.
+588 (a) The Commission shall not approve a requested rate increase that is based on a forecast
+589 test year or years in a rate proceeding until 18 months after the applicability date of this title, or
+590 the Commission has completed a proceeding evaluating whether the current use of forecast test
+591 years, historic test years, or a hybrid model is in the best interests of and protects ratepayers.
+592 (b) In determining whether the Electric Company or Gas Company’s proposed residential
+593 rate or schedule of rates for general distribution service to be established or changed is reasonable,
+594 just, and nondiscriminatory, pursuant to paragraph 2 of section 8 of An Act Making appropriations
+595 to provide for the expenses of the District of Columbia for the fiscal year ending June thirtieth,
+596 nineteen hundred and fourteen, and for other purposes, approved March 4, 1913 (37 Stat. 977;
+597 D.C. Official Code § 34–1101), the Commission, in coordination with DOEE and OPC, shall
+598 balance the interests of the utility investor and the consumer by considering the cumulative
+30
+
+ENGROSSED ORIGINAL
+599 economic impact of the proposed rate or schedule of rates on the Electric Company or Gas
+600 Company’s residential ratepayers.
+601 (c) If the proposed residential rate or schedule of rates will result in an increase of the
+602 Electric Company or Gas Company’s return on equity, the Electric Company and Gas Company
+603 shall conduct and include with its filing, subject to the oversight and discretion of the Commission,
+604 an analysis of the cumulative economic impact of a proposed rate or schedule of rates for general
+605 distribution service on residential ratepayers. The analysis shall consider the following for each
+606 classification of service affected by the proposed rate or schedule of rates and, if applicable, shall
+607 distinguish ratepayers who reside in single-family housing and ratepayers who reside in
+608 multifamily housing:
+609 (1) Ratepayers’ average monthly utility bill for the 18 months ending on the date
+610 before the date the proposed rate or schedule of rates is to take effect;
+611 (2) The approximate range of utility bills from November 1 to March 31 for the
+612 prior 2 years for residential ratepayers who use the utility service for space heating;
+613 (3) The estimated dollar amount and percentage increase in ratepayers’ total utility
+614 bills and the portion of the bill covered by the rate or rate schedule;
+615 (4) The average cost of living and cost of fuel and utilities for the region, District
+616 and, where available, service territory of the Electric Company or Gas Company, as determined
+617 by the Commission using the Consumer Price Index for All Urban Consumers, Washington-
+618 Arlington-Alexandria, DC-VA-MD-WV, as most recently published by the Bureau of Labor
+31
+
+ENGROSSED ORIGINAL
+619 Statistics of the United States Department of Labor, and any other macroeconomic or public utility
+620 risk data as determined by the Commission;
+621 (5) The number of ratepayers receiving energy assistance, including any
+622 government assistance, utility bill discount, or utility arrearage program, that the Electric Company
+623 or Gas Company disconnected for nonpayment in the previous 12 months;
+624 (6) The Electric Company or Gas Company’s data on residential service
+625 disconnection for nonpayment, including the number of ratepayers receiving energy assistance,
+626 including any government assistance, utility bill discount, or utility arrearage program, that the
+627 Electric Company or Gas Company disconnected for nonpayment in the previous 12 months;
+628 (7) The Electric Company or Gas Company’s data on overdue balances, as
+629 determined by the Commission;
+630 (8) The number of ratepayers who have provided a physician’s certificate or notice
+631 from a public health official to the Electric Company or Gas Company, as described in section
+632 311.1 of Title 15 of the District of Columbia Municipal Regulations (15 DCMR § 313.2);
+633 (9) Data on the cost of energy for commercial and industrial customers relative to
+634 the cost of energy for commercial and industrial customers in other states in the region together
+635 with historical trends; and
+636 (10) Any other relevant data, as determined by the Commission, such as indicators
+637 of financial hardship, residential customer energy burden, or affordability of utility bills.
+32
+
+ENGROSSED ORIGINAL
+638 (d) The Commission may issue rules to implement the provisions of this section, including
+639 rules requiring Electric Companies to gather necessary information or data.
+640 (e) The Commission may coordinate with other agencies, including DOEE and OPC, as
+641 well as enter into contracts for additional subject matter consults pursuant to existing authority
+642 under paragraph 95 of section 8 of An Act Making appropriations to provide for the expenses of
+643 the District of Columbia for the fiscal year ending June thirtieth, nineteen hundred and fourteen,
+644 and for other purposes, approved March 4, 1913 (37 Stat. 994; D.C. Official Code § 34–806(b)).
+645 (f) On or before the earlier of 18 months after the applicability date of this title or the
+646 completion of the above proceeding, the Commission shall report to the Council on the results of
+647 the proceeding, including recommendations for legislative action.
+648 Sec. 214. Grid access for building and vehicle electrification.
+649 (a) For the purposes of this section, the term:
+650 (1) “Energization” means connecting a new customer to the electrical grid or
+651 providing upgraded service to an existing customer. The term “energization” does not include
+652 activities related to connecting electricity supply resources.
+653 (2) “Energization time period” means the elapsed time beginning when the Electric
+654 Company receives a complete energization project application and ending when the electric
+655 service is energized.
+656 (3) “Grid Access Report” means a public report, as described in subsection (c)(3)
+657 of this section, annually prepared by the Electric Company and filed with the Commission that
+33
+
+ENGROSSED ORIGINAL
+658 documents the costs and timelines for customers to be energized, and describes actions the Electric
+659 Company has taken to improve the energization process.
+660 (b) To ensure that customers seeking new or upgraded service can connect to the grid
+661 quickly, efficiently, and predictably, the Electric Company shall undertake the following:
+662 (1) Promptly provide new service or upgrade existing service when needed by
+663 customers;
+664 (2) Improve its advanced planning, engineering, and construction of distribution
+665 system facilities to serve customers who need new or upgraded electrical service in a timely
+666 manner;
+667 (3) Ensure sufficient supplies of transformers, switchgear, and other needed
+668 equipment;
+669 (4) Recruit, train, and retain an adequately-sized and qualified workforce; and
+670 (4) Recruit, train, and retain an adequately-sized and qualified workforce
+671 through programs, including paid apprenticeship programs and workforce training
+672 initiatives, and initiatives that prepare District residents for employment with the Electric
+673 Company or any relevant entity; and
+674 (5) Consult with DOEE to develop strategies and tools to assist customers with
+675 avoiding unnecessary service upgrades.
+676 (c) Within 12 months after the applicability date of this title, the Commission shall:
+34
+
+ENGROSSED ORIGINAL
+677 (1) Establish reasonable average and maximum target time periods for energization,
+678 which shall ensure that work is completed in a manner that minimizes delay in meeting the date
+679 requested by customers for new or upgraded service to the greatest extent possible, and which may
+680 vary depending on the complexity and magnitude of work required, and may also recognize any
+681 factors beyond the Electric Company’s control;
+682 (2) Establish an expedited procedure for customers to report energization delays or
+683 unexpected costs to the Commission;
+684 (3) Establish a requirement for the Electric Company to submit a Grid Access
+685 Report, at least annually, which may be consolidated with other required reports, so that the
+686 Electric Company’s performance can be tracked, evaluated, and improved, which shall include the
+687 following information:
+688 (A) The average, median, and standard deviation time between receiving an
+689 application for new or upgraded service and energization;
+690 (B) Explanations for energization time periods that exceed the target
+691 maximum;
+692 (C) Information on average costs for energization for different kinds of
+693 projects and customers;
+694 (D) A description of constraints and obstacles to each type of energization
+695 such as availability of equipment, staffing constraints, and funding needs;
+35
+
+ENGROSSED ORIGINAL
+696 (E) Steps the Electric Company has taken or plans to take to address the
+697 obstacles and constraints identified in the Grid Access Report, and to develop strategies and tools
+698 to assist customers in avoiding potentially unnecessary upgrades; and
+699 (F) Any other information required by the Commission.
+700 (d) If average energization time periods exceed the Commission’s target averages, or if the
+701 Electric Company has a substantial number of energization projects that exceed the Commission’s
+702 target maximums, the Electric Company shall include in its Grid Access Report a strategy for
+703 meeting the targets in the future. The Commission shall review and approve or modify the Electric
+704 Company’s strategy to ensure the Electric Company meets the Commission’s targets promptly.
+705 (e) In each application for a general rate increase, the Electric Company shall include a
+706 detailed analysis of its current processes and qualified staffing levels and future processes and
+707 qualified staffing levels needed to fulfill its responsibilities related to timely energization of service
+708 for customers. The Commission shall ensure that the Electric Company has sufficient and timely
+709 recovery of costs to fulfill its obligations consistent with the requirements of this section.
+710 TITLE III. RETAIL ENERGY MARKET CONSUMER PROTECTION.
+711 Sec. 301. The Retail Electric Competition and Consumer Protection Act of 1999, effective
+712 May 9, 2000 (D.C. Law 13-107; D.C. Official Code § 34-1501 et seq.), is amended as follows:
+713 (a) Section 101 (D.C. Official Code § 34-1501) is amended as follows:
+714 (1) Paragraph (15A) is amended to read as follows:
+715 “(15A) “Department” means the Department of Energy and Environment.”.
+36
+
+ENGROSSED ORIGINAL
+716 (2) Paragraph (15B) is amended to read as follows:
+717 “(15B) “Director” means the Director of the Department or the Director’s
+718 designee.”.
+719 (b) Section 104(c)(1)(D) (D.C. Official Code § 34-1504(c)(1)(D)) is amended by striking
+720 the phrase “in section 107” and inserting the phrase “in sections 107 and 107a” in its place.
+721 (c) Section 107 (D.C. Official Code § 34-1507) is amended as follows:
+722 (1) Subsection (a)(2) is amended to read as follows:
+723 “(2) This restriction shall not apply to lawful disclosures:
+724 “(A) For bill collection or credit rating reporting purposes;
+725 “(B) To a building owner about the energy consumption of a non-residential
+726 tenant of the building; or
+727 “(C) To comply with the reporting requirements of this act.”.
+728 (2) Subsection (b)(2) is amended to read as follows:
+729 “(2) This restriction shall not apply to lawful disclosures for:
+730 “(A) Bill collection or credit rating reporting purposes; or
+731 “(B) Information disclosed in compliance with the reporting requirements
+732 of this act.”.
+733 (d) A new section 107a is added to read as follows:
+734 “Sec. 107a. Consumer protections.
+37
+
+ENGROSSED ORIGINAL
+735 “(a)(1) Notwithstanding any other provision of District law, a market participant shall only
+736 offer electricity supply to residential customers at a price that does not exceed the applicable price
+737 cap established by the Commission pursuant to subsection (b) of this section.
+738 “(2) Residential customers may terminate their supply contracts at any time and
+739 market participants shall not charge residential customers fees or penalties for early termination of
+740 service.
+741 “(3) A market participant shall ensure that its agents, contractors, marketers, or
+742 brokers comply with all legal, statutory, and regulatory requirements that govern the supply and
+743 sale of electricity in the District, including the consumer protections described in this section,
+744 section 107, and within the District of Columbia Municipal Regulations. A market participant shall
+745 be liable for any violation of these requirements committed by its agents, contractors, marketers,
+746 or brokers.
+747 “(b)(1) The Commission shall establish one or more price caps for electricity supplied by
+748 a market participant to residential customers. Except as provided in paragraphs (2) and (3) of this
+749 subsection, the price cap shall not exceed 110% 115% of the price of the standard offer service.
+750 “(2) The Commission may establish a price cap for specific market participants that
+751 exceeds 110% 115% of the price of the standard offer service if:
+752 “(A) The electricity supply is sourced from a tier one renewable source or
+753 tier two renewable source, as those terms are defined in section 3 of the Renewable Energy
+38
+
+ENGROSSED ORIGINAL
+754 Portfolio Standard Act of 2004, effective April 12, 2005 (D.C. Law 15-340; D.C. Official Code §
+755 34-1431); and
+756 “(B) The market participant demonstrates procurement of renewable energy
+757 or renewable energy credits, as described in section 5 of the Renewable Energy Portfolio Standard
+758 Act of 2004, effective April 12, 2005 (D.C. Law 15-340; D.C. Official Code § 34–1433), in excess
+759 of the amount required by the renewable energy portfolio standard established pursuant to section
+760 4 of the Renewable Energy Portfolio Standard Act of 2004, effective April 12, 2005 (D.C. Law
+761 15-340; D.C. Official Code § 34–1432).
+762 “(3)(A) The Commission may grant exemptions from a price cap, or establish a
+763 higher price cap, for specific market participants or types of electricity supply contracts if the
+764 Commission determines that doing so is in the public interest.
+765 “(B) The determination described in subparagraph (A) shall be made in
+766 writing, and may consider the following factors, along with any other factor the Commission
+767 deems relevant:
+768 “(i) Whether a proposed service is new or innovative;
+769 “(ii) The potential for the service to result in long-term savings for
+770 residential customers;
+771 “(iii) Any other energy-related benefits the service may provide,
+772 such as improvements in energy efficiency or the ability of residential customers to manage their
+773 energy costs; and
+39
+
+ENGROSSED ORIGINAL
+774 “(iv) The potential costs or financial risks to customers.
+775 “(C) The Commission shall modify or revoke an exemption or higher price
+776 cap established pursuant to this paragraph if the Commission determines that the present
+777 exemption or higher price cap is no longer in the public interest or is otherwise no longer
+778 warranted.
+779 “(D) The Commission shall act to approve or deny an exemption within 45
+780 days after receipt of a completed application for an exemption.
+781 “(c) A contract that contains a price for electricity supply that exceeds a price cap
+782 established pursuant to this section, including a contract entered into before the Commission
+783 established the price cap, shall:
+784 “(1) Be deemed null and void as against public policy, except as described in
+785 paragraph (2) of this subsection; or
+786 “(2) Not be deemed null and void under this subsection if amended to be in
+787 compliance with the price cap within 60 days after the establishment of the price cap; provided,
+788 that the contract was either entered into before the Commission established the price cap, or entered
+789 into at a price for electricity supply that was in compliance with the price cap initially and then
+790 exceeded the applicable price cap after the price of the standard offer service changed.
+791 “(d)(1) The Commission shall require each market participant to share the standard contract
+792 terms for each contract to be offered to a residential customer on a Commission-approved
+793 comparison website before the contract is offered to the residential customer.
+40
+
+ENGROSSED ORIGINAL
+794 “(2) The Commission shall determine which standard contract terms offered by a
+795 market participant shall be posted to the Commission-approved website.
+796 “(3) The Commission may designate its own website as the Commission-approved
+797 website as either its own website, or another website that assists residential customers in
+798 comparing electricity supply contracts from different market participants as well as default service.
+799 “(4) Market participants shall notify the Commission when standard contract terms
+800 for a new contract are posted to the Commission-approved website, when the standard contract
+801 terms for a contract posted to the Commission-approved website are modified, and when a contract
+802 is removed from the Commission-approved website. The Commission may establish rules
+803 regarding the form, content, and frequency at which such notifications shall be provided to the
+804 Commission.
+805 “(5) The Commission shall ensure that the Commission-approved website
+806 displays the default service price to allow for a complete comparison of options.
+807 “(e)(1) Notwithstanding any other provision of District law, the Commission shall require
+808 market participants to report the following information:
+809 “(A) Name of the market participant;
+810 “(B) Number of distinct rates offered by each market participant and the
+811 price offered for each rate;
+812 “(C) Number of customers subscribed to each rate;
+813 “(D) Sales volume in kilowatt hours (kWh) for each rate;
+41
+
+ENGROSSED ORIGINAL
+814 “(E) Number of customers in arrears and average arrears per customer,
+815 reported by rate;
+816 “(F) Number of customers who switched to and from the market participant
+817 during the reporting period for each rate; and
+818 “(G) Number of customers with different contract lengths for each rate.
+819 “(2)(A) The Commission shall determine which information provided by a market
+820 participant pursuant to paragraph (1) of this subsection shall be deemed confidential for the
+821 purposes of protecting proprietary business information.
+822 “(B) The Commission may direct market participants to submit both
+823 confidential and public versions of any required report, with confidential information redacted
+824 from the public version.
+825 “(C) The Commission shall make available to the public copies of market
+826 participant reports, with all confidential information redacted.
+827 “(D) The Commission shall share, upon request, copies of confidential
+828 versions of market participant reports with the Office of the People’s Counsel, the Office of the
+829 Attorney General, and the Department.
+830 “(3) Nothing in this subsection shall:
+831 “(A) Prohibit the use of confidential information to prepare statistics or
+832 other general data for publication when the statistics or other general data are published in a manner
+833 that prevents identification of particular persons or individual customer account information; or
+42
+
+ENGROSSED ORIGINAL
+834 “(B) Limit the authority of the Commission to establish additional reporting
+835 requirements, including the frequency for reporting of the information in paragraph (1) of this
+836 subsection, or to continue existing reporting requirements.
+837 “(4) The Commission may establish additional reporting requirements for market
+838 participants supplying electricity to residential customers.
+839 “(f) The requirements in subsections (a), (b), and (c) of this section shall not apply to
+840 electricity supplied pursuant to or through:
+841 “(1) The standard offer service;
+842 “(2) A municipal aggregation program under section 115;
+843 “(3) A single-customer or multi-customer microgrid; or
+844 “(4) The District government, the federal government, or their agencies and
+845 instrumentalities.
+846 “(g) The Commission shall issue rules or orders to implement this section within 270 days
+847 after the applicability date of the Guiding Renewable Interconnection and Distribution (GRID)
+848 Amendment Act of 2026, as approved by the Committee on Transportation and the Environment
+849 on DATE, 2026 (Committee print of Bill 26-602).”.
+850 Sec. 302. The Retail Natural Gas Supplier Licensing and Consumer Protection Act of 2004,
+851 effective March 16, 2005 (D.C. Law 15-227; D.C. Official Code § 34-1671.01 et seq.), is amended
+852 as follows:
+43
+
+ENGROSSED ORIGINAL
+853 (a) Section 4(a)(7) (D.C. Official Code § 34-1671.03(a)(7)) is amended by striking the
+854 phrase “terms, except as to price, for” and inserting the phrase “terms for” in its place.
+855 (b) Section 9 (D.C. Official Code § 34-1671.08) is amended as follows:
+856 (1) Subsection (b)(1) is amended as follows:
+857 (A) Subparagraph (A) is amended by striking the phrase “; and” and
+858 inserting a semicolon in its place.
+859 (B) Subparagraph (B) is amended by striking the phrase “a contract without
+860 penalty.” and inserting the phrase “a contract; and” in its place.
+861 (C) A new subparagraph (C) is added to read as follows:
+862 “(C) Permit residential customers to terminate service at any time without
+863 incurring a fee or penalty for early termination of service.”.
+864 (2) Subsection (c) is amended by striking the period and inserting the phrase “;
+865 provided, that a licensed retail natural gas supplier shall not charge a fee or penalty for early
+866 termination of service.” in its place.
+867 (3) Subsection (e) is amended as follows:
+868 (A) Paragraph (4) is amended by striking the phrase “without penalty;” and
+869 inserting a semicolon in its place.
+870 (B) Paragraph (5) is amended by striking the phrase “and any penalty for”
+871 and inserting the word “for” in its place.
+872 (c) A new section 9a is added to read as follows:
+44
+
+ENGROSSED ORIGINAL
+873 “Sec. 9a. Enhanced consumer protections in the residential retail market for natural gas.
+874 “(a)(1) Notwithstanding any other provision of District law, a natural gas supplier shall
+875 only offer natural gas to residential customers at a price that does not exceed the applicable price
+876 cap established by the Commission pursuant to subsection (b) of this section.
+877 “(2) Residential customers may terminate their natural gas supply contracts at any
+878 time and natural gas suppliers shall not charge residential customers fees or penalties for early
+879 termination of service.
+880 “(3) A natural gas supplier shall be responsible for ensuring that its agents,
+881 contractors, marketers, or brokers comply with all legal requirements that apply to the supply and
+882 sale of natural gas in the District, including the consumer protections in this section and section 9,
+883 and associated regulations. A natural gas supplier shall be liable for any violation of these legal
+884 requirements committed by its agents; contractors; marketers; or brokers.
+885 “(b)(1) The Commission shall establish one or more price caps for natural gas supplied by
+886 a natural gas supplier to residential customers. Except as provided in paragraph (2) of this
+887 subsection, the price cap shall not exceed 110% 115% of the price of the gas company’s default
+888 service.
+889 “(2) The Commission may establish exemptions from the price cap, or establish a
+890 price cap that exceeds 110% 115% of the price of the gas company’s default service, for specific
+891 natural gas suppliers or types of natural gas supply contracts; provided, that the Commission
+45
+
+ENGROSSED ORIGINAL
+892 determines that doing so is in the public interest. In making this determination, the Commission
+893 may consider the following factors, along with any other factor the Commission deems relevant:
+894 “(A) Whether a proposed service is new or innovative;
+895 “(B) The potential for the service to result in long-term savings for
+896 residential customers;
+897 “(C) Any other energy-related benefits the service may provide, such as
+898 improvements in energy efficiency or the ability of residential customers to manage their energy
+899 costs; and
+900 “(D) The potential costs or financial risks to customers.
+901 “(3) The Commission may modify or revoke an exemption or a higher price cap
+902 established pursuant to this paragraph if the Commission determines that the exemption or higher
+903 price cap is no longer in the public interest or is otherwise no longer warranted.
+904 “(c) A contract that contains a price for natural gas supply that exceeds an
+905 applicable price cap established pursuant to this section, including a contract entered into before
+906 the Commission established the price cap, shall:
+907 “(1) Be deemed null and void as against public policy; or
+908 “(2) Not be deemed null and void under this subsection if amended to be in
+909 compliance with the price cap within 60 days after the establishment of the price cap; provided,
+910 that the contract was either entered into before the Commission established the price cap, or entered
+46
+
+ENGROSSED ORIGINAL
+911 into at a price for natural gas supply that was in compliance with the price cap initially and then
+912 exceeded the applicable price cap after the price of the gas company’s default service changed.
+913 “(d)(1) The Commission shall require each natural gas supplier to share the standard
+914 contract terms for each contract to be offered to a residential customer on a Commission-approved
+915 comparison website before the contract is offered to the residential customer.
+916 “(2) The Commission shall determine which standard contract terms offered by a
+917 natural gas supplier shall be posted to the Commission-approved website.
+918 “(3) The Commission may designate its own website as the Commission-approved
+919 website as either its own website, or another website that assists residential customers in
+920 comparing natural gas supply contracts from different natural gas suppliers.
+921 “(4) Natural gas suppliers shall notify the Commission when the standard
+922 contract terms for a new contract are posted to the Commission-approved website, when the
+923 standard contract terms for a contract posted to the Commission-approved website are
+924 modified, and when a contract is removed from the Commission-approved website. The
+925 Commission may establish rules regarding the form, content, and frequency at which such
+926 notifications must be provided to the Commission.
+927 “(5) The Commission shall ensure that the Commission-approved website
+928 displays the default service price to allow for a complete comparison of options.
+929 “(e)(1) The Commission shall require natural gas suppliers to report the following
+930 information:
+47
+
+ENGROSSED ORIGINAL
+931 “(A) Name of natural gas supplier;
+932 “(B) Number of distinct rates offered by each natural gas supplier and the
+933 price offered for each rate;
+934 “(C) Number of customers subscribed to each rate;
+935 “(D) Sales volume (therms) for each rate;
+936 “(E) Number of customers in arrears and average arrears per customer,
+937 reported by rate;
+938 “(F) Number of customers who switched to and from the natural gas
+939 supplier during the reporting period for each rate; and
+940 “(G) Number of customers with different contract lengths for each rate.
+941 “(2)(A) The Commission shall determine which information provided by a natural
+942 gas supplier pursuant to paragraph (1) of this subsection shall be deemed confidential for the
+943 purposes of protecting proprietary business information.
+944 “(B) The Commission may direct natural gas suppliers to submit both
+945 confidential and public versions of any required report, with confidential information redacted
+946 from the public version.
+947 “(C) The Commission shall make available to the public copies of natural
+948 gas supplier reports, with all confidential information redacted.
+48
+
+ENGROSSED ORIGINAL
+949 “(D) The Commission shall share, upon request, copies of confidential
+950 versions of supply reports with the Office of the People’s Counsel, the Office of the Attorney
+951 General, and the Department of Energy and Environment.
+952 “(3) Nothing in this subsection shall be construed to:
+953 “(A) Prohibit the use of confidential information to prepare statistics or
+954 other general data for publication when the statistics or other general data are published in a manner
+955 that prevents identification of particular persons or individual customer account information; or
+956 “(B) Limit the authority of the Commission to establish additional reporting
+957 requirements, including the frequency for reporting of the information in paragraph (1) of this
+958 subsection, or to continue existing reporting requirements.
+959 “(f) The requirements in subsections (a), (b), and (c) of this section shall not apply to natural
+960 gas supplied by or through:
+961 “(1) The gas company’s default service;
+962 “(2) A municipal aggregation program for the purchase of natural gas; or
+963 “(3) The District government, the federal government, or the agencies and
+964 instrumentalities of the District government or federal government.
+965 “(g) The Commission may establish additional reporting requirements for natural gas
+966 suppliers supplying natural gas to residential customers.
+967 “(h) The Commission shall issue rules or orders to implement this section within 270 days
+968 after the applicability date the Guiding Renewable Interconnection and Distribution (GRID)
+49
+
+ENGROSSED ORIGINAL
+969 Amendment Act of 2026, as approved by the Committee on Transportation and the Environment
+970 on DATE, 2026 (Committee print of Bill 26-602.”.
+971 (d) Section 12(a)(1)(D) (D.C. Official Code § 34-1671.11(a)(1)(D)) is amended by striking
+972 the phrase “purposes or” and inserting the phrase “purposes, for the reporting requirements in this
+973 act, or” in its place.
+974 TITLE IV. APPLICABILITY; FISCAL IMPACT; EFFECTIVE DATE.
+975 Sec. 401. Applicability.
+976 (a) Titles I and II shall apply upon the date of inclusion of its fiscal effect in an approved
+977 budget and financial plan.
+978 (b) The Chief Financial Officer shall certify the date of inclusion of the fiscal effect in an
+979 approved budget and financial plan and provide notice to the Budget Director of the Council of
+980 the certifications.
+981 (c)(1) The Budget Director shall cause the notices of the certification to be published in the
+982 District of Columbia Register.
+983 (2) The dates of publication of the notices of certification shall not affect the
+984 applicability of this act.
+985 Sec. 402. Fiscal impact statement.
+986 The Council adopts the fiscal impact statement in the committee report as the fiscal impact
+987 statement required by section 4a of the General Legislative Procedures Act of 1975, approved
+988 October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+50
+
+ENGROSSED ORIGINAL
+989 Sec. 403. Effective date.
+990 This act shall take effect after approval by the Mayor (or in the event of veto by the
+991 Mayor, action by the Council to override the veto) and a 30-day period of congressional review as
+992 provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December 24,
+993 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+51

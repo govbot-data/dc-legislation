@@ -1,0 +1,423 @@
+Title: 
+Official Title: 
+Source: versions - Introduction
+Media Type: application/pdf
+
+================================================================================
+
+1 _________________________
+2 Councilmember Charles Allen
+3
+4 A BILL
+5
+6 ________
+7
+8 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+9
+10 _________________________
+11
+12
+13 To amend, on an emergency basis, An Act Making appropriations to provide for the expenses of
+14 the District of Columbia for the fiscal year ending June thirtieth, nineteen hundred and
+15 fourteen, and for other purposes, approved March 4, 1913 to establish new qualifications
+16 and revise the residency requirements for service on the Public Service Commission and
+17 to authorize the installation and use of portable generation devices, and to amend the Retail
+18 Electric Competition and Consumer Protection Act of 1999 to establish protections for
+19 District ratepayers from third-party energy suppliers.
+20
+21 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+22 act may be cited as the “Guiding Renewable Interconnection and Distribution (GRID) Emergency
+23 Amendment Act of 2026”.
+24 TITLE I. PUBLIC SERVICE COMMISSION REFORMS.
+25 Sec. 101. Section 8(97)(a) of An Act Making appropriations to provide for the expenses of
+26 the District of Columbia for the fiscal year ending June thirtieth, nineteen hundred and fourteen,
+27 and for other purposes, approved March 4, 1913 (37 Stat. 974; D.C. Official Code § 34-801), is
+28 amended as follows:
+29 (a) Strike the phrase “No person shall be eligible to the office of commissioner of the Public
+30 Service Commission of the District of Columbia who has not been a bona fide resident of the
+31 District of Columbia for a period of at least 3 years next preceding his appointment or who has
+32 voted or claimed residence elsewhere during such period.” and insert the phrase “A person
+1
+
+33 confirmed to the office of commissioner of the Public Service Commission of the District of
+34 Columbia shall become a resident of the District within 180 days after the effective date of the
+35 individual's confirmation and shall remain a resident of the District for the duration of the term.
+36 An appointee’s failure to become a District resident or to maintain District residency shall result
+37 in the forfeiture of the position to which the person has been appointed.” in its place.
+38 (b) A new subparagraph (4) is added to read as follows:
+39 “(4)(A) The Commission shall include:
+40 “(i) One member with experience in electric grid modernization,
+41 renewable energy, and environmental policy; and
+42 “(ii) One other member with experience in consumer protection.
+43 “(B) Within 90 days after the applicability date of the Guiding Renewable
+44 Interconnection and Distribution (GRID) Emergency Amendment Act of 2026, passed on 1st
+45 reading on December 1, 2026 (Bill 26-XXXX), the Mayor shall:
+46 “(i) First nominate a person to serve as the member with experience
+47 in electric grid modernization, renewable energy, and environmental policy; and
+48 “(ii) Subsequently nominate a person to serve as the member with
+49 experience in consumer protection.”.
+50 TITLE II. CLEAN ENERGY STREAMLINING.
+51 Sec. 201. Definitions.
+52 For the purposes of this title, the term:
+53 (1) “DOEE” means the Department of Energy and the Environment.
+2
+
+54 (2) “Electric Company” shall have the same meaning as provided in paragraph 1 of
+55 section 8 of An Act Making appropriations to provide for the expenses of the government of the
+56 District of Columbia for the fiscal year ending June thirtieth, nineteen hundred and fourteen, and
+57 for other purposes, approved March 4, 1913 (37 Stat. 976; D.C. Official Code § 34-207).
+58 (3) “Interconnection customer” means any individual, entity, or their representative
+59 who has submitted or is seeking to submit a request to connect to the electric distribution system.
+60 (4) “Portable distributed generation device” means a device that:
+61 (A) Generates up to 1,200 watts of AC electricity and is designed to be
+62 connected to and disconnected from a building’s electrical system through a receptacle or other
+63 non-permanent electrical connection;
+64 (B) Is intended primarily to offset part of the customer’s electricity
+65 consumption or support load-shifting;
+66 (C) Meets the most recent version of the National Electrical Code and is
+67 certified by a Nationally Recognized Testing Laboratory, or a combination of standards that
+68 together address plug-in generation safety and grid-parallel by a nationally recognized testing
+69 laboratory; and
+70 (D) Includes a device or feature that prevents the system from energizing
+71 the building's electrical system during a power outage.
+72 (12) “Small Generator Interconnection Rules” means the District of Columbia
+73 Small Generator Interconnection Rules in Chapter 40 of Title 15 of the District of Columbia
+74 Municipal Regulations (15 DCMR § 4000 et seq.).
+75 Sec. 202. Portable solar allowed.
+3
+
+76 (f)(1) Notwithstanding any other provision of law, a portable distributed generation device
+77 shall not be subject to interconnection or net metering requirements unless the owner of a portable
+78 distributed generation device chooses to voluntarily enter into an interconnection or net metering
+79 agreement for use of the portable distributed generation device for parallel grid-export operation.
+80 (2) The Electric Company shall not require a customer using a portable distributed
+81 generation device to:
+82 (A) Obtain approval before installing or using the system;
+83 (B) Be subject to utility application, review, or approval requirements under
+84 the Small Generator Interconnection Rules; provided, that the portable distributed generation
+85 device complies with the most recent version of the National Electrical Code and is certified by a
+86 Nationally Recognized Testing Laboratory, or a combination of standards that together address
+87 plug-in photovoltaic safety and grid-parallel by a nationally recognized testing laboratory;
+88 (C) Pay any fee or charge related to the system; or
+89 (D) Install any additional controls or equipment beyond what is integrated
+90 into the system.
+91 (3) A portable distributed generation device that has a maximum power output of
+92 not more than 391 watts shall be exempt from listing provisions that would require alterations to
+93 the building’s premises, wiring, or electrical panels pursuant to Department of Buildings
+94 requirements.
+95 (4) DOEE shall consult with interested stakeholders to gather input and develop
+96 recommendations regarding the safety standards and requirements applicable to portable
+97 distributed generation devices to ensure safe operation. DOEE shall issue its recommendations
+4
+
+98 within 8 months after the applicability date of this title and publicize results to guide consumer
+99 behavior and safety practices.
+100 (5) No residential property owner in the District shall prohibit a tenant from
+101 installing a portable distributed generation device; except, that the residential property owner
+102 may request reasonable restrictions. At least 14 days prior to installation, a tenant shall provide
+103 notice to the landlord of the tenant’s intent to install a portable distributed generation device and
+104 that identifies the proposed location for installation.
+105 (6) No tenant renting a unit that is subject to ratio utility billing system shall use
+106 or install a portable distributed generation device nor shall a tenant use or install a portable
+107 distributed generation device if it would require alterations to the building's premises, wiring, or
+108 electrical panels without express written approval of the tenant’s landlord.
+109 TITLE III. RETAIL ENERGY MARKET CONSUMER PROTECTION.
+110 Sec. 301. The Retail Electric Competition and Consumer Protection Act of 1999, effective
+111 May 9, 2000 (D.C. Law 13-107; D.C. Official Code § 34-1501 et seq.), is amended as follows:
+112 (a) Section 101 (D.C. Official Code § 34-1501) is amended as follows:
+113 (1) Paragraph (15A) is amended to read as follows:
+114 “(15A) “Department” means the Department of Energy and Environment.”.
+115 (2) Paragraph (15B) is amended to read as follows:
+116 “(15B) “Director” means the Director of the Department or the Director’s
+117 designee.”.
+118 (b) Section 104(c)(1)(D) (D.C. Official Code § 34-1504(c)(1)(D)) is amended by striking
+119 the phrase “in section 107” and inserting the phrase “in sections 107 and 107a” in its place.
+5
+
+120 (c) Section 107 (D.C. Official Code § 34-1507) is amended as follows:
+121 (1) Subsection (a)(2) is amended to read as follows:
+122 “(2) This restriction shall not apply to lawful disclosures:
+123 “(A) For bill collection or credit rating reporting purposes;
+124 “(B) To a building owner about the energy consumption of a non-residential
+125 tenant of the building; or
+126 “(C) To comply with the reporting requirements of this act.”.
+127 (2) Subsection (b)(2) is amended to read as follows:
+128 “(2) This restriction shall not apply to lawful disclosures for:
+129 “(A) Bill collection or credit rating reporting purposes; or
+130 “(B) Information disclosed in compliance with the reporting requirements
+131 of this act.”.
+132 (d) A new section 107a is added to read as follows:
+133 “Sec. 107a. Consumer protections.
+134 “(a)(1) Notwithstanding any other provision of District law, a market participant shall only
+135 offer electricity supply to residential customers at a price that does not exceed the applicable price
+136 cap established by the Commission pursuant to subsection (b) of this section.
+137 “(2) Residential customers may terminate their supply contracts at any time and
+138 market participants shall not charge residential customers fees or penalties for early termination of
+139 service.
+140 “(3) A market participant shall ensure that its agents, contractors, marketers, or
+141 brokers comply with all legal, statutory, and regulatory requirements that govern the supply and
+6
+
+142 sale of electricity in the District, including the consumer protections described in this section,
+143 section 107, and within the District of Columbia Municipal Regulations. A market participant shall
+144 be liable for any violation of these requirements committed by its agents, contractors, marketers,
+145 or brokers.
+146 “(b)(1) The Commission shall establish one or more price caps for electricity supplied by
+147 a market participant to residential customers. Except as provided in paragraphs (2) and (3) of this
+148 subsection, the price cap shall not exceed 115% of the price of the standard offer service.
+149 “(2) The Commission may establish a price cap for specific market participants that
+150 exceeds 115% of the price of the standard offer service if:
+151 “(A) The electricity supply is sourced from a tier one renewable source or
+152 tier two renewable source, as those terms are defined in section 3 of the Renewable Energy
+153 Portfolio Standard Act of 2004, effective April 12, 2005 (D.C. Law 15-340; D.C. Official Code §
+154 34-1431); and
+155 “(B) The market participant demonstrates procurement of renewable energy
+156 or renewable energy credits, as described in section 5 of the Renewable Energy Portfolio Standard
+157 Act of 2004, effective April 12, 2005 (D.C. Law 15-340; D.C. Official Code § 34–1433), in excess
+158 of the amount required by the renewable energy portfolio standard established pursuant to section
+159 4 of the Renewable Energy Portfolio Standard Act of 2004, effective April 12, 2005 (D.C. Law
+160 15-340; D.C. Official Code § 34–1432).
+161 “(3)(A) The Commission may grant exemptions from a price cap, or establish a
+162 higher price cap, for specific market participants or types of electricity supply contracts if the
+163 Commission determines that doing so is in the public interest.
+7
+
+164 “(B) The determination described in subparagraph (A) shall be made in
+165 writing, and may consider the following factors, along with any other factor the Commission
+166 deems relevant:
+167 “(i) Whether a proposed service is new or innovative;
+168 “(ii) The potential for the service to result in long-term savings for
+169 residential customers;
+170 “(iii) Any other energy-related benefits the service may provide,
+171 such as improvements in energy efficiency or the ability of residential customers to manage their
+172 energy costs; and
+173 “(iv) The potential costs or financial risks to customers.
+174 “(C) The Commission shall modify or revoke an exemption or higher price
+175 cap established pursuant to this paragraph if the Commission determines that the present
+176 exemption or higher price cap is no longer in the public interest or is otherwise no longer
+177 warranted.
+178 “(D) The Commission shall act to approve or deny an exemption within 45
+179 days after receipt of a completed application for an exemption.
+180 “(c) A contract that contains a price for electricity supply that exceeds a price cap
+181 established pursuant to this section, including a contract entered into before the Commission
+182 established the price cap, shall:
+183 “(1) Be deemed null and void as against public policy, except as described in
+184 paragraph (2) of this subsection; or
+8
+
+185 “(2) Not be deemed null and void under this subsection if amended to be in
+186 compliance with the price cap within 60 days after the establishment of the price cap; provided,
+187 that the contract was either entered into before the Commission established the price cap, or entered
+188 into at a price for electricity supply that was in compliance with the price cap initially and then
+189 exceeded the applicable price cap after the price of the standard offer service changed.
+190 “(d)(1) The Commission shall require each market participant to share the standard contract
+191 terms for each contract to be offered to a residential customer on a Commission-approved
+192 comparison website before the contract is offered to the residential customer.
+193 “(2) The Commission shall determine which standard contract terms offered by a
+194 market participant shall be posted to the Commission-approved website.
+195 “(3) The Commission may designate the Commission-approved website as either
+196 its own website, or another website that assists residential customers in comparing electricity
+197 supply contracts from different market participants as well as default service.
+198 “(4) Market participants shall notify the Commission when standard contract terms
+199 for a new contract are posted to the Commission-approved website, when the standard contract
+200 terms for a contract posted to the Commission-approved website are modified, and when a contract
+201 is removed from the Commission-approved website. The Commission may establish rules
+202 regarding the form, content, and frequency at which such notifications shall be provided to the
+203 Commission.
+204 “(5) The Commission shall ensure that the Commission-approved website displays
+205 the default service price to allow for a complete comparison of options.
+9
+
+206 “(e)(1) Notwithstanding any other provision of District law, the Commission shall require
+207 market participants to report the following information:
+208 “(A) Name of the market participant;
+209 “(B) Number of distinct rates offered by each market participant and the
+210 price offered for each rate;
+211 “(C) Number of customers subscribed to each rate;
+212 “(D) Sales volume in kilowatt hours (kWh) for each rate;
+213 “(E) Number of customers in arrears and average arrears per customer,
+214 reported by rate;
+215 “(F) Number of customers who switched to and from the market participant
+216 during the reporting period for each rate; and
+217 “(G) Number of customers with different contract lengths for each rate.
+218 “(2)(A) The Commission shall determine which information provided by a market
+219 participant pursuant to paragraph (1) of this subsection shall be deemed confidential for the
+220 purposes of protecting proprietary business information.
+221 “(B) The Commission may direct market participants to submit both
+222 confidential and public versions of any required report, with confidential information redacted
+223 from the public version.
+224 “(C) The Commission shall make available to the public copies of market
+225 participant reports, with all confidential information redacted.
+10
+
+226 “(D) The Commission shall share, upon request, copies of confidential
+227 versions of market participant reports with the Office of the People’s Counsel, the Office of the
+228 Attorney General, and the Department.
+229 “(3) Nothing in this subsection shall:
+230 “(A) Prohibit the use of confidential information to prepare statistics or
+231 other general data for publication when the statistics or other general data are published in a manner
+232 that prevents identification of particular persons or individual customer account information; or
+233 “(B) Limit the authority of the Commission to establish additional reporting
+234 requirements, including the frequency for reporting of the information in paragraph (1) of this
+235 subsection, or to continue existing reporting requirements.
+236 “(4) The Commission may establish additional reporting requirements for market
+237 participants supplying electricity to residential customers.
+238 “(f) The requirements in subsections (a), (b), and (c) of this section shall not apply to
+239 electricity supplied pursuant to or through:
+240 “(1) The standard offer service;
+241 “(2) A municipal aggregation program under section 115;
+242 “(3) A single-customer or multi-customer microgrid; or
+243 “(4) The District government, the federal government, or their agencies and
+244 instrumentalities.
+245 “(g) The Commission shall issue rules or orders to implement this section within 270 days
+246 after the applicability date of the Guiding Renewable Interconnection and Distribution (GRID)
+11
+
+247 Amendment Act of 2026, as approved by the Committee on Transportation and the Environment
+248 on DATE, 2026 (Committee print of Bill 26-602).”.
+249 Sec. 302. The Retail Natural Gas Supplier Licensing and Consumer Protection Act of 2004,
+250 effective March 16, 2005 (D.C. Law 15-227; D.C. Official Code § 34-1671.01 et seq.), is amended
+251 as follows:
+252 (a) Section 4(a)(7) (D.C. Official Code § 34-1671.03(a)(7)) is amended by striking the
+253 phrase “terms, except as to price, for” and inserting the phrase “terms for” in its place.
+254 (b) Section 9 (D.C. Official Code § 34-1671.08) is amended as follows:
+255 (1) Subsection (b)(1) is amended as follows:
+256 (A) Subparagraph (A) is amended by striking the phrase “; and” and
+257 inserting a semicolon in its place.
+258 (B) Subparagraph (B) is amended by striking the phrase “a contract without
+259 penalty.” and inserting the phrase “a contract; and” in its place.
+260 (C) A new subparagraph (C) is added to read as follows:
+261 “(C) Permit residential customers to terminate service at any time without
+262 incurring a fee or penalty for early termination of service.”.
+263 (2) Subsection (c) is amended by striking the period and inserting the phrase “;
+264 provided, that a licensed retail natural gas supplier shall not charge a fee or penalty for early
+265 termination of service.” in its place.
+266 (3) Subsection (e) is amended as follows:
+267 (A) Paragraph (4) is amended by striking the phrase “without penalty;” and
+268 inserting a semicolon in its place.
+12
+
+269 (B) Paragraph (5) is amended by striking the phrase “and any penalty for”
+270 and inserting the word “for” in its place.
+271 (c) A new section 9a is added to read as follows:
+272 “Sec. 9a. Enhanced consumer protections in the residential retail market for natural gas.
+273 “(a)(1) Notwithstanding any other provision of District law, a natural gas supplier shall
+274 only offer natural gas to residential customers at a price that does not exceed the applicable price
+275 cap established by the Commission pursuant to subsection (b) of this section.
+276 “(2) Residential customers may terminate their natural gas supply contracts at any
+277 time and natural gas suppliers shall not charge residential customers fees or penalties for early
+278 termination of service.
+279 “(3) A natural gas supplier shall be responsible for ensuring that its agents,
+280 contractors, marketers, or brokers comply with all legal requirements that apply to the supply and
+281 sale of natural gas in the District, including the consumer protections in this section and section 9,
+282 and associated regulations. A natural gas supplier shall be liable for any violation of these legal
+283 requirements committed by its agents; contractors; marketers; or brokers.
+284 “(b)(1) The Commission shall establish one or more price caps for natural gas supplied by
+285 a natural gas supplier to residential customers. Except as provided in paragraph (2) of this
+286 subsection, the price cap shall not exceed 115% of the price of the gas company’s default service.
+287 “(2) The Commission may establish exemptions from the price cap, or establish a
+288 price cap that exceeds 115% of the price of the gas company’s default service, for specific natural
+289 gas suppliers or types of natural gas supply contracts; provided, that the Commission determines
+13
+
+290 that doing so is in the public interest. In making this determination, the Commission may consider
+291 the following factors, along with any other factor the Commission deems relevant:
+292 “(A) Whether a proposed service is new or innovative;
+293 “(B) The potential for the service to result in long-term savings for
+294 residential customers;
+295 “(C) Any other energy-related benefits the service may provide, such as
+296 improvements in energy efficiency or the ability of residential customers to manage their energy
+297 costs; and
+298 “(D) The potential costs or financial risks to customers.
+299 “(3) The Commission may modify or revoke an exemption or a higher price cap
+300 established pursuant to this paragraph if the Commission determines that the exemption or higher
+301 price cap is no longer in the public interest or is otherwise no longer warranted.
+302 “(c) A contract that contains a price for natural gas supply that exceeds an
+303 applicable price cap established pursuant to this section, including a contract entered into before
+304 the Commission established the price cap, shall:
+305 “(1) Be deemed null and void as against public policy; or
+306 “(2) Not be deemed null and void under this subsection if amended to be in
+307 compliance with the price cap within 60 days after the establishment of the price cap; provided,
+308 that the contract was either entered into before the Commission established the price cap, or entered
+309 into at a price for natural gas supply that was in compliance with the price cap initially and then
+310 exceeded the applicable price cap after the price of the gas company’s default service changed.
+14
+
+311 “(d)(1) The Commission shall require each natural gas supplier to share the standard
+312 contract terms for each contract to be offered to a residential customer on a Commission-approved
+313 comparison website before the contract is offered to the residential customer.
+314 “(2) The Commission shall determine which standard contract terms offered by a
+315 natural gas supplier shall be posted to the Commission-approved website.
+316 “(3) The Commission may designate as the Commission-approved website as either
+317 its own website, or another website that assists residential customers in comparing natural gas
+318 supply contracts from different natural gas suppliers.
+319 “(4) Natural gas suppliers shall notify the Commission when the standard contract
+320 terms for a new contract are posted to the Commission-approved website, when the standard
+321 contract terms for a contract posted to the Commission-approved website are modified, and when
+322 a contract is removed from the Commission-approved website. The Commission may establish
+323 rules regarding the form, content, and frequency at which such notifications must be provided to
+324 the Commission.
+325 “(5) The Commission shall ensure that the Commission-approved website displays
+326 the default service price to allow for a complete comparison of options.
+327 “(e)(1) The Commission shall require natural gas suppliers to report the following
+328 information:
+329 “(A) Name of natural gas supplier;
+330 “(B) Number of distinct rates offered by each natural gas supplier and the
+331 price offered for each rate;
+332 “(C) Number of customers subscribed to each rate;
+15
+
+333 “(D) Sales volume (therms) for each rate;
+334 “(E) Number of customers in arrears and average arrears per customer,
+335 reported by rate;
+336 “(F) Number of customers who switched to and from the natural gas
+337 supplier during the reporting period for each rate; and
+338 “(G) Number of customers with different contract lengths for each rate.
+339 “(2)(A) The Commission shall determine which information provided by a natural
+340 gas supplier pursuant to paragraph (1) of this subsection shall be deemed confidential for the
+341 purposes of protecting proprietary business information.
+342 “(B) The Commission may direct natural gas suppliers to submit both
+343 confidential and public versions of any required report, with confidential information redacted
+344 from the public version.
+345 “(C) The Commission shall make available to the public copies of natural
+346 gas supplier reports, with all confidential information redacted.
+347 “(D) The Commission shall share, upon request, copies of confidential
+348 versions of supply reports with the Office of the People’s Counsel, the Office of the Attorney
+349 General, and the Department of Energy and Environment.
+350 “(3) Nothing in this subsection shall be construed to:
+351 “(A) Prohibit the use of confidential information to prepare statistics or
+352 other general data for publication when the statistics or other general data are published in a manner
+353 that prevents identification of particular persons or individual customer account information; or
+16
+
+354 “(B) Limit the authority of the Commission to establish additional reporting
+355 requirements, including the frequency for reporting of the information in paragraph (1) of this
+356 subsection, or to continue existing reporting requirements.
+357 “(f) The requirements in subsections (a), (b), and (c) of this section shall not apply to natural
+358 gas supplied by or through:
+359 “(1) The gas company’s default service;
+360 “(2) A municipal aggregation program for the purchase of natural gas; or
+361 “(3) The District government, the federal government, or the agencies and
+362 instrumentalities of the District government or federal government.
+363 “(g) The Commission may establish additional reporting requirements for natural gas
+364 suppliers supplying natural gas to residential customers.
+365 “(h) The Commission shall issue rules or orders to implement this section within 270 days
+366 after the applicability date the Guiding Renewable Interconnection and Distribution (GRID)
+367 Amendment Act of 2026, as approved by the Committee on Transportation and the Environment
+368 on DATE, 2026 (Committee print of Bill 26-602.”.
+369 (d) Section 12(a)(1)(D) (D.C. Official Code § 34-1671.11(a)(1)(D)) is amended by striking
+370 the phrase “purposes or” and inserting the phrase “purposes, for the reporting requirements in this
+371 act, or” in its place.
+372 TITLE IV. FISCAL IMPACT; EFFECTIVE DATE.
+373 Sec. 401. Fiscal impact statement.
+17
+
+374 The Council adopts the fiscal impact statement in the committee report as the fiscal impact
+375 statement required by section 4a of the General Legislative Procedures Act of 1975, approved
+376 October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+377 Sec. 402. Effective date.
+378 This act shall take effect after approval by the Mayor (or in the event of veto by the
+379 Mayor, action by the Council to override the veto) and a 30-day period of congressional review as
+380 provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December 24,
+381 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+18

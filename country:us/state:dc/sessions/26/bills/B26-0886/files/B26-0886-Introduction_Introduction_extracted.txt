@@ -1,0 +1,85 @@
+Title: 
+Official Title: 
+Source: versions - Introduction
+Media Type: application/pdf
+
+================================================================================
+
+1 ________________________
+2 Councilmember Charles Allen
+3
+4 A BILL
+5
+6 ________
+7
+8 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+9
+10 ________________
+11
+12
+13 To amend, on an emergency basis, the Commercial Curbside Loading Zone Implementation Act
+14 of 2009 to expand the definition of “curbside space”, to establish acceptable payment
+15 methods for parking in Automated Curbside Management Enforcement System zones, and
+16 to amend Title 18 of the District of Columbia Municipal Regulations to make conforming
+17 amendments.
+18
+19 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+20 act may be cited as the “Automated Curbside Management Enforcement System Emergency
+21 Amendment Act of 2026”.
+22 Sec. 2. Section 3a(e) of the Commercial Curbside Loading Zone Implementation Act of
+23 2009, effective October 22, 2009 (D.C. Law 18-66; D.C. Official Code § 50-2653(e)), is amended
+24 to read as follows:
+25 “(e) For the purposes of this section, the term “curbside space” means:
+26 “(1) The space within a street or road adjacent to the curb designated for parking,
+27 picking up and dropping off passengers, or loading and unloading goods; and
+28 “(2) Any adjacent travel, bus, or bike lanes.”.
+29 Sec. 3. Section 2404 of Title 18 of the District of Columbia Municipal Regulations (18
+30 DCMR§ 2404) is amended as follows:
+31 (a) Subsection 2404.5 is amended by striking the phrase “Immediately after” and inserting
+32 the phrase “Except as provided in §§ 2404.17 and 2404.18, immediately after”
+
+33 (b) Subsection 2404.7 is amended by striking the phrase “in §§ 2404.9, 2406.12, and
+34 2406.18,” and inserting “in §§ 2404.9, 2404.17, 2404.18, 2406.12, and 2406.18,” in its place.
+35 (b) New subsections 2404.17, 2404.18, and 2404.19 are added to read as follows:
+36 “2404.17 Notwithstanding §§ 2404.5, 2404.6, 2404.7, and 2404.8, operators parking
+37 in an Automated Curbside Management Enforcement System zone shall pay for parking based on
+38 the amount of time an operator is parked in the zone in one of the following ways:
+39 “(a) Online payment after receiving an invoice issued by an automated curbside
+40 management enforcement system; or
+41 “(b) Automatic payment through vehicle account registration.
+42 “2404.18 If an operator has chosen to pay via invoice after parking in an Automated
+43 Curbside Management Enforcement System zone, the operator has 30 days after the invoice’s mail
+44 date to pay the invoice amount in full. Failure to pay the invoice during this time will result in a
+45 Notice of Infraction being issued for failure to deposit payment and the operator shall pay the
+46 corresponding fine set forth in 18 DCMR § 2601.1.
+47 “2404.19 Information regarding the automatic payment through vehicle account
+48 registration shall be posted on DDOT’s website and on signage within Automated Curbside
+49 Management Enforcement System zones.”.
+50 Sec. 4. Subsection 9901.1 of Title 18 of the District of Columbia Municipal Regulations
+51 (18 DCMR § 9901.1), is amended as follows:
+52 (a) The definitions of “Automated Curbside Management Enforcement System” and
+53 “Automated Curbside Management Enforcement System Zone” are added after the definition of
+54 “Autocycle” to read as follows:
+
+55 “Automated Curbside Management Enforcement System – a program that manages
+56 the use of curbside space through:
+57 “(1) Cameras, sensors, or other technology that obtain and transmit real-time
+58 information regarding the use of curbside space;
+59 “(2) An automated payment system that can charge, invoice, or otherwise collect
+60 payment from individuals for the lawful use of curbside space; and
+61 “(3) The issuance of fines or the assessment of points against individuals or their
+62 motor vehicles for the unlawful use of curbside space, including parking and other
+63 non- moving violations.
+64 “Automated Curbside Management Enforcement System Zone - a block face of
+65 roadway regulated in whole or in part by an Automated Curbside Management
+66 Enforcement System.”.
+67 Sec. 5. Fiscal impact statement.
+68 The Council adopts the fiscal impact statement of the Budget Director as the fiscal impact
+69 statement required by section 4a of the General Legislative Procedures Act of 1975, approved
+70 October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+71 Sec. 6. Effective date.
+72 This act shall take effect following approval by the Mayor (or in the event of veto by the
+73 Mayor, action by the Council to override the veto) and shall remain in effect for no longer than 90
+74 days, as provided for emergency acts of the Council of the District of Columbia in section 412(a)
+75 of the District of Columbia Home Rule Act, approved December 24, 1973 (87 Stat. 788; D.C.
+76 Official Code § 1-204.12(a)).

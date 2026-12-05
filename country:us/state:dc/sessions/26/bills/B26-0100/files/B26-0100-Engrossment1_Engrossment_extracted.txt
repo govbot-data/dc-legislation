@@ -1,0 +1,236 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3
+4 26-100
+5
+6
+7 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+8
+9 __________
+10
+11 To establish a deferred retirement option program to allow retirement-eligible FEMS and MPD
+12 members to continue working for up to 36 months while redirecting annuity payments to
+13 a notional account held in trust by the District of Columbia Retirement Board.
+14
+15 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+16 act may be cited as the “Deferred Retirement Option Program Amendment Act of 2026”.
+17 Sec. 2. The Policemen and Firemen’s Retirement and Disability Act, approved September
+18 1, 1916 (39 Stat. 718; D.C. Official Code § 5-701 et seq.), is amended as follows:
+19 (a) Section 12(a) (D.C. Official Code § 5-701) is amended by adding a new paragraph
+20 (22) to read as follows:
+21 “(22) “Deferred retirement option program” or “DROP” means the retirement
+22 program established by subsection (h-1)(1).”
+23 (b) Section 12(d) (D.C. Official Code § 5-706) is amended as follows:
+24 (1) Paragraph (1) is amended by striking the phrase “begins after October 29,
+25 1996.” and inserting the phrase “begins after October 29, 1996; provided, that, for a member
+26 participating in the deferred retirement option program established by subsection (h-1)(1) of this
+1
+
+ENGROSSED ORIGINAL
+27 section, deductions and withholding shall be made in accordance with paragraph (1A) of this
+28 subsection” in its place.
+29 (2) A new paragraph (1A) is added to read as follows:
+30 “(1A) There shall be deducted and withheld from each member’s basic salary an
+31 amount equal to 4% of such basic salary for each member participating in the deferred retirement
+32 option program established by subsection (h-1)(1) of this section. These deductions and
+33 withholdings shall be paid into the DROP Administration Fund established by subsection (h-
+34 1)(2) of this section.
+35 (c) A new section 12(h-1) is added to read as follows:
+36 “(h-1) Deferred retirement option program.
+37 “(1) Establishment.
+38 “(A) There is established a deferred retirement option program (DROP)
+39 available to sworn employees of the Metropolitan Police Department or the Fire and Emergency
+40 Medical Services Department who are otherwise eligible to voluntarily retire from service
+41 pursuant to subsection (h) of this section, in accordance with the provisions of this section,
+42 except as otherwise provided for in this subsection. A member may elect to participate in the
+43 DROP by giving not less than 60 days’ written advanced notice to his or her department stating
+44 his or her intention to participate in the DROP and the date on which he or she intends to begin
+45 his or her participation. During participation in the DROP, a member shall be considered retired
+2
+
+ENGROSSED ORIGINAL
+46 for purposes of calculating his or her annuity payment but shall continue to be employed until
+47 such time as the member ceases participation in the DROP.
+48 “(B)(i) There is established as a nonlapsing fund the DROP
+49 Administration Fund (“Fund”) which shall be administered by the District of Columbia
+50 Retirement Board in accordance with sub-subparagraph (iii) of this sub-subparagraph.
+51 “(ii) There shall be deposited into the Fund deductions and
+52 withholdings from the basic salary of members participating in the DROP pursuant to subsection
+53 (d)(1A) of this section.
+54 “(iii) Money in the Fund shall be used to pay operational costs to
+55 administer the DROP, including personal services and IT infrastructure.
+56 “(iv)(I) The money deposited into the Fund but not expended in a
+57 fiscal year shall not revert to the unassigned fund balance of the General Fund of the District of
+58 Columbia at the end of a fiscal year, or at any other time.
+59 “(II) Subject to authorization in an approved budget and
+60 financial plan, any funds appropriated in the Fund shall be continually available without regard
+61 to fiscal year limitation.
+62 “(III) By January 1 and July 1 of each year, the District of
+63 Columbia Retirement Board shall report any funds expended or encumbered from the fund and
+64 the current balance of the fund to the Council, the Mayor, and the Chief Financial Officer.
+65 “(2) Treatment of Annuity Payments while Participating in the DROP.
+3
+
+ENGROSSED ORIGINAL
+66 “(A) While participating in the DROP, any annuity payable to a member
+67 pursuant to subsection (h) of this section shall be deferred and held among the assets of the
+68 District of Columbia Police Officers and Fire Fighters’ Retirement Fund established by section
+69 122(a) of the District of Columbia Retirement Reform Act, approved November 17, 1979 (93
+70 Stat. 866; D.C. Official Code § 1-712(a)); provided, that such deferred annuity payments shall
+71 not accrue interest, investment earnings, or any other return to the benefit of the participant.
+72 Upon ceasing participation in the DROP, the member or his or her designated beneficiary shall
+73 receive a distribution equal to the gross amount of the deferred annuity payments the member
+74 would have received had they separated from service as of the date they entered the DROP in a
+75 lump sum or, at the election of the member, in any other manner consistent with Internal
+76 Revenue Service requirements.
+77 “(B) For the purposes of subsection (c) of this section
+78 “(i) The date of separation upon which the annuity is based shall be
+79 the calendar day prior to the commencement of the member’s participation in the DROP.
+80 “(ii) The sick leave calculation computed under subsection (h)(4)
+81 of this section for a member participating in the DROP shall be computed as an amount equal to
+82 the amount of unused sick leave hours, offset by an equal number of hours that the member may
+83 elect to retain as sick leave during the duration of the member’s participation in the DROP. Sick
+84 leave elected under this sub-subparagraph shall be deducted from the member’s sick leave
+85 balance as of the day the member of commences participation in the DROP; provided, that sick
+4
+
+ENGROSSED ORIGINAL
+86 leave hours shall continue to accrue for each subsequent bi-weekly pay period in accordance
+87 with the rates set forth in the applicable collective bargaining agreement, and any unused sick
+88 leave upon the member’s termination in the DROP shall be forfeited.
+89 “(C) Cost of living adjustments made pursuant to subsection (m) of this
+90 section shall be applied to the annuity of a member participating in the DROP as if the member
+91 had voluntarily retired pursuant to subsection (h) of this section as of the date the member began
+92 participation in the DROP.
+93 “(D) During participation in the DROP:
+94 “(i) A member shall be entitled to continue all existing benefits of
+95 employment under District law; and
+96 “(ii) A member shall benefit from any provision contained
+97 in a collective bargaining agreement entered into during the member’s participation in the
+98 DROP; except, that for the purposes of any retirement provisions contained in a collective
+99 bargaining agreement that were not in place as of the date the employee began participation in
+100 the DROP, the employee shall be treated as having a retirement date as of the date the employee
+101 entered the DROP.
+102 “(3) Ceasing Participation.
+103 “(A)(i) A member’s participation in the DROP shall not exceed a period of 36 months, at which
+104 time the member shall cease employment with his or her employing department.
+5
+
+ENGROSSED ORIGINAL
+105 “(ii) Notwithstanding sub-subparagraph (i) of this
+106 subparagraph, an individual who participated in the DROP may be rehired pursuant to sections 2
+107 and 2a of the Retired Police Officer Redeployment Amendment Act of 1992, effective
+108 September 29, 1992 (D.C. Law 9-163; D.C. Official Code §§ 5-761 and 5-761.01), and section 2
+109 of the Retired Police Officer Public Schools Security Personnel Deployment Amendment Act of
+110 1994, effective July 23, 1994 (D.C. Law 10-136; D.C. Official Code § 5-762), and, for such an
+111 individual, the terms “police officer retired,” “police officer who retired,” “retired police
+112 officer,” and “firefighter retired” in such acts shall mean an officer that ceased employment after
+113 concluding participation in the DROP.
+114 “(B) A member may cease participation in the DROP at any time by
+115 providing his or her department head with 60 days’ advance written notice.
+116 “(C) If a member participating in the DROP is involuntarily
+117 terminated, the member shall cease participation in the DROP.
+118 “(D) If a member participating in the DROP becomes eligible for benefits
+119 under subsection (f) of this section, the member shall cease participation in the DROP. For
+120 purposes of the pension benefit calculated under subsection (f) of this section, the basic salary at
+121 the time of retirement is the basic salary on the day before the member began participating in the
+122 DROP.
+6
+
+ENGROSSED ORIGINAL
+123 “(E) If a member participating in the DROP is retired from the service
+124 pursuant to subsection (h)(2) of this section, the member shall cease participating in the DROP as
+125 of the date of retirement.
+126 “(F) If a member participating in the DROP becomes eligible for benefits
+127 under subsection (g) of this section, the member shall cease participation in the DROP. For
+128 purposes of the pension benefit calculated under subsection (g) of this section, the basic salary at
+129 the time of retirement is the basic salary on the day before the member began participating in the
+130 DROP.
+131 “(G) If a member dies while participating in the DROP, the member shall
+132 be deemed to have ceased participation in the DROP. For purposes of a survivor’s pension
+133 benefit calculated under this act, the pay at the time of death is the basic salary on the day before
+134 the member began participating in the DROP.”
+135 “(H) Members participating in the DROP who are entitled to medical
+136 leave pursuant to sections 623 and 624 of the Fire and Police Medical Leave and Limited Duty
+137 Amendment Act of 2004, effective September 30, 2004 (D.C. Law 15-194; D.C. Official Code
+138 §§ 5-633 and 5-634), shall cease participation in the DROP and separate from employment after
+139 a period of 120 days on medical leave.
+140 “(4) Implementation.
+141
+7
+
+ENGROSSED ORIGINAL
+142 “(A) An employee eligible to participate in the DROP shall not apply to
+143 participate in the DROP before January 1, 2028.
+144 “(B) The Mayor, or his or her designee, shall coordinate implementation
+145 of the DROP among the appropriate District agencies and the District of Columbia Retirement
+146 Board to ensure that the program is operational by January 1, 2028.
+147 “(C)(i) As part of the implementation required by subparagraph (B) of this
+148 paragraph, the Mayor, or his or her designee, shall review the requirements of the DROP and
+149 assist the District and the District of Columbia Retirement Board in developing the
+150 administrative and operational framework necessary to implement the DROP.
+151 “(ii) The work conducted pursuant to sub-subparagraph (i) of this
+152 subparagraph shall include, as appropriate:
+153 “(I) Validation of the program requirements established by
+154 this subsection and identification of applicable federal tax, retirement, and other legal
+155 requirements;
+156 “(II) Development of procedures governing application for,
+157 enrollment in, participation in, and cessation of participation in the DROP;
+158 “(III) Allocation of administrative responsibilities among
+159 the District of Columbia Retirement Board, the Department of Human Resources, employing
+160 agencies, and other District agencies;
+8
+
+ENGROSSED ORIGINAL
+161 “(IV) Development of necessary forms, notices, payroll
+162 procedures, recordkeeping requirements, data exchanges, and benefit-processing procedures; and
+163 “(V) Identification of information-technology, accounting,
+164 and other operational changes necessary for the District of Columbia Retirement Board and
+165 District agencies to administer the DROP.
+166 “(D) Any experience study conducted by the District of Columbia
+167 Retirement Board concerning the actual experience and actuarial assumptions of the replacement
+168 retirement plans shall include an evaluation of the actuarial experience of the DROPand its effect
+169 on the Police Officers and Fire Fighters’ Retirement Fund.
+170 “(E) Nothing in this paragraph shall be construed to alter the authority of
+171 the District of Columbia Retirement Board to administer the DROP or to manage and control the
+172 Police Officers and Fire Fighters’ Retirement Fund under applicable law.
+173 (d) Section 12(n)(5) (D.C. Official Code § 5-723) is amended by striking the phrase “The
+174 provisions of this subsection shall not apply to an annuitant employed by the District of
+175 Columbia government under the Retired Police Officer Redeployment Amendment Act of 1992
+176 or the Detective Adviser Act of 2004” and inserting the phrase “The provisions of this subsection
+177 shall not apply to an annuitant employed by the District of Columbia government under the
+178 Retired Police Officer Redeployment Amendment Act of 1992, or the Detective Adviser Act of
+179 2004, or pursuant to the deferred retirement option program established by subsection (h-1)(1) of
+180 this section” in its place.
+9
+
+ENGROSSED ORIGINAL
+181 Sec. 3. Applicability.
+182 (a) This act shall apply upon the date of inclusion of its fiscal effect in an approved
+183 budget and financial plan.
+184 (b) The Chief Financial Officer shall certify the date of the inclusion of the fiscal effect in
+185 an approved budget and financial plan and provide notice to the Budget Director of the Council
+186 of the certification.
+187 (c)(1) The Budget Director shall cause the notice of the certification to be published in
+188 the District of Columbia Register.
+189 (2) The date of publication of the notice of the certification shall not affect the
+190 applicability of this act.
+191 Sec. 4. Fiscal impact statement.
+192 The Council adopts the fiscal impact statement in the committee report as the fiscal
+193 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+194 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+195 Sec. 5. Effective date.
+196 This act shall take effect following approval by the Mayor (or in the event of veto by the
+197 Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+198 as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+199 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+10

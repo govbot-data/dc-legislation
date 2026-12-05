@@ -1,0 +1,304 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-428
+4
+5 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+6
+7 _______________
+8
+9 To prohibit the employment of minors younger than 14 years of age, to regulate the hours of
+10 employment of minors between the ages of 14 and 17, to require that employers post
+11 notice of the regulations for employment of minors, to prohibit the employment of minors
+12 in occupations deemed dangerous, to provide for the Mayor to issue rules identifying
+13 certain places of employment and occupations deemed dangerous, to require the Mayor
+14 to hold public hearings prior to issuing rules identifying certain places of employment
+15 and occupations deemed dangerous, to require that employers procure a work permit or
+16 special occupation permit for each minor employed, to require the Department of
+17 Employment Services to issue work permits and special occupation permits to minors, to
+18 require that the department of Employment Services maintain records of issued permits,
+19 to regulate the employment of minors in special occupations, to require that employers
+20 provide the Department of Employment Services with proof of an employee’s age upon
+21 demand, to require that the Department of Employment Services enforce this title and
+22 assess administrative penalties, to provide for the Department of Employment Services to
+23 inspect workplaces where minors are employed, to provide for the Department of
+24 Employment Services to revoke a minor’s work permit, to provide for the Attorney
+25 General to bring civil actions under this title, and to repeal An Act to regulate the
+26 employment of minors within the District of Columbia.
+27
+28 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+29 act may be cited as the “Youth Work Permit and Employment Protection Act of 2026”.
+30 TITLE I. YOUTH WORK PERMIT AND EMPLOYMENT PROTECTION
+31 Sec. 102. Definitions.
+32 For the purposes of this title, the term:
+33 (1) “Department” means the Department of Employment Services.
+1
+
+ENGROSSED ORIGINAL
+34 (2) “Employ” means to suffer or permit to work for renumeration.
+35 (3) “Employable minor” means a minor who is at least 14 years of age.
+36 (4) “Employer” means an individual, firm, association, or corporation that
+37 employs another individual in the District, except that the term employer shall not include the
+38 District government or the federal government.
+39 (5) “Infant” means an individual younger than 12 months of age.
+40 (6) “Minor” means an individual younger than 18 years of age.
+41 (7) “Special occupation” means employment where the primary duties involve:
+42 (A) Performance on the stage of a licensed theater within the District in a
+43 professional theatrical production;
+44 (B) Performance in a musical or dance recital or concert;
+45 (C) Participation in a radio or television program;
+46 (D) Participation in a motion picture, video, or other media production; or
+47 (E) Participation in a circus.
+48 (8) “In session” means any week when the District of Columbia Public School
+49 systems hold regular, non-summer school classes.
+50 Sec. 103. Employment of minors.
+51 (a) A minor younger than 14 years of age shall not be employed in the District, except in:
+52 (1) Irregular or casual work usual to the home of an employer such as babysitting;
+53 (2) Work for a business owned solely by the minor’s parent or guardian; provided
+2
+
+ENGROSSED ORIGINAL
+54 that such employment shall not be specifically prohibited by a provision of this title or by a
+55 regulation promulgated pursuant to this title or by a federal law or regulation.
+56 (b) A minor who is 14 or 15 years of age shall not be employed:
+57 (1) For more than:
+58 (A) 3 hours on a school day, including Fridays;
+59 (B) 8 hours on a non-school day; or
+60 (C) 18 hours in any one week when school is in session;
+61 (D) 40 hours in any one week when school is not in session; and
+62 (2) Before 7:00 a.m. or after 7:00 p.m. of any day; provided, that between June 1
+63 and Labor Day when school is not in session, a minor 14 or 15 years of age may be employed
+64 until 9:00 p.m.
+65 (c) A minor who is 16 or 17 years of age shall not be employed:
+66 (1) For more than:
+67 (A) 6 consecutive days in any one week;
+68 (B) 48 hours in any one week; or
+69 (C) 8 hours in any one day; and
+70 (2) Before 6:00 a.m. or after 11:30 p.m. of any day.
+71 (d) An employable minor shall not be employed during the school hours of the school at
+72 which the minor is enrolled, unless the employable minor is engaged in approved work study
+73 programming, has been excused from further attendance at school, or is allowed flexible study
+3
+
+ENGROSSED ORIGINAL
+74 school hours pursuant to Article II, section I of An Act To provide for compulsory school
+75 attendance, for the taking of a school census in the District of Columbia, and for other purposes,
+76 approved February 4, 1925 (43 Stat. 806; D.C. Official Code § 38-202).
+77 (e) The provisions of this subsection shall not apply to a minor with a valid special
+78 occupation permit issued pursuant to section 108.
+79 Sec. 104. Notice and recordkeeping.
+80 (a)(1) An employer who employs a minor, other than pursuant to section 103(a), shall
+81 keep a notice of the requirements of this title, and of any regulation promulgated by the Mayor
+82 pursuant to section 111, posted in a conspicuous and accessible place in or about the premises at
+83 which the minor is employed.
+84 (2) The Department shall provide the notice required pursuant to paragraph (1) of
+85 this subsection to an employer upon request, and shall include at minimum the following
+86 information:
+87 (A) The hours of work for minors as provided under this title or
+88 regulations issued pursuant to it;
+89 (B) The occupations prohibited to minors under federal and District law or
+90 regulations; and
+91 (C) The minimum wages for minors.
+4
+
+ENGROSSED ORIGINAL
+92 (b) An employer who employs a minor, other than pursuant to section 103(a), shall keep
+93 a list of all minors employed, and an accurate time record showing the hours each minor began
+94 and ended work each day, accessible in the place of employment.
+95 Sec. 105. Employment dangerous or prejudicial to life prohibited; Mayor to hold public
+96 hearing.
+97 (a) A minor shall not be employed in a place of employment or in an occupation that the
+98 U.S. Secretary of Labor, pursuant to the Fair Labor Standards Act, approved June 25, 1938 (29
+99 U.S.C. § 201 et seq.), or the Mayor pursuant to rulemaking, has determined is dangerous or
+100 prejudicial to the life, health, safety, or welfare of minors.
+101 (b) An employable minor shall not be employed in operating a freight or nonautomatic
+102 elevator, or in a quarry, tunnel, or excavation.
+103 (c) An employable minor younger than 16 years of age shall not be employed in any of
+104 the following occupations:
+105 (1) In the operation of machinery operated by power other than hand or foot
+106 power; or
+107 (2) In or assisting in oiling, wiping, or cleaning machinery.
+108 (d) Subsection (c) of this section shall not apply to a vocational education program or
+109 training administered or otherwise approved by the Mayor.
+110 (e) The Mayor, pursuant to Title I of the District of Columbia Administrative Procedure
+5
+
+ENGROSSED ORIGINAL
+111 Act, approved October 21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 et seq.), shall issue
+112 rules identifying places of employment and occupations deemed dangerous or prejudicial to the
+113 life, health, safety, or welfare of minors. In addition to the requirements of the District of
+114 Columbia Administrative Procedure Act, approved October 21, 1968 (82 Stat. 1204; D.C.
+115 Official Code § 2-501 et seq.), before adopting or repealing a rule authorized pursuant to this
+116 subsection, the Mayor shall hold at least one public hearing on the proposed rule or repeal.
+117 Sec. 106. Application for work permit.
+118 (a) The Department shall develop and maintain an online system through which minors
+119 may access a work permit or special occupation permit application that can be signed and
+120 submitted to an employer with proof of age.
+121 (b) Acceptable proof of a minor’s age includes:
+122 (1) A birth certificate, attested transcript issued by a registrar of vital statistics or
+123 other officer charged with the duty of recording births;
+124 (2) A record of age as given in the records of the school first attended by the
+125 minor, if obtainable, or in the earliest available school census;
+126 (3) A baptismal record or duly certified transcript thereof showing the date of
+127 birth and place of baptism of the minor;
+128 (4) Valid passport; or
+129 (5) Other documentary evidence determined acceptable by the Department.
+130 Sec. 107. Work permit required.
+6
+
+ENGROSSED ORIGINAL
+131 (a) Except for minors employed pursuant to section 103(a), no employable minor may be
+132 employed unless the employer procures a work permit or special occupation permit pursuant to
+133 this title.
+134 (b) The work permit or special occupation permit required by this title shall include the
+135 following:
+136 (1) The minor’s name, date of birth, place of residence, grade last
+137 completed, the evidence the employer accepted as proof of the minor’s age, and any other details
+138 necessary for the identification of the minor;
+139 (2) The name and address of the employer for whom the work permit or special
+140 occupation permit authorizes the minor to be employed;
+141 (3) The nature of the specific occupation in which the minor will be employed;
+142 (4) A unique number assigned to the work permit or special occupation permit,
+143 and the date of its issue; and
+144 (5) The signature of the employer.
+145 (c)(1) Each work permit shall be signed by the minor, if the minor is 16 years of age or
+146 older. If the minor is under 16 years of age, the permit shall be signed by the minor, age
+147 permitting, and the minor’s parent or legal guardian.
+148 (2) All special occupation permits issued pursuant to section 108 shall be signed
+149 by the minor, age permitting, and the parent or guardian, and agent if applicable, of the minor for
+150 whom it is issued.
+7
+
+ENGROSSED ORIGINAL
+151 (d)(1) For each minor employed, the employer shall maintain a record containing a copy
+152 of the signed permit and a copy of any application materials, including the evidence of age, at the
+153 place of employment. Such permit shall be accessible to an inspector or other person authorized
+154 to enforce this title.
+155 (2) An employer shall submit the appropriate signed permits to the Department
+156 within 14 days after the first day of employing a minor.
+157 (3) The Department shall maintain a record of all submitted permits and annually,
+158 between June 15 and July 15, conduct an audit of all work permits and special occupation
+159 permits submitted by employers in the 365 days preceding the last day of the audit period,
+160 including those submitted during the June 15 to July 15 audit period. .
+161 (e) A work permit or special occupation permit shall only be valid for the employer and
+162 specific occupation designated on the permit.
+163 Sec. 108. Special occupation permits for minors employed in special occupations.
+164 (a) A minor may be employed in a special occupation; provided that the employer
+165 procures a special occupation permit, which shall comport with the requirements of this section
+166 and sections 106 and 107, except as provided in this section.
+167 (b) An application for a special occupation permit shall be made by the parent or
+168 guardian, and by the agent or employer if applicable, of the minor to the Department. The
+169 Department shall only issue a special occupation permit if the Department is satisfied that
+170 adequate provisions have been made for the educational instruction of the minor, for
+8
+
+ENGROSSED ORIGINAL
+171 safeguarding the minor’s health, and for the proper supervision of the minor. The Department
+172 may require the employer to provide the necessary resources to satisfy the requirements of this
+173 subsection.
+174 Sec. 109. Employer to furnish, on demand, proof of age of an employee.
+175 (a) Upon reasonable suspicion that an employee is a minor for whom a work permit or
+176 special occupation permit is not on file, the Department may issue a written notice to the
+177 employee’s employer requesting proof of the employee’s age, consistent with section 106(b).
+178 (b) The notice shall be served on the employer by personal service to the employer or
+179 employer’s representative, or by certified mail.
+180 (c) If the employer does not provide proof of the employee’s age within 10 days after
+181 receiving notice, the employer shall cease employing the employee until the Department receives
+182 proof of the employee’s age.
+183 Sec. 110. Enforcement and penalties.
+184 (a)(1) The Department shall administer and enforce the provisions of this title, including
+185 by conducting sua sponte and complaint-initiated investigations into whether violations have
+186 occurred, holding hearings, and instituting actions for penalties.
+187 (2)(A) The Department, its inspectors, and any other person authorized to enforce
+188 this title may visit and inspect, at any time, all places where minors are reasonably believed to be
+189 employed, and shall have authority to enter any place or establishment covered by the terms of
+190 this title for the purposes of enforcing this title.
+9
+
+ENGROSSED ORIGINAL
+191 (B) The Department, its inspectors, and any other person authorized to
+192 enforce this title shall have access to any records necessary to enforce this title upon demand;
+193 provided, that an employer or individual may not be found to be in violation of this subparagraph
+194 unless the employer had an opportunity to challenge the demand before a judge, including an
+195 administrative law judge.
+196 (b)(1)(A) The Department shall assess an administrative penalty against an employer or
+197 individual who:
+198 (i) Employs a minor in violation of this title, or of a regulation
+199 promulgated pursuant to this title;
+200 (ii) Interferes with the Department, its employees, or any other
+201 person authorized by the District to inspect places of employment of minors; or
+202 (iii) Otherwise violates the provisions of this title.
+203 (B) Each day during which a violation of this title occurs or continues to
+204 occur shall constitute a separate violation.
+205 (2)(A) The administrative penalty assessed pursuant to this subsection shall not
+206 exceed $1,000 for each violation of this title; provided, that the Department shall assess an
+207 administrative penalty not to exceed $10,000 for each violation of this title that results in the
+208 employment of a minor who is injured or dies in the course of that employment.
+209 (B) The Department may not collect an administrative penalty under this
+210 subsection unless the Department has provided the employer or individual alleged to have
+10
+
+ENGROSSED ORIGINAL
+211 violated this title notification of the violation, notification of the amount of the administrative
+212 penalty to be imposed, and an opportunity to request a formal hearing held pursuant to the
+213 Administrative Procedure Act, approved October 21, 1968 (82 Stat. 1204; D.C. Official Code §
+214 2-501 et seq.).
+215 (c)(1) If a minor is employed in violation of any of the provisions of this title, or of any
+216 regulation promulgated by the Mayor pursuant to this title, the Department shall revoke the
+217 minor’s work permit or special occupation permit, and shall order the minor’s employer to
+218 immediately cease employing the minor.
+219 (2) If the minor is younger than 16 years of age, the Department shall notify the
+220 minor’s parent, guardian, or custodian.
+221 (d)(1) The Attorney General shall have the power to investigate whether violations of this
+222 title have occurred, to administer oaths and examine witnesses under oath, to issue subpoenas, to
+223 compel the attendance of witnesses and the production of papers, books, accounts, records,
+224 payrolls, documents, and testimony, and to take depositions and affidavits in connection with any
+225 such investigation.
+226 (2) The Attorney General, acting in the public interest, including the need to deter
+227 future violations, may bring a civil action in a court of competent jurisdiction against an
+228 employer or other person for violating this title for restitution or for injunctive, compensatory, or
+229 other authorized relief for any individual or for the public at large. Upon prevailing in court, the
+230 Attorney General shall be entitled to:
+11
+
+ENGROSSED ORIGINAL
+231 (A) Reasonable attorneys' fees and costs; and
+232 (B) Statutory penalties equal to any administrative penalties provided by
+233 law.
+234 (3) A person to whom a subpoena authorized by this subsection has been issued
+235 shall have the opportunity to move to quash or modify the subpoena in the Superior Court of the
+236 District of Columbia. In case of failure of a person to comply with any subpoena lawfully issued
+237 under this subsection, or on the refusal of a witness to testify to any matter regarding which he or
+238 she may be lawfully interrogated, it shall be the duty of the Superior Court of the District of
+239 Columbia, or any judge thereof, upon application by the Attorney General, to compel obedience
+240 by attachment proceedings for contempt, as in the case of disobedience of the requirements of a
+241 subpoena issued from the Court or a refusal to testify therein.
+242 Sec. 111. Rules.
+243 The Mayor, pursuant to Title I of the District of Columbia Administrative Procedure Act,
+244 approved October 21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 et seq.), shall issue rules
+245 to implement the provisions of this title, including rules governing the hours and working
+246 conditions of minors employed in special occupations.
+247 TITLE II. REPEALER AND STANDARD PROVISIONS
+248 Sec. 201. An Act to regulate the employment of minors within the District of Columbia,
+249 Approved May 29, 1928 (45 Stat. 998; D.C. Official Code § 32-201 et seq.), is repealed.
+250 Sec. 202. Fiscal impact statement.
+12
+
+ENGROSSED ORIGINAL
+251 The Council adopts the fiscal impact statement in the committee report as the fiscal
+252 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+253 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+254 Sec. 203. Effective date.
+255 This act shall take effect following approval by the Mayor (or in the event of veto by the
+256 Mayor. Action by the Council to override the veto) and a 30-day period of congressional review
+257 as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+258 24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+13

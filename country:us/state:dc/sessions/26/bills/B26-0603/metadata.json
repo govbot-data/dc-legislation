@@ -1,7 +1,7 @@
 {
   "legislative_session": "26",
   "identifier": "B26-0603",
-  "title": "Body-Worn Camera Transparency for Use of Force Amendment Act of 2026",
+  "title": "Body-Worn Camera Transparency for Use of Force Amendment Act of 2026 (now known as \"Trust in Local Law Enforcement and Federal Accountability Omnibus Amendment Act of 2026\")",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -89,6 +89,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-27T20:46:59Z"
+      }
+    },
+    {
+      "description": "First Reading, CC",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:04Z"
       }
     }
   ],
@@ -178,7 +190,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:46:59Z",
+    "logs_latest_update": "2026-12-05T14:14:04Z",
     "text_extraction_latest_update": "2026-11-27T20:50:01.663695Z"
   }
 }

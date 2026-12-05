@@ -96,6 +96,18 @@
         "reading-1"
       ],
       "related_entities": []
+    },
+    {
+      "description": "Final Reading, CC",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:03Z"
+      }
     }
   ],
   "sponsorships": [
@@ -251,7 +263,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:46:59Z",
+    "logs_latest_update": "2026-12-05T14:14:03Z",
     "text_extraction_latest_update": "2026-11-27T20:49:14.232803Z"
   }
 }

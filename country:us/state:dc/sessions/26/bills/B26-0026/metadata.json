@@ -109,6 +109,18 @@
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": []
+    },
+    {
+      "description": "First Reading, CC",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:03Z"
+      }
     }
   ],
   "sponsorships": [
@@ -167,7 +179,7 @@
       "note": "Committee Markup",
       "links": [
         {
-          "url": "https://lims.dccouncil.gov/downloads/LIMS/56857/Committee_Report/B26-0026-Committee_Report1.pdf?Id=250444",
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/56857/Committee_Report/B26-0026-Committee_Report1.pdf?Id=251116",
           "media_type": "application/pdf"
         }
       ],
@@ -194,7 +206,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:46:59Z",
+    "logs_latest_update": "2026-12-05T14:14:03Z",
     "text_extraction_latest_update": "2026-11-27T20:49:31.556513Z"
   }
 }

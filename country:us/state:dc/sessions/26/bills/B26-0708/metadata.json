@@ -102,6 +102,30 @@
       "_processing": {
         "log_file_created": "2026-11-27T21:38:40Z"
       }
+    },
+    {
+      "description": "Amendment (Mendelson)",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:04Z"
+      }
+    },
+    {
+      "description": "Final Reading",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:04Z"
+      }
     }
   ],
   "sponsorships": [
@@ -121,6 +145,17 @@
       "links": [
         {
           "url": "https://lims.dccouncil.gov/downloads/LIMS/62162/Introduction/B26-0708-Introduction.pdf?Id=241417",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Engrossment",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62162/Meeting1/Engrossment/B26-0708-Engrossment1.pdf?Id=251102",
           "media_type": "application/pdf"
         }
       ],
@@ -150,6 +185,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Committee Markup",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62162/Committee_Report/B26-0708-Committee_Report1.pdf?Id=251019",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
@@ -171,7 +217,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:38:40Z",
+    "logs_latest_update": "2026-12-05T14:14:04Z",
     "text_extraction_latest_update": "2026-11-27T21:41:26.776657Z"
   }
 }

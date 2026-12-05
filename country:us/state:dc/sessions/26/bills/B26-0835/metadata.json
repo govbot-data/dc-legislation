@@ -1,7 +1,7 @@
 {
   "legislative_session": "26",
   "identifier": "B26-0835",
-  "title": "Supporting Survivors of Domestic Violence and Abuse Amendment Act of 2026",
+  "title": "Supporting Survivors of Domestic Violence and Abuse Amendment Act of 2026 (now known as \"Supporting Survivors Omnibus Amendment Act of 2026\")",
   "from_organization": "~{\"classification\": \"legislature\"}",
   "classification": [
     "bill"
@@ -89,6 +89,42 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-27T21:38:40Z"
+      }
+    },
+    {
+      "description": "Amendment (Pinto)",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:03Z"
+      }
+    },
+    {
+      "description": "Amendment (Allen-Pinto)",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:03Z"
+      }
+    },
+    {
+      "description": "First Reading",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:03Z"
       }
     }
   ],
@@ -212,6 +248,28 @@
       "classification": ""
     },
     {
+      "note": "Amendment (Pinto)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62622/Meeting1/Amendment/B26-0835-Amendment1.pdf?Id=251160",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment (Allen-Pinto)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62622/Meeting1/Amendment/B26-0835-Amendment2.pdf?Id=251278",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Committee Markup",
       "links": [
         {
@@ -242,7 +300,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:38:40Z",
+    "logs_latest_update": "2026-12-05T14:14:03Z",
     "text_extraction_latest_update": "2026-11-27T21:41:22.009634Z"
   }
 }

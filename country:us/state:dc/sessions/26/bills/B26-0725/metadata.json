@@ -90,6 +90,30 @@
       "_processing": {
         "log_file_created": "2026-10-22T10:16:42Z"
       }
+    },
+    {
+      "description": "Amendment (Henderson)",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:04Z"
+      }
+    },
+    {
+      "description": "First Reading",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:04Z"
+      }
     }
   ],
   "sponsorships": [
@@ -169,6 +193,17 @@
       "classification": ""
     },
     {
+      "note": "Amendment (Henderson)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62242/Meeting1/Amendment/B26-0725-Amendment1.pdf?Id=251196",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Committee Markup",
       "links": [
         {
@@ -199,7 +234,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-10-22T10:16:42Z",
+    "logs_latest_update": "2026-12-05T14:14:04Z",
     "text_extraction_latest_update": "2026-10-22T10:18:17.110731Z"
   }
 }

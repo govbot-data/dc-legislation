@@ -130,6 +130,30 @@
         "reading-1"
       ],
       "related_entities": []
+    },
+    {
+      "description": "Amendment (Nadeau)",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:03Z"
+      }
+    },
+    {
+      "description": "Final Reading",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:03Z"
+      }
     }
   ],
   "sponsorships": [
@@ -245,6 +269,17 @@
       "classification": ""
     },
     {
+      "note": "Amendment (Nadeau)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/61036/Meeting2/Amendment/B26-0556-Amendment1.pdf?Id=251191",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
       "note": "Committee Markup",
       "links": [
         {
@@ -275,7 +310,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:46:59Z",
+    "logs_latest_update": "2026-12-05T14:14:03Z",
     "text_extraction_latest_update": "2026-11-27T20:49:52.815782Z"
   }
 }

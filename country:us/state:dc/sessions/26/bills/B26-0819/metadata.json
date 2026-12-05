@@ -28,7 +28,7 @@
       }
     },
     {
-      "description": "Notice of Public Hearing filed in the Office of Secretary by Housing",
+      "description": "Notice of Public Hearing filed in the Office of Secretary by Human Services",
       "date": "2026-09-29T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [
@@ -84,7 +84,7 @@
       }
     },
     {
-      "description": "Public Hearing on B26-0819",
+      "description": "Public Hearing on B26-0819 View Public Hearing Record",
       "date": "2026-10-22T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
@@ -136,6 +136,30 @@
       "_processing": {
         "log_file_created": "2026-11-27T21:38:41Z"
       }
+    },
+    {
+      "description": "Amendment (Holtz)",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "amendment-introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:04Z"
+      }
+    },
+    {
+      "description": "First Reading",
+      "date": "2026-12-01T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:04Z"
+      }
     }
   ],
   "sponsorships": [
@@ -164,7 +188,7 @@
   ],
   "documents": [
     {
-      "note": "Notice of Public Hearing filed in the Office of Secretary by Housing",
+      "note": "Notice of Public Hearing filed in the Office of Secretary by Human Services",
       "links": [
         {
           "url": "https://lims.dccouncil.gov/downloads/LIMS/62589/Hearing_Notice/B26-0819-Hearing_Notice1.pdf?Id=246567",
@@ -179,6 +203,28 @@
       "links": [
         {
           "url": "https://lims.dccouncil.gov/downloads/LIMS/Committee Meetings/1462/Meeting_Notice/Meeting_Notice_1.pdf?Id=248275",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Public Hearing on B26-0819 View Public Hearing Record",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62589/Hearing_Record/B26-0819-Hearing_Record1.pdf?Id=251206",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Amendment (Holtz)",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62589/Meeting1/Amendment/B26-0819-Amendment1.pdf?Id=251152",
           "media_type": "application/pdf"
         }
       ],
@@ -216,7 +262,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:38:41Z",
+    "logs_latest_update": "2026-12-05T14:14:04Z",
     "text_extraction_latest_update": "2026-11-27T21:42:01.869385Z"
   }
 }

@@ -82,6 +82,16 @@
       "_processing": {
         "log_file_created": "2026-11-27T21:38:40Z"
       }
+    },
+    {
+      "description": "Resolution R26-0539, Effective from Nov 10, 2026 Published in DC Register Vol 73 and Page 014821",
+      "date": "2026-11-27T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T14:14:03Z"
+      }
     }
   ],
   "sponsorships": [
@@ -151,7 +161,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:38:40Z",
+    "logs_latest_update": "2026-12-05T14:14:03Z",
     "text_extraction_latest_update": "2026-11-27T21:47:25.664251Z"
   }
 }

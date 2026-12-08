@@ -206,7 +206,7 @@
       }
     },
     {
-      "description": "Transmitted to Congress, Projected Law Date is Dec 15, 2026",
+      "description": "Transmitted to Congress, Projected Law Date is Dec 09, 2026",
       "date": "2026-10-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [
@@ -376,7 +376,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:47:00Z",
+    "logs_latest_update": "2026-12-08T16:52:35Z",
     "text_extraction_latest_update": "2026-11-27T20:49:57.148311Z"
   }
 }

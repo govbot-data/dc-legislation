@@ -72,7 +72,7 @@
       }
     },
     {
-      "description": "Public Hearing on B26-0593",
+      "description": "Public Hearing on B26-0593 View Public Hearing Record",
       "date": "2026-03-25T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
@@ -141,6 +141,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Public Hearing on B26-0593 View Public Hearing Record",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/61166/Hearing_Record/B26-0593-Hearing_Record2.pdf?Id=251405",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
@@ -162,7 +173,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:54:08Z",
+    "logs_latest_update": "2026-12-08T16:52:34Z",
     "text_extraction_latest_update": "2026-07-21T21:02:31.018885Z"
   }
 }

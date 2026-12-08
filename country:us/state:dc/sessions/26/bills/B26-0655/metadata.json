@@ -92,7 +92,7 @@
       }
     },
     {
-      "description": "AMENDMENT (Nadeau and Bonds)",
+      "description": "Amendment (Mendelson-Pinto-Bonds)",
       "date": "2026-12-01T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [
@@ -194,7 +194,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T14:14:04Z",
+    "logs_latest_update": "2026-12-08T16:52:34Z",
     "text_extraction_latest_update": "2026-12-05T14:16:33.926526Z"
   }
 }

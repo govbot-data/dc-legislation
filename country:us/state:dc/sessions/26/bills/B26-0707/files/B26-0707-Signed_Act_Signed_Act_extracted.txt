@@ -1,0 +1,329 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-491
+IN THE COUNCIL OF THE DISTRICTOF COLUMBIA
+DECEMBER 7, 2026
+To amend subtitle BoftheRodentControl Act of2000tomodify prohibited actions underthe
+act, tocreate a rodentabatement dashboard, and torequire the Department ofHealthto
+conduct apubliceducation campaignonrodentprevention and control androdenticide
+healthrisks; to amend subtitle AofTitleIofthe Sustainable Solid Waste Management
+Amendment Actto provide notice requirements beforethe removalofa public litter
+containerand to createa pilot program to provide grants to Business Improvement
+Districts and Main Streetsto subsidize or purchaserodentprooftrash receptacles; to
+amend the Pesticide Education and Control Amendment Actof2012 toprohibitthesale
+ofanticoagulant rodenticide, and to limitthe distribution and use ofanticoagulant
+rodenticides by persons nottrained orlicensed as pesticide applicators; andforother
+purposes.
+BEIT ENACTED BYTHECOUNCIL OF THE DISTRICT OF COLUMBIA,That this
+act may be cited asthe “Rodent Education and Management YieldsResults Amendment Act of
+2026”.
+Sec. 2. Subtitle B ofthe Rodent Control Act of2000, effective October 19, 2000 (D.C.
+Law 13-172; D.C. Official Code § 8-2103.01 ef seq.), is amended as follows:
+(a) Section 904 (D.C. Official Code § 8-2103.01) is amended by adding anew paragraph
+(1A) to read as follows:
+“(1A) “Bureau”meanstheBureau ofRodent Control within the Department of
+Health.”
+(b) Section 907 (D.C. Official Code § 8-2103.04) is amended as follows:
+(1) The lead-in language ofsubsection (a) is amended by striking the phrase
+“certain health hazardsthathave resulted from theharborageofrodents” and inserting the phrase
+“violationsofthis subtitle” inits place.
+(2) Subsection (b) isamended by strikingthephrase“reasonable costs for
+correcting” and insertingthephrase “reasonable costs, to total no morethan 3 timesthe costs
+incurred by the District, forcorrecting” in its place.
+1
+
+ENROLLED ORIGINAL
+(©) Section 908 (D.C. Official Code § 8-2103.05) is amended as follows:
+(1) The section heading is amended to readas foll
+“Sec. 908. Conditions contributing to rodentactivity probi
+ited.”
+(2) Subsection (a)is amended to read as follows:
+“(a) Itshall be unlawful forany person to cause,permit, ormaintain aconditiononpublic
+orprivate property that causes orenablesongoing rodent activity or infestation by providing
+food, water, orharborage, including throughtheaccumulation or improperstorageoftrash,
+garbage, debris, discardedmaterials, abandonedorinoperablevehicles, standingwater, or
+permitting weedsorgrass to growto aheight of8 inches ormore on private property which they
+own.”.
+(3) Subsection (c) isamended as follows:
+(A) Strikethe phrase“subsections (a) and (b)”and insertingthe phrase
+“subsection (a) or subsection(b)” in itsplace.
+(B) Strike the phrase“thecondition causing rodentharborage”bothtimes
+it appears and insertthe phrase “the condition causingor contributingto rodent activity or
+infestation” in its place.
+(4) New subsections (e) and (f) are added to readasfollows:
+“(e) Nothing inthis section shall be construed to prohibittheenforcement ofeitherthe
+Litter Control Administrative Act of 1985, effective March 25, 1986 (D.C. Law6-100; D.C.
+Official Code § 8-801 e¢seq.), orthe Vector-Borne Infectious Diseases Control Act of2004,
+effective May 18, 2004 (D.C. Law 15-163: D.C. Official Code § 8-2131.01 erseq.), ifa
+condition constitutes aviolation ofboth subsection (a)ofthis section and one ofthoseacts.
+“(f) The Mayor may require aperson who violates subsection (a)ofthis sectionto submit
+and implementa rodent abatement plan to the Bureatt in a form and manner prescribed by the
+Mayor when the Mayordetermines that arodent abatementplan is necessary toeliminate rodent
+activity or infestation.”.
+(d) New sections 908a and 908b are addedto read as follows:
+“Sec. 908a, Rodent abatementdashboard,
+“(a) By October 1, 2027, the DepartmentofHealth (“Department”) shallcreate a
+dashboard on rodent abatement, which shall be prominently accessibleonthe Department’s
+webpage. The dashboard shall include:
+“(1) Time series geospatial dataoftreated rodent burrows, typesofrodent
+abatement treatments utilized, androdentabatementtreatment requests and resolution status; and
+“(2) Filtersto enable usersto viewdata by Ward, Advisory Neighborhood
+Commission, Single Member District, andcalendarquarter.
+“(b) The dashboard shall be machine-readable, enabledfor source-dataexport,
+maintained with time-series and geospatial data, and be capableoffiltering databy attributes
+througha graphical user interface.”.
+“Sec. 908b. Public education on rodentabatement.
+2
+
+ENROLLED ORIGINAL
+“(a) The Bureau shall establisha public education program (“program”) to reduce rodent
+populations, which shall include informationon:
+“(1) Effective rodent prevention strategies, including sanitation, habitat
+modification, and biological control;
+“(2) Evidence-basedrodent abatement strategies, including available government
+and community resources;
+(3) Safe practices forencountering rodents to mi nimize riskof disease
+transmission; and
+“(4) Public health risks to children, adults, pets, and wildlife of improper use of
+rodenticides, includingemergency response procedures when ahumanorpet has ingested
+rodenticide.
+“(b) The program may:
+“(1) Distribute printed materials, including brochures, mailers, ordoor hangers;
+“(2) Create digital content, includingwebsite resources, social media, and
+interactive tools;
+“(3) Conduct in-person trainings and community events;
+“(4) Takeout bus and metro banners;
+“(5) Conduct partnerships with community organizations, schools, faith-based
+institutions, and businessassociations; and
+“(6) Conduct directoutreach to high-priority parties, including food service
+establishments,property managers and owners, landlords, event venues, and other parties near
+areas with high rodent activity.”.
+Sec. 3. Subtitle A ofTitlIe ofthe Sustainable Solid Waste Management Amendment Act
+of2014, effective February 26, 2015 (D.C. Law 20-154; D.C. Official Code § 8-1031.01 erseq.),
+is amended as follows:
+(a) Section 106a(D.C. Official Code § 8-1031.06a) is amended as follows:
+(1) The sectionheading is amended by striking thephrase “Installation of”and
+insertingthephrase “Installationand removal of” in itsplace.
+(2) A newsubsection(c) is added to read as follows:
+“(©) Before removing apublic littercontaineron ablock in aResidential Zone, DPW
+shall:
+“(1) Receive a request for removal;
+(2) Issue awritten noticeofintent to removea public littercontainer to the
+Council and the affected ANCs and provide the Council and affected ANCs 30 days, excluding
+Saturdays, Sundays, and legal holidays,to respond; and
+“(3) Give greatweight to any comment from an affected ANC, pursuant to section
+13(d)(3)(A)ofthe Advisory Neighborhood Commissions Act of 1975, effective March 26, 1976
+(D.C. Law 1-58; D.C. Official Code § 1-309.10(d)(3)(A)).”.
+3
+
+ENROLLED ORIGINAL
+(b) A new section 106c is added toread as follows:
+“Sec. 106c. Establishment ofcommercial corridor rodent-proofreceptacle pilot grant
+program.
+“(a) The DepartmentofPublic Worksshall establish apilotgrant program to provide
+grants to install atleast 10 rodent-proofreceptacles for businesses in commercial corridors with
+high rat populations.
+“(b) To be eligible to participate in the pilotgrantprogram, an applicantshall:
+“(1) Be a Business Improvement District, Main Street, orprivate food-serving
+business;
+“(2) Be located ina commercial corridorwhere there is ahigh incidence of
+rodents, according to the Department ofHealth’s rodentdashboard; and
+“(3) Demonstrate that current receptacles are causing increased rodents in a
+commercial corridor and have consent fromabusinessto replace one ormore current receptacles
+withrodent-proofreceptacles.
+*(c) TheMayor shall monitorand evaluate the pilot program for aperiod of no less than
+12 months following instalationofthe rodent-proof receptacles and assess program
+effectiveness, including:
+“(1) The reduction inrodent activity and complaints in pilot areas;
+“(2) Business compliance withproperuse ofrodent-proofreceptacles, including
+adequate frequency ofwaste collection; and
+“(3) Durability, maintenance requirements, and usersatisfactionofdifferent
+receptacledesigns, ifgrantees purchase different models.
+“(d) Within 18 monthsofthe pilot grantprogram’s commencement, the Departmentof
+Public Works shall submitareport to theCouncil detailing the program’s findings,
+recommendations forexpanding the pilot program, and grantee feedbackonthe best-performing
+rodent-proofreceptacles.”.
+(c) Section 114(c) (D.C. Official Code § 8-1031.14(c)) is amended as follows:
+(1) The existing text isdesignated as paragraph (1).
+(2) A new paragraph (2) is added to read as follows:
+“(2) Ifduring enforcement, there is evidence ofactive rodentor othervector
+activity, the Department ofPublic Works shall refertheviolation to the DepartmentofHealth as
+setforth in sections 907and 908 ofthe Rodent Control Actof2000, effective February 2, 2001
+(D.C. Law 13-172; D.C. Official Code §§ 8-2103.04 & -2103.05), and section 6ofthe Vector-
+Borne InfectiousDiseases Control Act of2004, effective May 18, 2004 (D.C. Law 15-163; D.C.
+Official Code § 8-2131.05).”.
+Sec. 4. The Pesticide Education and Control Amendment Act of2012, effective October
+23,2012 (D.C. Law 19-191; D.C. Official Code § 8-431 efseq.), is amended as follows:
+(a) Section 2 (D.C. Official Code § 8-431) is amended by addinganewparagraph (1A) to
+4
+
+ENROLLED ORIGINAL
+read as follows:
+“(LA) “Anticoagulant rodenticide” meansa pesticide product intended to kill a rat
+or mouse that has amodeofaction that interferes with blood clotting, including products with
+Brodifacoum, Bromadiolone, Chlorophacinone, Difenacoum, Difethialone, Diphacinonon, or
+Warfarin, as active ingredients.”.
+(b) Section 4 (D.C. Official Code § 8-433) is amended by addinga newsubsection (d) to
+read as follows:
+“(d)(1) It shall be unlawful foraperson orentity to sell orotherwise distribute foruse
+anticoagulant rodenticide, and fora person or entity to use anticoagulant rodenticide onpublic or
+privateproperty; except, that this subsection shall not apply to thedistribution, purchase, or use
+of anticoagulant rodenticide by a:
+(A) District orfederalgovernment agency actingwithin the scopeofits
+official duties;
+“(B) Contractor actingon behaolfaf local or federal government agency;
+or
+“(C) Company orperson certified to apply pesticides by theDepartmentof
+Energy andthe Environment, whenacting withinthe scopeofthat certification.
+“(2)(A)Apersonor entity who sells ordistributes anticoagulantrodenticide in
+violation ofparagraph (1)ofthis subsection shall ceasetheactivity within 24 hoursof receiving
+noticeoftheviolation from the Mayor. A person or entity who failsto cease the activity after
+receiving one notice ofviolation shall be subject to civil fines, penalties, and fees consistent with
+section 10ofthisact.
+“(B)Aperson orentity who uses anticoagulant rodenticide in violation of
+paragraph (1) ofthis subsection shall remove the anticoagulant rodenticide within 24 hours of
+receivingnoticeofthe violation from the Mayor. A person or entity who failsto remove the
+rodenticide afterreceiving more than onenoticeofviolationshallbe subject to civil fines,
+penalties, and feesconsistentwith section 10 ofthis act.
+“(3) The Mayormay prohibittheuse, sale, or distribution ofadditional types of
+rodenticides based on documented evidence ofharmto children orwildlife throughrulemaking.
+“(4) The Departmentmayrefer violations tothe Attorney General,who may
+instituteproceedings in the Superior Courtofthe District ofColumbia to enforce the provisions
+ofthis section.”.
+(c) Section 10 (D.C. Official Code § 8-439) is amendedby adding anew subsection (¢) to
+tead as follows:
+“(©)Notwithstanding subsection (a)ofthis section, forviolationsofsection 4(d), the civil
+fines shall be:
+“(1) Forthe improper sale ordistribution ofanticoagulant rodenticide, upto
+$5,000 foreach violation; and
+
+ENROLLED ORIGINAL
+“(2) Forthe improper use ofanticoagulantrodenticide, upto $1,000 for each
+violation.”.
+Sec. 5. Section 8 ofthe Vector-Borne Infectious Diseases Control Act of2004, effective
+May 18, 2004 (D.C. Law 15-163; D.C. Official Code § 8-2131.07), is repealed.
+Sec. 6. Title II ofthe Trash CompactorTax Incentive AmendmentActof2014, effective
+March 11,2015 (D.C. Law 20-223; D.C. Official Code § 8-751 etseq.), is revived asofthe
+applicability date ofthis section, and amended to read asfollows:
+“TITLE I. TRASH COMPACTOR GRANTPROGRAM
+“Sec. 201. Definitions.
+“For the purposesofthis title,theterm:
+“(1) “Business”means a single enterpriseor a consortium ofenterprises set up for
+the commonpurposeofacquiring a commercial trash compactor for the useof each enterprise in
+the consortium.
+*(2) “Commercial trash compactor” means a structure used by businesses to
+collectand compact bulk trash and other waste that isenergy efficient andreduces the likelihood
+of accidental pollution through spillsorwind-blown debris.
+“(3) “CTC program” means the commercial trash compactoracquisition grant
+program establishedby section 202.
+“(4)“GrantAdministrationAct” means the GrantAdministration Actof2013,
+effective December24. 2012 (D.C, Law 20-61; D.C. OfficialCode § 1-328.11 efseq.).
+“(5) “Grantee” means abusiness that meetsthe criteria andstandards established
+forthe CTCprogram, as required by section 1094 ofthe GrantAdministrationActand receives a
+grantpursuanttothis title.
+“(6) “Grantor”meansthe Mayor orthe Mayor's delegate, including aDistrict
+agency, board, commission, instrumentality, or otherprogram, or an individual within such an
+entity.
+“Se, 202. Commercial trashcompactor acquisitiongrantprogram.
+“(a)(1) There isestablished a commercial trashcompactoracquisition grantprogram to
+financially assist abusiness or Main Street inthe acquisitionthrough purchase orlease ofa
+commercial trash compactor.
+“(2) The CTC program shall be administered bythe Mayorpursuant tothe Grant
+Administration Act; provided, that, notwithstanding section 1095(1) ofthe Grant Administration
+Act, the CTC program grant application processmay be established with an open-ended closing,
+allowing a business to apply foragrant and forthegrantor, subject to subsection(b)(1) ofthis
+section, to approve agrant at any time, in accordance with rules issued pursuanttothis title or
+the notice established pursuant to section 1094(c) ofthe GrantAdministrationAct.
+
+ENROLLED ORIGINAL
+“(b)(1)(A) A grant shall be awarded to eligible applicants in priority orderofreceiptof
+the grant application to the extentthatthe fundsallocatedfor thispurpose inan approved annual
+budget and financial planoravailable pursuant to subparagraph (B)ofthis paragraph are
+sufficientto allowthe grant.
+“(B) The Mayor may make available up to $2 million per fiscal year for
+the CTCprogram grants.
+“(2) Notwithstanding the provisions ofD.C. Official Code § 47-368.06, grants
+that may be awardedpursuantto this section may include grants thatthe Mayor oran agency
+receives through an intra-Districttransfer, a memorandumofunderstanding, or a reprogramming
+from an agency lacking grant-making authority.
+“(c) Subject to subsection(b)(1)ofthis section, the grantor shall award agrantee a grant
+in an amount:
+“(1)Not to exceed $12,000 towardthe leasingof acommercialtrash compactor,
+the amountto be based ontermsand lengthoftime in the lease; or
+“(2) Not to exceed $36,000 for the purchase ofacommercial trashcompactor.
+“(d) The ChiefFinancial Officer may audit theaccountsofa business receiving a CTC
+program grant up to 3 years followingthe issuanceofthe grant.
+“Sec, 203. Rules.
+“The Mayor, pursuant toTitle I ofthe District ofColumbiaAdministrative Procedure
+Act, approved October21, 1968(82 Stat. 1204; D.C. Official Code § 2-501 efseq.), may issue
+rules to implement theprovisions ofthis title.”.
+Sec. 7. Applicability.
+(a) Sections 2, 3, 4, and 6 shall apply upon thedateof inclusion oftheirfiscal effectinan
+approved budget and financial plan.
+(b) The ChiefFinancial Officer shall certify thedate ofthe inclusionofthe fiscal effect in
+an approved budgetand financial plan, and provide notice to the BudgetDirectorofthe Council
+ofthe certification,
+(c)(1) The Budget Directorshall causethenoticeofthe certificationto be published in
+the DistrictofColumbia Register.
+(2)The date ofpublication ofthe noticeof the certification shall notaffect the
+applicabilityof the provisions identified in subsection (a)ofthis section.
+See. 8. Fiscal impact statement.
+The Council adopts the fiscal impact statement inthe committee reportas the fiscal
+impact statementrequired by section 4a ofthe General Legislative ProceduresActof1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 9. Effective date.
+
+ENROLLED ORIGINAL
+This act shall take effect following approval by the Mayor(orin theevent ofveto by the
+Mayor, action by the Council to override the veto) and a30-day periodof congressional review
+as provided in section 602(c)(1)ofthe DistrictofColumbiaHome Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+DhJe—
+Chairman
+Council oftheDistrict ofColumbia
+DECEMBER 7, 2026
+
+COUNCIL OFTHEDISTRICTOF COLUMBIA
+WASHINGTON, DC, 20004
+[ JITEMON CONSENTCALENDAR,
+[x1ACTION FirstReading,CC
+[x]VOTEDATE ‘October20,2028
+[x]voicevote ‘Approved
+RECORDEDVOTE ON REQUEST
+ABSENT
+[TROLLCALLVOT-EResult
+Counctember [Aye [Nay NV [AB [Rec|CounciMember [Aye [Nay|NV [AB |Rec| CouncilMember [Aye |Nay |NV |AB |Rec
+ChairmanMendelson] X Henderson x R. White x
+A llen. x LewisGeorge |X __| Silverman, x
+B onds x Nadeau x T. White x
+F elder x Parker x
+Fru min x Pinto x
+X-IndicateVote ‘ABAbsent NV--Present,Not Voting Rec-Recused
+CERTIFICATIONRECORD
+Li NV te
+Date
+‘SecretatyotheCounci
+DocketNo.826-0707
+[ JITEMONCONSENTCALENDAR:
+[XJACTION Final Reading
+[X]VOTE DATE Novembe10r,2026
+[DTVOICE VOTE, Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[TROLLCALLVOTE ~Result
+GouncilMember [Aye [Nay [NV [AB [Rec|CouncilMember [Aye [Nay |NV [AB |Rec| CouncilMember |Aye |Nay |NV |AB_|Rec
+ChairmanMendeison| X Henderson x Pinto
+A llen x Holtz x Siiverman
+B onds x LewisGeorge | X T white
+F elder x Nadeau x
+F rumin x Parker x
+X-Indi ‘AB—Absent NV--Present,NotVoting
+CERTIFICATIONRECORD
+‘SectetaiyfotheCouncil

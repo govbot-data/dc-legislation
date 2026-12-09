@@ -1,0 +1,53 @@
+Title: 
+Official Title: 
+Source: versions - Enrollment
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+_________________
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+_________________
+To amend the Security Alarms Systems Regulations Act of 1980 to prohibit the sale of smoke
+detectors that are not tamper-resistant.
+BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+act may be cited as the “Smoke Detector Safety Amendment Act of 2026”.
+Sec. 2. The Security Alarms Systems Regulations Act of 1980, effective September 26,
+1980 (D.C. Law 3-107; D.C. Official Code § 7-2801 et seq.), is amended as follows:
+(a) Section 9 (D.C. Official Code § 7-2808) is amended by adding a new subsection (d)
+to read as follows:
+“(d)(1) No person shall sell, offer for sale, install for a fee, or offer to install for a fee a
+solely battery-operated smoke detector that is not tamper-resistant in the District.
+“(2) For the purposes of this subsection, the term:
+“(A) “Smoke detector” means a device of the ionization or photoelectric
+type used to assess high levels of combustion nearby and shall include fire alarms and smart
+home products that provide this functionality.
+“(B) “Tamper-resistant” means a smoke detector designed such that the
+battery powering the smoke detector cannot be manually removed, replaced, or disabled by the
+consumer.”.
+(b) Section 16(a) (D.C. Official Code § 7-2815(a)) is amended by striking the phrase “to
+implement this act” and inserting the phrase “to implement this act, including rules establishing
+procedures that would allow the public to file a complaint alleging a violation of section 9(d)” in
+its place.
+Sec. 3. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 4. Effective date.
+1
+
+ENROLLED ORIGINAL
+This act shall take effect following approval by the Mayor (or in the event of veto by the
+Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+as provided in section 602(c)(l) of the District of Columbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code§ l-206.02(c)(l)).
+___________________________________
+Chairman
+Council of the District of Columbia
+_________________________________
+Mayor
+District of Columbia
+2

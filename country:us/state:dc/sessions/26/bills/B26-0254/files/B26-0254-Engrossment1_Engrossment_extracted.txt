@@ -1,0 +1,213 @@
+Title: 
+Official Title: 
+Source: versions - Engrossment
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENGROSSED ORIGINAL
+1 A BILL
+2
+3 26-254
+4
+5 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+6
+7
+8
+9 To amend the Private Contractor and Subcontractor Prompt Payment Act of 2013 to prohibit
+10 clauses in construction contracts that preclude contractors or subcontractors from
+11 stopping work if they have not been paid for completed work within a reasonable
+12 timeframe, to establish a procedure and minimum timeline for contractors and
+13 subcontractors to provide notice of nonpayment and intent to suspend work, to establish
+14 notification requirements and timelines for owners, contractors, and subcontractors to
+15 withhold payment for deficient items, to require non-deficient items to be paid according
+16 to the District’s prompt pay statute, and to require owners, contractors, and
+17 subcontractors to notify other contractors or subcontractors of errors in an invoice and to
+18 provide an explanation of the errors.
+19
+20 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+21 act may be cited as the “Contractor's Right to Stop Work for Nonpayment Amendment Act of
+22 2026”.
+23 Sec. 2. The Private Contractor and Subcontractor Prompt Payment Act of 2013, effective
+24 November 5, 2013 (D.C. Law 20-34; D.C. Official Code § 27A–101 et seq.) is amended as
+25 follows:
+26 (a) Section 2 (D.C. Official Code § 27A-101) is amended as follows:
+27 (1) Paragraph (1) is redesignated as paragraph (1A).
+28 (2) A new paragraph (1) is added to read as follows:
+1
+
+ENGROSSED ORIGINAL
+29 “(1) “Billing period” means a payment cycle agreed to by the parties or, in the
+30 absence of an agreement, the calendar month within which work is performed.”.
+31 (3) New paragraphs (2A), (2B) and (2C) are added to read as follows:
+32 “(2A) “Deficiency item” means:
+33 “(A) Unsatisfactory or disputed job progress;
+34 “(B) Defective construction work or material not remedied;
+35 “(C) Disputed work materials; or
+36 “(D) Failure to comply with other material provisions of the
+37 construction contract.
+38 “(2B) “Inspector” means a contractor or person authorized or engaged by the
+39 owner to inspect the work performed pursuant to a contract to determine whether the work
+40 completed is in compliance with the contract.
+41 “(2C) “Stop-work notice” means a notice provided pursuant to section 4 or 6
+42 stating that a contractor or subcontractor will suspend performance if the amount owed to the
+43 contractor or subcontractor is not paid within 10 days after the notice is given.”.
+44 (b) Section 3 (D.C. Official Code § 27A-102) is amended as follows:
+45 (1) A new subsection (d) is added to read as follows:
+46 “(d) Except as otherwise provided for in § 27A-103, any provision in a contract executed
+47 after April 30, 2027, that deems a contractor to be in default for suspending work when the
+48 contractor has not received prompt payment pursuant to this section, or has the effect of
+2
+
+ENGROSSED ORIGINAL
+49 prohibiting a contractor from suspending work for a violation of this section, is void as against
+50 public policy.”.
+51 (c) Section 4 (D.C. Official Code § 27A-103) is amended to read as follows:
+52 (1) The existing text is designated as subsection (a).
+53 (2) The newly designated subsection (a) is amended to read as follows:
+54 “(a)(1) Except as provided in subsections (b) and (c) of this section, an owner shall make
+55 prompt payments to the contractor as required by section 3. If an owner fails to make prompt
+56 payments to a contractor as required by section 3, the owner shall:
+57 “(A) Pay interest of 1.5% per month or any part of a month to the
+58 contractor on any undisputed amount not paid on time to the contractor; and
+59 “(B) If a contractor prevails in a civil action to collect interest penalties
+60 from an owner, the contractor shall be awarded its costs and disbursements, including reasonable
+61 attorney's fees, incurred in bringing the action.
+62 “(2)(A) If prompt payment is not received by a contractor as required by section
+63 3, the contractor shall have the right to suspend performance of any work, without penalty, until
+64 payment is received according to the terms of the contract; provided, that a contractor may only
+65 suspend performance for non-payment pursuant to this paragraph if:
+66 “(i) The contractor provides the owner or the owner’s authorized
+67 agent a written stop-work notice stating that at least 30 calendar days have passed since the end
+3
+
+ENGROSSED ORIGINAL
+68 of the billing period for which payment has not been received and that failure to make the
+69 payment in 10 calendar days may result in the contractor suspending performance;
+70 “(ii) At the same time the contractor provides the stop-work notice
+71 to the owner or the owner’s authorized agent pursuant to sub-subparagraph (i) of this
+72 subparagraph, the contractor provides copies of that stop work notice to all subcontractors with
+73 whom the contractor has a direct contractual relationship;
+74 “(iii) At least 10 calendar days after sending the written stop work
+75 notice required pursuant to sub-subparagraph (i) of this paragraph, the contractor provides the
+76 owner or the owner’s authorized agent written notice stating that the contractor is suspending
+77 performance until payment is received; and
+78 “(iv) At the same time the contractor provides written notice to the
+79 owner or the owner’s authorized agent pursuant to sub-subparagraph (iii) of this subparagraph,
+80 the contractor provides copies of that written notice to all subcontractors with whom the
+81 contractor has a direct contractual relationship.
+82 “(B) If the notice provisions of subparagraph (A) of this paragraph are
+83 satisfied, the contractor or the contractor’s surety shall not be liable for delay or damage that the
+84 owner or a subcontractor may suffer as a result of the contractor suspending performance.
+85 “(C) Upon resolution of the claim in the stop work notice, the contractor
+86 shall give written notice of the resolution to all subcontractors with whom the contractor has a
+87 direct contractual relationship.”.
+4
+
+ENGROSSED ORIGINAL
+88 (3) New subsections (b) and (c) are added to read as follows:
+89 “(b)(1) An owner may withhold payment for deficiency items or disputed amounts
+90 according to the terms of the contract. If an owner withholds payment from a contractor for a
+91 deficiency item or disputed amount, the amount withheld shall not be in excess of:
+92 “(A) The costs and expenses the owner reasonably expects to incur in
+93 order to cure the deficiency item; or
+94 “(B) The disputed amount.
+95 “(2) The owner shall notify the contractor of the deficiency item in writing within
+96 14 days after the date on which the invoice or payment request is received. Failure to provide
+97 notice pursuant to this paragraph shall constitute a waiver of the right to withhold payment
+98 conferred by paragraph (1) of this subsection.
+99 “(c)(1) If an invoice or payment request is filled out incorrectly or incompletely by a
+100 contractor, or if there is any other defect or impropriety in an invoice or payment request, the
+101 owner shall give written notice to the contractor within 7 business days of receipt of the invoice
+102 or payment request. The notice shall plainly list any deficiencies contained in the contractor’s
+103 invoice or payment request.
+104 “(2) The owner shall promptly pay the contractor as required by section 3 when a
+105 revised invoice or payment request is sent from the contractor that cures all deficiencies listed in
+106 the notice required by paragraph (1) of this subsection.”.
+5
+
+ENGROSSED ORIGINAL
+107 (d) Section 5 (D.C. Official Code § 27A-104) is amended by adding a new subsection (e)
+108 to read as follows:
+109 “(e) Except as otherwise provided for in section 6, any provision in a contract executed
+110 after April 30, 2027 that deems a subcontractor to be in default for suspending work when the
+111 subcontractor has not received prompt payment pursuant to this section, or has the effect of
+112 prohibiting a subcontractor from suspending work for a violation of this section, is void as
+113 against public policy.”.
+114 (e) Section 6 (D.C. Official Code § 27A-105) is amended to read as follows:
+115 “(a)(1) Except as provided in subsections (b) and (c) of this section, a contractor shall
+116 make prompt payments to a subcontractor, and a subcontractor shall make prompt payments to a
+117 lower-tiered subcontractor, as required by section 5. If a contractor fails to make prompt
+118 payments to subcontractor, as required by section 5, or a subcontractor fails to make prompt
+119 payments to a lower-tiered subcontractor, the contractor or subcontractor shall:
+120 “(A) Pay interest of 1.5% per month or any part of a month to the
+121 subcontractor on any undisputed amount not paid on time to the subcontractor; and
+122 “(B) If the subcontractor prevails in a civil action to collect interest
+123 penalties from a contractor or another subcontractor, the subcontractor shall be awarded its costs
+124 and disbursements, including reasonable attorney's fees, incurred in bringing the civil action.
+125 “(2)(A) If a contractor or subcontractor does not make prompt payments as
+126 required by section 5 to a subcontractor, the subcontractor shall have the right to suspend
+6
+
+ENGROSSED ORIGINAL
+127 performance of any work, without penalty, until payment is received according to the terms of
+128 the contract; provided, that a subcontractor may only suspend performance for non-payment if:
+129 “(i) The subcontractor provides the contractor or the subcontractor
+130 a written stop-work notice stating that at least 30 calendar days have passed since the end of the
+131 billing period for which payment has not been received and failure to make the payment in 10
+132 calendar days may result in the subcontractor suspending performance.
+133 “(ii) At the same time the subcontractor provides the stop-work
+134 notice to the contractor or the subcontractor pursuant to sub-subparagraph (i) of this
+135 subparagraph, the subcontractor provides copies of that stop-work notice to all subcontractors
+136 with whom the subcontractor has a direct contractual relationship;
+137 “(iii) At least 10 calendar days after sending the written stop-work
+138 notice required pursuant to sub-subparagraph (i) of this subparagraph, the subcontractor provides
+139 the contractor or the subcontractor written notice stating that the subcontractor is suspending
+140 performance until payment is received;
+141 “(iv) At the same time the subcontractor provides written notice to
+142 the contractor or the subcontractor pursuant to sub-subparagraph (iii) of this subparagraph, the
+143 subcontractor shall provide copies of that written notice to all subcontractors with whom the
+144 subcontractor has a direct contractual relationship.
+145 “(B) If the notice provisions of subparagraph (B) of this paragraph are
+146 satisfied, the subcontractor or the subcontractor’s surety shall not be liable for delay or damage
+7
+
+ENGROSSED ORIGINAL
+147 that the owner, the contractor, or a subcontractor may suffer as a result of the subcontractor
+148 suspending performance.
+149 “(C) Upon resolution of the claim in the stop work notice, the
+150 subcontractor shall give written notice of the resolution to all subcontractors with whom the
+151 subcontractor has a direct contractual relationship.
+152 “(b)(1) A contractor or subcontractor may withhold payment for deficiency items
+153 or disputed amounts according to the terms of the contract. If a contractor or subcontractor
+154 withholds payment from a subcontractor for a deficiency item or a disputed amount, the amount
+155 withheld shall not be in excess of:
+156 “(A) The costs and expenses the owner reasonably expects to incur in
+157 order to cure the deficiency item; or
+158 “(B) The disputed amount.
+159 “(2) The contractor or subcontractor shall notify the subcontractor of the
+160 deficiency item in writing within 14 days after the date on which the invoice or payment request
+161 is received. Failure to provide notice pursuant to this paragraph shall constitute a waiver of the
+162 right to withhold payment conferred by paragraph (1) of this subsection.
+163 “(c)(1) If an invoice or payment request is filled out incorrectly or incompletely by a
+164 subcontractor, or if there is any other defect or impropriety in an invoice or payment request, the
+165 contractor or subcontractor shall give written notice to the contractor within 7 business days of
+8
+
+ENGROSSED ORIGINAL
+166 receipt of the invoice or payment request. The notice shall plainly list any deficiencies contained
+167 in the contractor’s invoice or payment request.
+168 “(2) The contractor or subcontractor shall promptly pay the subcontractor as
+169 required by section 5 when a revised invoice or payment request is sent from the subcontractor
+170 that cures all deficiencies listed in the notice required by paragraph (1) of this subsection.”.
+171 Sec. 3. Fiscal impact statement.
+172 The Council adopts the fiscal impact statement in the committee report as the fiscal
+173 impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+174 approved October 16, 2006 (120 Stat. 2038; D.C. Official Code§ 1-301.47a).
+175 Sec. 4. Effective date.
+176 This act shall take effect following approval by the Mayor (or in the event of veto by the
+177 Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+178 as provided in 602(c)(1) of the District of Columbia Home Rule Act, approved December 24,
+179 1973 (87 Stat. 813; D.C. Official Code§ 1-206.02(c)(l)).
+9

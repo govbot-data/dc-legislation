@@ -1,0 +1,87 @@
+Title: 
+Official Title: 
+Source: versions - Enrollment
+Media Type: application/pdf
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+________
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+________________
+To amend, on an emergency basis, section 3a of the Commercial Curbside Loading Zone
+Implementation Act of 2009 to expand the definition of “curbside space”; and to amend
+Title 18 of the District of Columbia Municipal Regulations to establish acceptable
+payment methods for parking in Automated Curbside Management Enforcement System
+zones and to make conforming amendments.
+BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+act may be cited as the “Automated Curbside Management Enforcement System Emergency
+Amendment Act of 2026”.
+Sec. 2. Section 3a(e) of the Commercial Curbside Loading Zone Implementation Act of
+2009, effective October 2, 2026 (D.C. Law 26-189; D.C. Official Code § 50-2653(e)), is
+amended to read as follows:
+“(e) For the purposes of this section, the term “curbside space” means:
+“(1) The space within a street or road adjacent to the curb designated for parking,
+picking up and dropping off passengers, or loading and unloading goods; and
+“(2) Any adjacent travel, bus, or bike lanes.”.
+Sec. 3. Title 18 of the District of Columbia Municipal Regulations (18 DCMR § 100 et
+seq.), is amended as follows:
+(a) Section 2404 (18 DCMR § 2404) is amended as follows:
+(1) Subsection 2404.5 is amended by striking the phrase “Immediately after” and
+inserting the phrase “Except as provided in §§ 2404.17 and 2404.18, immediately after”
+(2) Subsection 2404.7 is amended by striking the phrase “in §§ 2404.9, 2406.12,
+and 2406.18,” and inserting the phrase “in §§ 2404.9, 2404.17, 2404.18, 2406.12, and 2406.18,”
+in its place.
+(3) New subsections 2404.17, 2404.18, and 2404.19 are added to read as follows:
+“2404.17 Notwithstanding §§ 2404.5, 2404.6, 2404.7, and 2404.8, operators parking in
+an Automated Curbside Management Enforcement System zone shall pay for parking based on
+the amount of time an operator is parked in the zone in one of the following ways:
+1
+
+ENROLLED ORIGINAL
+“(a) Online payment after receiving an invoice issued by an automated curbside
+management enforcement system; or
+“(b) Automatic payment through vehicle account registration.
+“2404.18 If an operator has chosen to pay via invoice after parking in an Automated
+Curbside Management Enforcement System zone, the operator has 30 days after the invoice’s
+mail date to pay the invoice amount in full. Failure to pay the invoice during this time will result
+in a Notice of Infraction being issued for failure to deposit payment and the operator shall pay
+the corresponding fine set forth in § 2601.1.
+“2404.19 Information regarding the automatic payment through vehicle account
+registration shall be posted on DDOT’s website and on signage within Automated Curbside
+Management Enforcement System zones.”.
+(b) Subsection 9901.1 (18 DCMR § 9901.1) is amended by adding new definitions after
+the definition of “Autocycle” to read as follows:
+“Automated Curbside Management Enforcement System – a program that
+manages the use of curbside space through:
+“(a) Cameras, sensors, or other technology that obtain and transmit real-time
+information regarding the use of curbside space;
+“(b) An automated payment system that can charge, invoice, or otherwise collect
+payment from individuals for the lawful use of curbside space; and
+“(c) The issuance of fines or the assessment of points against individuals or their
+motor vehicles for the unlawful use of curbside space, including parking and other non- moving
+violations.
+“Automated Curbside Management Enforcement System Zone - a block face of
+roadway regulated in whole or in part by an Automated Curbside Management Enforcement
+System.”.
+Sec. 4. Fiscal impact statement.
+The Council adopts the fiscal impact statement of the Budget Director as the fiscal impact
+statement required by section 4a of the General Legislative Procedures Act of 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 5. Effective date.
+This act shall take effect following approval by the Mayor (or in the event of veto by the
+Mayor, action by the Council to override the veto) and shall remain in effect for no longer than
+90 days, as provided for emergency acts of the Council of the District of Columbia in section
+2
+
+ENROLLED ORIGINAL
+412(a) of the District of Columbia Home Rule Act, approved December 24, 1973 (87 Stat. 788;
+D.C. Official Code § 1-204.12(a)).
+___________________________________
+Chairman
+Council of the District of Columbia
+_________________________________
+Mayor
+District of Columbia
+3

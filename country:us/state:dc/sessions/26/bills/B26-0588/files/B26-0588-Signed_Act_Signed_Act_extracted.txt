@@ -1,0 +1,225 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+
+================================================================================
+
+ENROLLED ORIGINAL
+ANACT
+ACT 26-486
+INTHECOUNCIL OF THE DISTRICTOF COLUMBIA,
+DECEMBER 7, 2026
+‘To amend the Captive Insurance Company Act of2004 to updaterequirements for formation,
+capital, certificate ofauthority applications, transacting business,taxesonpremiums, and
+annual reports, andto establishrequirements forinactive captive insurance companies; to
+amendthe Risk RetentionAct of 1993 to provide rulemaking authority; and to amend
+section 204ofthe Freedom ofInformationActof 1976 to make aconformingchange.
+BE IT ENACTED BYTHE COUNCIL OF THE DISTRICT OF COLUMBIA, Thatthis
+actmay be citedasthe “Captive Insurance CompanyAmendmentAct of2026”,
+Sec. 2. The Captive Insurance Company Act of2004, effective March 17, 2005 (D.C.
+Law 15-262; D.C. Official Code § 31-3931.01 efseq.), is amended as follows:
+(@) Title I is amended as follows:
+(1) Section4(a-1) (D.C. Official Code § 31-3931.03(a-1)) is amended by striking,
+thephrase “articlesofincorporation” and insertingthe phrase “articlesof incorporation or
+organization” in its place.
+(2) Section 5(b) (D.C. Official Code § 31-3931.04(b)) is amended as follows:
+(A) Paragraph (6)is repealed.
+(B) Paragraph (8)is amended as follows:
+(i) The lead-in language isamended by strikingthe phrase “articles
+ofincorporation” and insertingthephrase “articles ofincorporation ororganization” in its place.
+(ii) Subparagraph (A) is amended by strikingthephrase “shall not
+own shares” and inserting thephrase “shall notownshares, units, or interests” in its place.
+(C) Paragraph(9) is amended by striking the phrase “protected cell captive
+insurer” and insertingthe phrase “protected cell captive insurer that is approved to form one or
+moreprotectedcells” in its place.
+(D) Paragraph (12) is amended by strikingthe phrase “abbreviation“IC™”
+and insertingthe phrase “abbreviation “IC” in its name” in its place.
+(3) Section 7 (D.C. Official Code § 31-3931.06) is amended as follows:
+
+ENROLLED ORIGINAL,
+(A) Subsection (b) is amended by striking the phrase“form ofcash oran
+irrevocable letterofcredit”and inserting the phrase “form ofcash, cashequivalents, oran.
+irrevocable letterofcredit” in its place.
+(B) Subsection(d)(1) is amendedto read as follows:
+“(1) Be issued by abank that is amemberoftheUnited States Federal Reserve
+System, orits deposits are insured by the Federal Deposit Insurance Corporation, acredit union
+whosemembers’ deposits are insured by theNational Credit UnionAdministration, ora bank
+chartered in a foreignjurisdictionapprovedby the Commissioner;”.
+(C) Subsection(k) is amended by strikingthephrase“to make the a
+payment” and inserting thephrase “to make the payment” in its place.
+(4) Section 10 (D.C. Official Code § 31-3931.09) is amended as follows:
+(A) Subsection (a) isamended to read as follows:
+“(a) Acaptive insurershall apply to theCommissionerfor acertificateofauthority, Each
+protected cell shall also apply for acertificate ofauthority.”.
+(B) New subsections (d-1) and (d-2)are addedto readas follows:
+“(d-1)(1) The Commissionermay issue acertificate ofauthority forone or more
+protected cellsof aprotectedcell captive insurer on an expedited basis. To beeligible for an
+expedited certificate ofauthority, thecaptive managershall file acomplete applicationfora
+protectedcell. Upon issuanceofthecertificateofauthority totheprotected cell,the captive
+managermay, foreach subsequent application by a protected cell fora certificate ofauthority,
+file:
+“(A) A captive insurance company application;
+“(B) A business plan;
+*(CA) 5-year financial proformas, including support forpremiums and
+estimated losses;
+“(D) Draft corporate documents,ifthe application is for an incorporated
+protectedcell; and
+“(E)Any additional information and documents that differfrom the
+information and documents inthe application for the initialprotected cell.
+“(2) Upon aprotectedcell’s successful submission ofthe documents outlined in
+paragraph (1)ofthis subsection, theCommissionershall issueacertificate ofauthority to the
+captive manager forthat protective cell within 3 business days.
+“(d-2)Notwithstanding subsection(d-1)ofthis section, the Commissionermay establish
+through rulemakingan alternative process to issue an expedited certificate ofauthority to a
+protectedcell ofa protected cell captive insurer; provided, thattheprocess is substantially
+similar to subsection (d-1) ofthis section.”.
+(C) Subsection (f) is amended as follows:
+(i) The existing text isdesignatedas paragraph (1).
+(ii)A new paragraph(2) is added to read as follows:
+
+ENROLLED ORIGINAL
+“(2) Notwithstandingparagraph (1)ofthis section, apure captive insurerora
+protected cell captive insurer, including its protected cells, except for protectedcellsoafrisk
+retention group, may make a material orsubstantive changeto its strategic business planwithout
+the Commissioner's priorwritten approvalif the captive insurer’s boardofdirectorsand captive
+managerdeterminethatthe change does notviolate any applicable law orregulation and does
+not increase the riskofinsolvency. The captive insurerorits captive manager shall notify the
+Commissionerofany suchchange in writing within 30 days ofthe change. The Commissioner
+may disallowachange to apurecaptive insurer’s strategic business plan ifany proposed change
+violates an applicable law orregulation orthreatens the solvencyofthe captive insurer or
+protected cell.”.
+(5) Section 12 (D.C. Official Code § 31-3931.11) is amended as follows:
+(A) Subsection(c)(3) isamended to read as follows:
+“(3) Make adequate arrangementswith a bank chartered in the District, a bank
+that is a memberofthe United States Federal Reserve Systemorthe deposits ofwhich are
+insured by theFederalDeposit Insurance Corporation, a credit union whosemembers’ deposits
+are insured by the National Credit Union Administration, or a bankchartered in a foreign
+jurisdiction that is approved by the Commissioner,”
+(B) Subsection (d) is amended by striking the phrase“each year inthe
+District”and inserting thephrase “each year” in its place.
+(6)Anewsection 12aisadded to read as follows:
+“Sec. 12a. Inactive captive insurance companies.
+“(@) The Commissioner may place acaptive insurer, except arisk retention group, on
+inactive status, if:
+“(1) The captive insurer has ceased transacting the businessofinsurance;
+“(2) There are no remaining liabilities associated with policieswritten orassumed
+by thecaptive insurer; and
+“(3) The captive insurer iscompliantwith all applicable District laws and
+regulations.
+“(b) An inactive captive insurer shall maintain unimpaired capital and surplus in a
+minimum amountof$5,000
+“(e)Notwithstanding any other provisionofthisact, an inactivecaptive insurer shall not
+be subject to, orbe liable for, thepayment ofany premium taxes orfees forany full year the
+captive insurancecompany is inactive.
+“(@ The Commissioner may, by rulemaking, exempt an inactivecaptive insurer from any
+filing or reporting requirements requiredby this act.
+“(e)An inactive captive insurer shall obtain written approval from the Commissioner
+prior to resuming the business ofinsurance to issue any insurance policies.”.
+(7) Section 13 (D.C. Official Code § 31-3931.12) is amended as follows:
+(A)The lead-in language ofsubsection (a) isamended by strikingthe
+phrase “March 2” and inserting thephrase “March 1” in its place.
+3
+
+ENROLLED ORIGINAL
+(B) The lead-in language ofsubsection (a-1) is amended by striking the
+phrase“March 2” and inserting the phrase “March 1” in itsplace.
+(C) Subsection (b)(1) isamended by strikingthe phrase “March 2”and
+insertingthephrase “March I” in its place.
+(D) Subsection (i) is amended by strikingthephrase “the arequest” and
+inserting the phrase “the request” in its place.
+(8) Section 14 (D.C. Official Code § 31-3931.13) is amended as follows:
+(A) Subsection (a)(1) is amended by striking thephrase “March 2” and
+inserting thephrase “March 1” in itsplace.
+(B) Subsection (b)(2) is amended by striking the phrase“March 2” and
+inserting the phrase“March 1” in its place.
+(C)Anewsubsection(d) is added toread as follows:
+“(@) The annual reportand any other information submitted pursuant to this section shall
+be confidential and exempt from the FreedomofInformation Actof1976, effective March 29,
+1977 (D.C. Law 1-96; D.C. Official Code§ 2-531 ef seq.), shall not be subject to subpoenaor
+discovery in aprivate civil action, and shall not be divulged to any person excepteither as
+provided forin this subsection or with thewritten consentofthe captive insurerorprotected
+cell.”,
+(9) The lead-in languageofsection 23(a) (D.C. OfficialCode § 31-3931.22(a)) is
+amended to read as follows:
+“(a) Except as otherwise expressly provided in this act, no law relating to the insurance
+industry shail applyto captive insurers otherthan this act. The following laws shall apply to risk
+retention groups licensed as captive insurers:”.
+(b) Section 204 (D.C. Official Code § 31-3932.04) is amended by adding a new
+subsection (f-1) to read as follows:
+“(£1) TheCommissioner may require the SPFC toretain legal, financial, or examination
+services from outside the Department to review and make recommendations regardingthe
+SPFC’s qualifications, and to submit those reports and recommendations tothe Commissioner
+for review. The costofthose services shall bepaid bythe SPFC.”.
+Sec. 3. The Risk RetentionAct of 1993, effective October 21, 1993 (D.C. Law 10-46;
+D.C. Official Code § 31-4101 ef seq.), is amended by addinga newsection 14 to readas follows:
+“Sec. 14. Rulemaking authority.
+“The Mayor, pursuantto Title I ofthe District ofColumbiaAdministrative ProcedureAct,
+approved October21, 1968 (82 Stat. 1204; D.C. Official Code § 2-501 et seq.), may issue rules
+relating to captive insurers licensed as risk retention groupsas necessary to implement the
+provisionsofthis act.”.
+Sec. 4, Section 204(a)of the Freedomof Information Act of 1976, effective March 29,
+1977 (D.C. Law 1-96; D.C. Official Code § 2-534(a)), is amended as follows:
+4
+
+ENROLLED ORIGINAL
+(a) Paragraph (24) is amended by strikingthe phrase “; and” and insertinga semicolon in
+its place.
+(b) Paragraph (25) is amended by strikingthe period and insertingthe phrase “; and” in
+its place.
+(©) Anew paragraph (26) is addedto read as follows:
+“(26) Information exempt from disclosure under the Captive Insurance Company
+Act of2004, effective March 17, 2005 (D.C. Law 15-262; D.C. Official Code § 31-3931.01 er
+seq.).”.
+Sec. 5. Fiscal impact statement.
+The Council adopts the fiscal impact statement in thecommittee report as the fiscal
+impactstatement required by section4aofthe General Legislative ProceduresAct of 1975,
+approvedOctober 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 6. Effective date.
+This act shall takeeffect following approval by the Mayor(or in the event ofveto by the
+Mayor, action by the Council to override the veto) and a 30-day period ofcongressional review
+as provided in section 602(c)(1) ofthe District ofColumbia Home RuleAct, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+Getle
+‘hairman
+Councilofthe District ofColumbia
+District 6fColumbia
+APPROVED
+DECEMBER 7, 2026
+
+COUNCIL OFTHE DISTRICTOFCOLUMBIA
+WASHINGTON, DG, 20004
+Docket No, B26-0588
+[0X]TEMONCONSENTCALENDAR
+peaacrion FintRasang.¢
+revere oar Cather2,28
+[x1votcevore approved |
+asReEnCtORDEDVOTEONREQUEST |
+[ROLLCALLVOTE~Result
+Councimember [Aye [Ney NV [AB [Rec|CounciMember [Aye [Nay[NV [AB [Rec|CounciMember [aye [Nay [NV [AB [Rec
+Chairman Mendelson) x Henderson __|x R.White x
+A len x LewisGeorge _|X Silverman
+B onds x Nadeau x T.wiite x
+F eder x Parker x
+Frumin x Pinto x
+X- IndicateVote ‘AB~Absent NV--Present,NotVoting Rec -Recused
+‘CERTIFICATIONRECORD
+\y- Ty 2
+any othe Counc Date
+DocketNo, 826-0588
+(X<1TEMONCONSENTCALENDAR
+[X1ACTION FinalReading,CC
+(X]VOTE DATE November 10, 2026
+(x)voicevorE ‘Approved
+RECORDEDVOTE ON REQUEST
+ABSENT
+[ ]ROLLCALLVOTE-Result
+Gounai Meniber [Aye [Nay [NV [AB [Reo] Counc ember [Aye [Nay [NV [AB [Rec|CounclMember [Aye [Nay [WV [AB [Rec
+CcalimanMendelson] x Henderson | x Pinto
+Aten x Hotz x Shverman
+Bonds x LewisGeorge |x T.White
+Felder x Nadeau x
+Frain x Patter x
+X-lndeate Voto AB ~Absent NY -PresentNot Voting Rec-Recusod
+CERTIFICATION RECORD
+‘etarytothe Councih

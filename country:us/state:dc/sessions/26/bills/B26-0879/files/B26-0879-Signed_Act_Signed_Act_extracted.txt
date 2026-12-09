@@ -1,0 +1,204 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-495
+TN THE COUNCIL OF THEDISTRICTOF COLUMBIA
+DECEMBER 7, 2026
+To amend, on an emergency basis, Title II ofthe District ofColumbia Comprehensive Bicycle
+Transportation and Safety Act of 1984 to require that electric bicycles, electric mobility
+|
+devices, and traction batteries manufactured, distributed, sold, oroffered for lease or rent
+in the Districtmeet certainsafety standards; toamendthe DistrictofColumbiaTrafficAct,
+1925 to make conforming amendments; to amend the Department of Transportation |
+|
+Establishment Act of 2002 to authorize the Director of the District Department of
+|
+Transportation todevelop policiesforthe safeuseofelectric bicycles, motorizedbicycles,
+and electric mobility devices; and for other purposes.
+|
+BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, Thatthis
+act may be cited as the “Micromobility Fire Safety Standards Emergency Amendment Act of
+2026”.
+Sec. 2. Title Il ofthe District ofColumbia Comprehensive BicycleTransportation and
+Safety Act of 1984, effective May 1, 2008 (D.C. Law 17-149; D.C. Official Code § 50-1611 et
+seq), is amended by adding a new section203 toread as follows:
+“Sec. 203. Requirements formanufacturer, distribution, sale, lease, rent ofmicromobility
+and traction batteries.
+“(a) Forthe purposesofthissection, the term:
+“(1) “Certification” means the attestation by a certification body, indicated by a
+certification mark onthe equipment, device, or product, thattheequipment, device,or product
+has been evaluated, tested, and found to conform to the standards specified in section 3.
+“(2) “Certification body” means an independent third-party organization
+providingcertification for micromobility devices that:
+(A) Isrecognizedby the U.S. DepartmentofLabor’s Occupational Safety
+and Health Administration (*OSHA”) as a Nationally RecognizedTesting Laboratory; or
+“(B) Has received ISO/IEC 17065 accreditation from an independent
+accreditation body that is a memberoftheGlobal Accreditation Cooperation Incorporated, or
+any successororganization.
+
+ENROLLED ORIGINAL,
+“(3) “Certification mark” means amark ofconformity owned by a certification
+body and registered with theU.S, Patent andTrademark Office that is visible and affixed to a
+product thathas received certification.
+“(4) “Electric bicycle” shall have the same meaningas provided in section 2(6A)
+ofthe District ofColumbia TrafficAct, 1925, approved March3, 1925 (43 Stat. 1119; D.C.
+Official Code § 50-2201.02(6A)).
+“(5)“Electric mobility device” shall have the same meaning as provided in
+section 2(6B) ofthe District ofColumbia TrafficAct, 1925, approved March 3, 1925 (43 Stat.
+1119; D.C, Official Code § 50-2201.02(6B)).
+“(6) “Micromobility device” means an electric bicycleorelectric mobility device.
+“(7)“Nationally RecognizedTesting Laboratory” means an organization that
+meetsthe qualifications provided in 29 C.F.R. § 1910.7(b) and is recognized asa Nationally
+RecognizedTesting Laboratory by the Occupational Safety andHealthAdministration.
+(8)“SFD operating company” shall have the samemeaning asprovided in
+section 2(14C)ofthe District ofColumbiaTrafficAct, 1925, approved March 3, 1925 (43 Stat.
+1119; D.C, Official Code § 50-2201.02(14C)).
+“(9)“Tractionbattery” meansarechargeablebattery used to powerthe electric
+motors ofamicromobility device.
+“(b)All micromobility devices, and traction batteries for suchdevices, that are
+manufactured, distributed, sold, oroffered for lease orrent in the District shall meet the
+following safety standards:
+“(1) Electric bicycles shall be evaluated, tested, and certified to UL2849 orEN
+15194 and bearthe certificationmark, except, that for 6 months followingthe effective date of
+the Micromobility Fire Safety StandardsAmendmentActof2026, enacted October 16, 2026
+(D.C. Act26-420; 73 DCR 13450), an SFD operating company may satisfy therequirementsof
+this paragraph by evaluating, testing, andcertifying any electric bicycles offered forrental or
+leaseto UL2272;
+“(2) Electric mobility devices shall beevaluated, tested, and certified to UL2272
+and bearthecertification mark; and
+“(3) Traction batteries for use in micromobility devices shall beevaluated, tested,
+and certifiedto UL2271 or EN 50604 and bearthecertification mark.
+“(c)Notwithstanding subsection (b)ofthis section, amicromobility device or traction
+batteries may notdisplay acertificationmarkif:
+“(1)(A) The micromobility device orthetraction battery isoffered forrental or
+leaseby an SFD operating company orby the Capital Bikeshare program; and
+“(B) The SED operating company ortheCapital Bikeshare program has
+provideddocumentation to DDOTestablishing that theelectricbicycle, electric mobility device,
+or traction battery meets the applicable safety standardasdescribed in subsection (b)ofthis
+section; or
+(2) The micromobility device is being offered for a secondhand sale.
+2
+
+ENROLLED ORIGINAL
+“(d) Evaluation, testing, and certification ofany standard listed in subsection (b)ofthis
+section shall be performed by acertification body.”.
+Sec. 3. Section2ofthe District ofColumbia Traffic Act, 1925, approvedMarch 3, 1925
+(43 Stat. 1119; D.C. Official Code § 50-2201.02), is amended as follows:
+(a) Paragraph (6A) is redesignated as paragraph(6B).
+(b)A new paragraph (6A) is added to read as follows:
+“(@A) Electric bicycle” means avehicle wit
+“(A) A post-mounted seat orsaddle;
+“(B) Two or3 wheels thatare in contact with the ground;
+“(C) Fully operative pedals for humanpropulsion; and
+“(D) One or moreeleciricmotors to eitherassistthe rider whenpedaling
+orprovidemotive powerto the wheels when the rideris notpedaling.”.
+(©) Paragraph (6B)(A) isamended to read as follows:
+“(6B)(A) “Electric mobility device” meansa mobility device with arechargeable
+electric drive train that propels the rider, and which may beprovided with a handle forgrasping
+while riding, regardless ofwhether the device is self-balancing orifthe rider may ormay not be
+seated.”.
+(@) Paragraph (11) is amended to read as follows:
+“(11)(A) “Motor vehicle”means any vehicle propelled by internal combustion
+engines, electricity, or steam.
+“(B)The term “motorvehicle”shall not include motorized bicycles,
+traction engines,road rollers, vehicles propelledonly upon rails ortracks, electric mobility
+devices, personal mobilitydevices, and a battery-operatedwheelchairwhen operated by aperson
+withadisability.”.
+See 4, Section4(a)(1)(K) ofthe DepartmentofTransportation EstablishmentAct of2002,
+effective May 21, 2002 (D.C. Law 14-137; D.C. Official Code § 50-921.04(a)(1)(K)), is
+amended to read as follows:
+“(K) Develop policiesand programsto encourage and provide forthe safe
+useofbieycles, electric bicycles, motorizedbicycles, and electric mobility devices, as those
+termsaredefined in section 2 ofthe DistrictofColumbiaTraffic Act of1925, approved March 3,
+1925 (43 Stat. 1119; D.C. Official Code § 50-2201.02), forrecreation, commercial use, and
+work-related travel, including planning, developing, operating, and regulating a Bicycle Sharing
+program, and administering the Bicycle Sharing Fund established by section 9h to fund a Bicycle
+Sharing program;”.
+Sec. 5. Subsection3399.1ofTitle 24 ofthe DistrictofColumbia Municipal Regulations
+(24 DCMR § 3399.1) is amended by strikingthe phrase “Electric mobility device —Adevice
+weighingless than seventy-five (75) pounds that hasan electric motor, is solely powered by the
+3
+
+ENROLLED ORIGINAL
+electric motor or human power, is designed to transportonly one (1)person in a standing or
+seated position, where the rider is not enclosed, and is no greaterthan twenty-four (24) inches
+wide and fifty-five (55) inches long, butdoes not include a motorized bicycle, personal mobility
+device, motorcycle, or moped.” and inserting the phrase “Electric mobility device—amobility
+device with a rechargeable electricdrive train that propels therider, and which may beprovided
+with ahandle forgrasping while riding, regardless ofwhetherthedevice is self-balancing orif
+therider may or may notbe seated.” in its place.
+Sec. 6. Subsection9901.1ofTitle 18oftheDistrictofColumbia Municipal Regulations
+(18 DOMR § 9901.1), is amended as follows:
+(a) Strike the phrase“Electric mobility device—adevice weighing less thanseventy-five
+(75) pounds thathas an electricmotor, is solely powered by the electric motor orhuman power,
+is designed to transportonly one (1) personin a standing or seated position, where the rider is
+notenclosed, and isno greaterthan twenty-four (24) inches wide and fifty-five (55) inches long,
+but doesnot include amotorizedbicycle, personal mobility device, motorcycle, moped, ot
+motor-driven cycle.”and insert the phrase “Electricmobility device—a mobility device with a
+rechargeable electricdrivetrainthat propels the rider, and which may be provided with a handle
+forgraspingwhile riding, regardless ofwhetherthedevice is self-balancing orif the rider may or
+|
+may not be seated” in its place.
+(b) Strike the phrase “Motor Vehicle - any vehicle propelled by internal-combustion
+|
+engine, electricity, orsteam, including any non-operational vehicle that is being restored or
+repaired. The term “motor vehicle” shall not include road rollers, farm tractors, vehicles |
+propelledonly upon stationary rails or tracks, electric personal assistivemobility devices, and
+battery-operated wheelchairs when operated by ahandicapped person at speeds notexceeding 10
+miles perhour.”and insert the phrase “MotorVehicle - any vehicle propelled by internal-
+combustion engines,electricity, or steam. The term “motor vehicle” shall notinclude motorized
+bicycles, tractionengines, road rollers, vehicles propelled only upon rails or tracks, electric
+mobility devices, personal mobility devices, or a battery- operated wheelchair when operated by
+a person with a disability” in its place.
+Sec. 7. Sunset.
+This act shall expire upon theeffective date oftheMicromobility Fire Safety Standards
+Amendment Act of2026, enacted onOctober 16, 2026 (D.C.Act 26-420; 73 DCR 13450).
+Sec. 8, Fiscal impact statement.
+‘The Council adopts the fiscal impact statement ofthe Budget Directoras the fiscal impact
+statement required by section 4aofthe General Legislative ProceduresAct of 1975, approved
+October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+
+ENROLLED ORIGINAL.
+Sec. 9. Effective date.
+This act shall take effect following approval by the Mayor (orin the eventofveto by the
+Mayor, action by theCouncil to override the veto) and shall remain ineffect forno longer than
+90 days, as provided for emergency acts oftheCouncil ofthe District ofColumbia in section
+412(a)ofthe DistrictofColumbia Home RuleAct, approved December24, 1973 (87 Stat. 788;
+D.C. Official Code § 1-204.12(a)).
+‘hairman
+Councilofthe District ofColumbia
+Mayor
+District ofColumbia
+APPROVED
+DECEMBER 7, 2026
+
+COUNCILOFTHE DISTRICT OF COLUMBIA
+WASHINGTON, DC, 20004
+DocketNo. 826.0879
+[
+]ITEMONCONSENTCALENDAR,
+FinalReading
+[LX ACTION
+(DX)VOTEDATE ‘November10,2026
+[XIVOICEVOTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT Holtz,
+[JROLLCALLVOTE-Result
+[Sune [ay TTT [aneJn [AT cna Tnve [nv [a [|
+c hairanNendo X vendenen |X Ps
+len x vo LT sherman
+onde x vowseoue | hte
+[r ece x re
+Fan x ker
+ae Rae
+Rie ea
+CERTIFICATIONRECORD
+AN Vy. te
+Dal
+SecretarytotheCounel

@@ -1,0 +1,651 @@
+Title: 
+Official Title: 
+Source: versions - Enrollment
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+________________
+IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+________________
+To amend the Procurement Practices Reform Act of 2010 to transfer the Office of the
+Ombudsman of Contracting and Procurement to the Office of the City Administrator and
+expand the Office’s duties, establish pay-for-performance contracting standards,
+authorize contracting officers to appoint technical evaluation panels and delineate the
+manner in which they are utilized by contracting officers in evaluating proposals, update
+and clarify guidelines around cooperative purchasing, reform the District supply schedule
+for direct purchases, establish a consolidated procurement portal system, require a
+forecast for public notice of anticipated solicitations, require clarity and comparability in
+solicitations, and for other purposes; and to amend the Small and Certified Business
+Enterprise Development and Assistance Act of 2005 to permit contracting officers to
+update subcontracting plans with vendors and for other purposes.
+BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+act may be cited as the "Contracting and Procurement Reform Amendment Act of 2026”.
+Sec 2. The Procurement Practices Reform Act of 2010, effective April 8, 2011 (D.C. Law
+18-371; D.C. Official Code § 2-351.01 et seq.), is amended as follows:
+(a) Title I is amended as follows:
+(1) Section 104 (D.C. Official Code § 2-351.04) is amended as follows:
+(A) New paragraphs (8A) and (8B) are added to read as follows:
+“(8A) “Certified business enterprise” shall have the same meaning as provided in
+section 2302(1D) of the Small and Certified Business Enterprise Development and Assistance
+Act of 2005, effective October 20, 2005 (D.C. Law 16-33; D.C, Official Code § 2-218.02(1D)).
+“(8B) “Certified joint venture” shall have the same meaning as provided in
+section 2302(1E) of the Small and Certified Business Enterprise Development and Assistance
+Act of 2005, effective October 20, 2005 (D.C. Law 16-33; D.C. Official Code § 2-218.02(1E)).”.
+(B) A new paragraph (48A) is added to read as follows:
+“(48A) “Procurement procedures manual” means the official guidebook for OCP
+employees which contains the information and tools necessary for procurement personnel to
+navigate the District’s procurement process.”.
+1
+
+ENROLLED ORIGINAL
+(C) Paragraph (50) is amended to read as follows:
+“(50) “Public notice” means the distribution or dissemination of information to
+interested parties using methods that are reasonably available. Methods may include publication
+in newspapers, electronic or paper mailing lists, trade publications, and websites designated by
+the District.”.
+(D) A new paragraph (63A) is added to read as follows:
+“(63A) “Subject matter expert” means an individual from the program agency or
+other individual who possesses technical expertise relevant to a solicitation.”.
+(E) A new paragraph (66A) is added to read as follows:
+“(66A) “TEP” means a technical evaluation panel meeting the requirements of
+section 403(g-1)(1).”.
+(2) Section 105(c)(15) (D.C. Official Code § 2-351.05(c)(15)) is repealed.
+(b) Title II is amended as follows:
+(1) Section 201(a) (D.C. Official Code § 2-352.01(a)) is amended as follows:
+(A) Paragraph (3) is repealed.
+(B) A new paragraph (4A) is added to read as follows:
+“(4A) The CPO may delegate any authority of the CPO under this act or other law
+to subordinates under the CPO’s jurisdiction.”.
+(2) Section 202 (D.C. Official Code § 2-352.02) is amended as follows:
+(A) Subsection (b) is amended as follows:
+(i) Subparagraph (3)(B) is amended to read as follows:
+“(B)(i) Council approval of a contract containing a provision that grants to
+the District the option of modifying the contract to extend it beyond the 12-month period of
+Council approval shall not constitute Council approval of the modification to exercise the option.
+“(ii) To exercise an option that meets the criteria for Council
+review pursuant to this section, the Mayor shall submit the modification to exercise the option to
+the Council pursuant to this section.
+“(iii) The exercise of an option that meets the criteria for Council
+review under this subsection without Council review of the modification to exercise the option
+shall be a violation of this section and section 451 of the District of Columbia Home Rule Act,
+approved December 24, 1973 (87 Stat. 803; D.C. Official Code § 1-204.51).”.
+(B) Paragraph (c-3)(3) is amended to read as follows:
+“(3) A Clean Hands certification that the contractor is current with its District
+taxes or has worked out and is current with a payment schedule approved by the District, or that
+the contracting officer will offset any outstanding amount pursuant to section 301(a)(9); and”.
+(3) Section 204(b) (D.C. Official Code § 2-352.04(b)) is amended as follows:
+(A) Paragraph (15) is amended by striking the semicolon and inserting the
+phrase “; and” in its place.
+(B) Paragraph (16) is amended by striking the semicolon and inserting a
+period in its place.
+2
+
+ENROLLED ORIGINAL
+(C) Paragraphs (17) and (18) are repealed.
+(4) Section 207 (D.C. Official Code § 2-352.07) is amended by adding a new
+subsection (d) to read as follows:
+“(d) This section shall expire upon the completion of the transfer to the Office of the
+Chief Ombudsman for Contracting and Procurement pursuant to section 208(c).”.
+(5) A new section 208 is added to read as follows:
+“Sec. 208. Chief Ombudsman for contracting and procurement.
+“(a)(1) Beginning in Fiscal Year 2028, there is established an Office of the Chief
+Ombudsman for Contracting and Procurement (“Office”) within the Office of the City
+Administrator (“OCA”). The Office shall be headed by a Chief Ombudsman designated by the
+City Administrator. OCA shall have authority over the budget and administration of the Office
+but shall not interfere in its substantive determinations.
+“(2) The Chief Ombudsman shall, for all agencies and instrumentalities under the
+procurement authority of the CPO:
+“(A) Serve as a vehicle for contractors and subcontractors to communicate
+their complaints and concerns regarding contracting, procurement, or specific contracts;
+“(B) Respond to complaints in a timely manner and determine the validity
+of such complaints;
+“(C) Except when the parties are involved in legal or administrative
+proceedings, attempt informally to facilitate a resolution of a dispute between the contracting
+officer, the prime contractor, and the subcontractor, when appropriate, subject to standards set by
+the CPO;
+“(D) Generate options for a response by the agency or instrumentality and
+offer a recommendation from among the options;
+“(E) Serve as a vehicle for agencies and instrumentalities to communicate
+concerns and provide recommendations regarding the contracting and procurement process; and
+“(F) Identify systemic concerns and recommend to the Mayor and the
+Council policy changes and strategies to improve the contracting and procurement process.
+“(3) In Fiscal Year 2028, agencies under the procurement authority of the CPO
+shall complete an anonymous survey of current procurement practices. The Chief Ombudsman
+shall use the data collected from the survey to assist in identifying systemic concerns and
+recommending to the Mayor and the Council policy changes and strategies to improve the
+contracting and procurement process.
+“(4) Within one year after the effective date of this section, and at the start of each
+Council Period thereafter, the Chief Ombudsman shall provide to the Mayor and the Council a
+report outlining policy changes and strategies to improve the contracting and procurement
+process.
+“(b)(1) Each District agency with independent procurement authority pursuant to section
+201 shall designate an agency ombudsman for contracting and procurement (“agency
+ombudsman”) who shall coordinate with the Office on matters related to their agency.
+3
+
+ENROLLED ORIGINAL
+“(2) An agency ombudsman shall:
+“(A) Serve as a vehicle for contractors and subcontractors performing
+work or providing services for the agency under a District contract to communicate their
+complaints and concerns regarding contracting, procurement, or a specific contract;
+“(B) Respond to complaints in a timely manner and determine the validity
+of complaints;
+“(C) Generate options for a response by the agency or instrumentality and
+offer a recommendation from among the options;
+“(D) Except when the parties are involved in legal or administrative
+proceedings, attempt informally to facilitate a resolution of a dispute between the contracting
+officer, the prime contractor, and the subcontractor, when deemed appropriate, subject to
+standards set by the CPO;
+“(E) Escalate complex or sensitive complaints and concerns to the Chief
+Ombudsman, as appropriate; and,
+“(F) Identify systemic concerns and recommend to the agency director,
+Chief Ombudsman, and the Council policy changes and strategies to improve the contracting and
+procurement process.
+“(3) The Chief Ombudsman designated pursuant to subsection (a) of this section
+shall, for all agencies with independent procurement authority:
+“(A) Assist, upon the request of the agency ombudsman, in determining
+the validity of complex or sensitive complaints;
+“(B) At the request of the agency with independent procurement authority,
+review the options for response to complex or sensitive complaints and offer recommendations;
+and,
+“(C) Except when the parties are involved in legal or administrative
+proceedings, provide escalation at the request of the agency with independent procurement
+authority, to informally facilitate a resolution of a dispute between the contracting officer, the
+prime contractor, and the subcontractor, when deemed appropriate, subject to standards set by
+the CPO.
+“(4) Within one year after the effective date of this section, and at the start of each
+Council Period thereafter, the Chief Ombudsman shall disseminate to agencies with independent
+procurement authority an anonymous survey of current procurement practices. The Chief
+Ombudsman shall use the data collected from the survey to assist in identifying systemic
+concerns and recommending to the Mayor and the Council policy changes and strategies to
+improve the contracting and procurement process.
+“(c) In Fiscal Year 2028, all functions, personnel, records, property, and funds from the
+Office of Ombudsman for Contracting and Procurement established by section 207 shall be
+transferred to the Office within OCA.”.
+(c) Title III is amended as follows:
+(1) Section 302 (D.C. Official Code § 2-353.02) is amended as follows:
+4
+
+ENROLLED ORIGINAL
+(A) Subsection (b) is amended by striking the phrase “penalty of perjury.”
+and inserting the phrase “penalty of perjury. Once a contract has been awarded, the contractor
+shall complete and submit a certification prior to the exercise of an option period to the
+contract.” in its place.
+(B) Subsection (d) is amended by striking the phrase “unless arbitrary or
+capricious.” and inserting the phrase “unless the Contract Appeals Board finds that the
+determination was arbitrary or capricious.” in its place.
+(2) A new section 303 is added to read as follows:
+“Sec. 303. Pay-for-performance.
+“(a) OCP shall establish pay-for-performance standards to ensure that compensation is
+tied to the delivery of measurable outcomes and benchmarks.
+“(b) Pay-for-performance provisions shall include:
+“(1) A requirement that payment from the District be conditioned on the
+achievement of specific outcomes based on defined performance targets;
+“(2) Payment schedules that correspond to the achievement of those milestones or
+deliverables;
+“(3) The ability for the District to withhold or reduce payments if performance
+benchmarks are not met unless excused due to unforeseen and documented circumstances; and
+“(4) The potential for performance-based incentives or bonuses.
+“(c)(1) Within 120 days after the effective date of this section, the CPO, in consultation
+with agencies, shall issue guidance identifying contracts for which pay-for-performance models
+are appropriate and shall develop model contract terms for use by agencies.
+“(2) The guidance shall consider how to maximize the use of pay-for-performance
+provisions, including in the evaluation of sole-source and multiyear contracts.
+“(d) Agencies subordinate to the Mayor shall consult with OCP during the development
+of solicitations to determine whether and how pay-for-performance standards should be
+applied.”.
+(d) Title IV is amended as follows:
+(1) Section 401a (D.C. Official Code § 2-354.01a) is amended as follows:
+(A) Subsection (a) is amended to read as follows:
+“(a) No District employee or official shall contact any contracting officer or contracting
+staff in an attempt to influence source selection outside of the processes established in this title.”.
+(B) New subsections (h) and (i) are added to read as follows:
+“(h) Nothing in this section shall be construed to allow the withholding of information or
+records from the Council, pursuant to section 417a, for the purposes of oversight or
+investigations; provided, that source selection and other confidential information shall remain
+confidential as otherwise required by law.
+“(i) Nothing in this section shall be construed to prevent a contracting officer or
+contracting staff from providing information to a client agency on the status of a procurement;
+5
+
+ENROLLED ORIGINAL
+provided, that source selection and other confidential information shall remain confidential as
+otherwise required by law.”.
+(2) Section 402(a) (D.C. Official Code § 2-354.02(a)) is amended to read as
+follows:
+“(a) Contracts may be awarded by competitive sealed bidding.”.
+(3) Section 403 (D.C. Official Code § 2-354.03) is amended by adding a new
+subsection (g-1) to read as follows:
+“(g-1)(1) A contracting officer may appoint a TEP to evaluate and rank the responses to
+an RFQ or RFP and shall make the final decision on the TEP composition. A TEP shall be
+composed of individuals who possess considerable knowledge of the services requested in an
+RFP to assist in reviewing and considering the qualifications of a prospective contractor. A TEP
+may include, at the recommendation of the Director of the program agency, one or more subject-
+matter experts from the program agency who possess technical expertise relevant to the
+solicitation.
+“(2)(A) If the contracting officer appoints a TEP, the contracting officer shall
+provide, to each member of the TEP, the technical proposal or qualifications package submitted
+to OCP. The technical and pricing proposals shall be evaluated separately, with the TEP
+evaluating the technical proposal first, without consideration of pricing.
+“(B) When the technical evaluation is completed, the contracting officer
+may allow or request the TEP’s review of the proposed pricing; provided, that the review does
+not alter the TEP’s initial technical evaluation and is conducted in accordance with the
+evaluation criteria stated in the solicitation.
+“(3) Upon the TEP’s completion of its evaluation the TEP shall provide to the
+contracting officer a report of its evaluations and rankings. The contracting officer shall discuss
+the panel’s initial evaluation and findings with the TEP’s chairperson and document the results
+of the discussion in the Business Clearance Memorandum or Award Memorandum.
+“(4) The contracting officer shall conduct an independent assessment of the
+responses but may, after the conclusion of the independent assessment, review and adopt all,
+part, or none of the TEP’s evaluation and ranking as the evaluation and ranking of the
+contracting officer; provided, that the contracting officer documents in their independent
+assessment the degree of adoption and details in narrative format the specific rationale for the
+adoption of all, part, or none of the TEP’s findings.
+“(5) The contracting officer shall, after award of the RFQ or RFP, include in the
+Award Memorandum a written justification for any decision to reject the TEP’s
+recommendation.”.
+(4) Section 407(a)(2) (D.C. Official Code § 2-354.07(a)(2)) is amended by
+striking the phrase “not to exceed $10,000;” and inserting the phrase “not to exceed $25,000;” in
+its place.
+(5) Section 410 (D.C. Official Code § 2-354.10) is amended by adding new
+subsections (c) and (d) to read as follows:
+6
+
+ENROLLED ORIGINAL
+“(c) The period of performance for each order awarded under a General Services
+Administration schedule contract shall be specified in the order when it is initially awarded.
+Orders must be solicited and awarded prior to the expiration of the General Services
+Administration schedule contract.
+“(d) An order under the General Services Administration schedule contract may contain
+option periods; provided, that the options are clearly stated in the order and the General Services
+Administration schedule contract has not expired.”.
+(6) Section 411 (D.C. Official Code § 2-354.11) is amended to read as follows:
+“Sec. 411. Cooperative purchasing.
+“(a)(1) The CPO may sponsor or administer cooperative purchasing agreements. Any
+cooperative purchase agreements sponsored by the District shall be procured in compliance with
+this act. Any cooperative purchasing agreement sponsored or administered by the District shall
+be subject to all laws and rules of the District government with respect to contracting and shall
+be consistent with laws and rules of the United States government that apply specifically to the
+District.
+“(2) The CPO may charge and collect an administrative fee when sponsoring or
+administering a cooperative purchasing agreement and may collect any rebates or other fees
+available for participating in a cooperative agreement. The CPO shall deposit such fees in the
+District of Columbia Supply Schedule, Purchase Card, and Training Fund established in
+accordance with section 1103.
+“(b)(1) The CPO may participate in cooperative purchasing agreements entered into by
+other government entities, or by national cooperative purchasing programs, for the procurement
+of goods, services, or construction.
+“(2) District participation in cooperative purchasing agreements entered into by
+other government entities or by national cooperative purchasing programs shall be in accordance
+with, to the extent practicable, all laws and rules of the District government with respect to
+contracting, and shall be consistent with laws and rules of the United States government that
+apply specifically to the District.
+“(c) An agency shall not enter into or participate in a cooperative purchasing agreement
+unless that participation is authorized in writing by the CPO or a designee pursuant to the
+agency’s delegated contracting authority under section 201.
+“(d) Unless the contracting officer determines that the requirement can only be met as a
+sole source procurement or a procurement otherwise exempt from competition, an agency shall
+not participate in a cooperative purchasing agreement unless it was competitively procured.
+“(e) Prior to participating in a competitively awarded cooperative purchase agreement
+regardless of contract value, the contracting officer shall conduct market research to determine
+whether there are vendors available that could provide the requirement for a lower price.
+“(f) When the District participates in a cooperative purchasing agreement, the terms and
+pricing of the District contract shall be consistent with the terms and pricing of the cooperative
+purchasing agreement.”.
+7
+
+ENROLLED ORIGINAL
+(7) Section 412 (D.C. Official Code § 2-354.12) is amended by adding new
+subsections (d), (e), and (f) to read as follows:
+“(d) Authorized personnel from agencies may make direct purchases from the supply
+schedule without unnecessary delays or additional procurement approvals, subject to thresholds
+and guidelines established by OCP. Authorized personnel shall be assigned by an agency director
+and requirements for authorized personnel shall be established by OCP, in collaboration with
+program agency leadership.
+“(e) OCP shall process supply schedule orders no later than 10 business days after receipt
+from an agency; provided, that an authorized agency personnel is unavailable to make the direct
+purchase.
+“(f) OCP shall review and update the District’s supply schedule no less than once every 2
+fiscal years to ensure pricing competitiveness and vendor diversity.”.
+(8) Section 417 (D.C. Official Code § 2-354.17) is amended by striking the phrase
+“except as provided by” and inserting the phrase “except as provided by section 417a and by” in
+its place.
+(9) A new section 417a is added to read as follows:
+“Sec. 417a. Data sharing agreement.
+“(a) Within 180 days after the effective date of this section, the CPO shall enter into a
+data sharing agreement (“agreement”) with the Council to facilitate the transfer of information
+necessary for Council oversight of procurement practices. The agreement shall include:
+“(1) A description of information whose transfer to and handling by the Council
+shall be subject to the agreement;
+“(2) Timelines for the production of such information requested by the Council;
+“(3) Protocol on the transfer, storage, and retention of data; and
+“(4) Any restrictions on use or disclosure necessary to maintain confidentiality
+and the integrity of procurement practices.
+“(b)(1) Any information not included in the agreement under subsection (a)(1) of this
+section that is required by law to be provided to Council or not otherwise exempt from disclosure
+shall be provided to the Council upon request without being subject to the requirements of the
+agreement.
+“(2) Neither this section nor any limitation as to the types of information covered
+by subsection (a)(1) of this section shall be construed to limit any obligation that OCP or other
+agencies may have to produce documents to the Council or to otherwise limit the Council’s
+oversight authority.”.
+(10) Section 418(b) (D.C. Official Code § 2-354.18(b)) is amended by striking the
+phrase “The Inspector General, District of Columbia Auditor, or District“ and inserting the
+phrase “The Inspector General, the District of Columbia Auditor, the Council, or the District” in
+its place.
+(e) Title VI is amended as follows:
+8
+
+ENROLLED ORIGINAL
+(1) Section 604 (D.C. Official Code § 2-356.04) is amended by adding a new
+subsection (f) as follows:
+“(f) Procurements for architectural and engineering services made under this section may
+be set aside for qualified certified business enterprises and qualified certified joint ventures.”.
+(2) A new section 607 is added to read as follows:
+“Sec. 607. Retainage.
+“(a) With respect to construction contracts, if the contracting officer finds that
+satisfactory progress was achieved during any period for which a progress payment is to be
+made, the contracting officer may authorize payment to be made in full. If satisfactory progress
+has not been made, the contracting officer may retain a maximum of 10% of the amount of the
+progress payment until satisfactory progress is achieved.
+“(b) When the work constructed under a construction contract is substantially complete,
+the contracting officer may retain from previously withheld funds and future progress payments
+the amount the contracting officer considers adequate for protection of the District government
+and shall release to the contractor all of the remaining withheld funds.
+“(c) On completion and acceptance of each separate building, public work, or other
+division of a construction contract, for which the price is stated separately in the contract,
+payment may be made for the separate building, public work, or other division without retention
+of a percentage.”.
+(f) Title IX is amended as follows:
+(1) Section 907(f) (D.C. Official Code § 2-359.07(f)) is amended to read as
+follows:
+“(f) A debarred or suspended person may, within 60 days after receiving the CPO’s final
+decision, file an appeal with the Contract Appeals Board for review pursuant to section 1003(a-
+1).”.
+(2) Section 908(a) (D.C. Official Code § 2-359.08(a)) is amended by striking the
+phrase “a decision.” and inserting the phrase “a decision. No claim may be brought after the
+expiration of 3 years from the time the right to maintain the claim has accrued.” in its place.
+(3) A new section 911 is added to read as follows:
+“Sec. 911. Prohibited contract terms.
+“(a) A contract entered into pursuant to this act shall not contain a term that:
+“(1) Requires the District government to:
+“(A) Defend, indemnify, or hold harmless a contractor or other person;
+“(B) Be bound by any term or condition that is unknown at the time of
+signing such contract, or which may be unilaterally changed by the contractor or other person; or
+“(C) Pay attorneys’ fees, court costs, or other litigation expenses in the
+event of a dispute; or
+“(2) Provides for:
+“(A) Venue for any claim, action, or dispute other than the Contract
+Appeals Board or the courts of the District;
+9
+
+ENROLLED ORIGINAL
+“(B) The contract to be governed or construed by any laws other than
+those of the District;
+“(C) Binding arbitration; or
+“(D) An automatic renewal of the contract such that District funds are or
+would be obligated in subsequent fiscal years.
+“(b) If a contract entered into pursuant to this act contains a term prohibited under
+subsection (a) of this section, notwithstanding section 902, such term shall be void but the
+remainder of the contract shall be otherwise enforceable as if it did not contain such term.”.
+(g) Title X is amended as follows:
+(1) Section 1003 (D.C. Official Code § 2-360.03) is amended by adding a new
+subsection (a-1) to read as follows:
+“(a-1) The Board shall be the exclusive hearing tribunal for an appeal of a debarment or
+suspension action. The Board shall review and determine the appeal based solely on the
+administrative record, including factual findings, and shall only sustain such appeal if it
+determines that the decision of the CPO was arbitrary or capricious.”.
+(2) Section 1004(a) (D.C. Official Code § 2-360.04(a)) is amended by striking the
+phrase “after the date of receipt of a decision of the contracting officer,” and inserting the phrase
+“after either the date of receipt of a decision of the contracting officer or the date when a claim
+has been deemed denied,” in its place.
+(h) Title XI is amended as follows:
+(1) Section 1104 (D.C. Official Code § 2-361.04) is amended by adding a new
+section (d) to read as follows:
+“(d) This section shall expire upon the creation of a consolidated procurement portal
+system pursuant to section 1104b.”.
+(2) Section 1104a (D.C. Official Code § 2-361.04a) is amended by adding a new
+section (d) to read as follows:
+“(d) This section shall expire upon the creation of a consolidated procurement portal
+system pursuant to section 1104b.”.
+(3) New sections 1104b and 1104c are added to read as follows:
+“Sec. 1104b. Consolidated procurement portal system.
+“(a) OCP shall develop and maintain a consolidated internal and external contracting and
+procurement portal system (“portal system”) to:
+“(1) Facilitate communication between OCP and client agencies;
+“(2) Increase public transparency in the contracting and procurement process; and
+“(3) Streamline the contracting and procurement process.
+“(b) The CPO shall issue implementing guidance and develop required standard data
+templates for agency submissions and shall coordinate with the Office of the Chief Technology
+Officer to ensure integration with existing procurement and vendor payment systems.
+10
+
+ENROLLED ORIGINAL
+“(c) The portal system shall include role-based permissions to ensure, at a minimum,
+each of the following user groups are provided access to all information appropriate to that
+group:
+“(1) Contracting officer or staff;
+“(2) Client agency staff;
+“(3) Oversight;
+“(4) Bidder; and
+“(5) Vendor and contractor.
+“(d) Any information that is not required by law to be restricted to one of the entities in
+subsection (c) shall be made viewable to the public on the portal without requiring registration.
+“(e) An oversight permission shall allow the user read-only access to all information
+subject to section 417a. The oversight role shall be provided to the:
+“(1) Inspector General;
+“(2) District of Columbia Auditor; and
+“(3) Committee of the Council with oversight authority.
+“(f) The portal system shall include:
+“(1) A procurement tracking system accessible to all District agencies under the
+contracting authority of the CPO and the Council committee of jurisdiction to monitor the status
+of solicitations, contract awards, and procurement activities, including:
+“(A) The status and a copy of each procurement action and real-time
+updates, including key milestones such as release of solicitation, amendments, evaluation, award
+determination, and contract execution;
+“(B) Estimated timelines for key milestones in each stage of the
+procurement process, based on criteria established by the CPO, such as contract complexity,
+dollar threshold, or other criteria identified by the CPO, and accessible to the agency in the
+procurement tracking system through, at a minimum, a link to a publicly available webpage on
+the OCP website that includes information outlining the estimated timelines and criteria;
+“(C) Identification of the OCP official or agency representative
+responsible for each stage of the process; and
+“(D) A communications feature for agencies to submit and track inquiries
+regarding their procurement requests, including estimated dates for reviews, approvals, and any
+delays; and
+“(2) A public transparency portal that shall contain, at a minimum:
+“(A) Information regarding the statutes and rules that govern procurement
+for all District agencies, including those exempt from the authority of the CPO;
+“(B) Links to each District government website containing active
+solicitations for goods or services in an amount in excess of $100,000, including websites
+maintained by District agencies exempt from the authority of the CPO. Each website linked
+shall:
+11
+
+ENROLLED ORIGINAL
+“(i) Provide clear instructions on how to respond electronically to
+each solicitation; and
+“(ii) Include information in the solicitation regarding the prohibited
+recipients or, if the value of the contract is estimated, the likely prohibited recipients, as that term
+is defined in section 101(45D) of the Board of Ethics and Government Accountability
+Establishment and Comprehensive Ethics Reform Amendment Act of 2011, effective April 27,
+2012 (D.C. Law 19-124; D.C. Official Code § 1-1161.01(45D)), for the contract based on its
+estimated value and any other relevant provisions of that act;
+“(C) A database containing information regarding each contract executed
+by the District for an amount equal to or greater than $100,000, including each such contract
+made by a District agency exempt from the authority of the CPO pursuant to section 105. For
+each contract contained in the database, the database shall include a unique identifier and, at a
+minimum:
+“(i) A copy of the executed contract;
+“(ii) All determinations and findings related to the contract;
+“(iii) All contract modifications, change orders, or amendments
+associated with the contract;
+“(iv) All solicitation documents for the contract, including all
+requests for proposals and invitations for bids;
+“(v) The contract summary documents for the contract that are
+submitted to the Council for its review;
+“(vi) Any amendments to such documents; and
+“(vii) A notation identifying:
+“(I) Whether the vendor is a covered contractor, as that
+term is defined in section 101(10C) of the Board of Ethics and Government Accountability
+Establishment and Comprehensive Ethics Reform Amendment Act of 2011, effective April 27,
+2012 (D.C. Law 19-124; D.C. Official Code § 1-1161.01(10C)); and
+“(II) To which prohibited recipients, as that term is defined
+in section 101(45D) of the Board of Ethics and Government Accountability Establishment and
+Comprehensive Ethics Reform Amendment Act of 2011, effective April 27, 2012 (D.C. Law 19-
+124; D.C. Official Code § 1-1161.01(45D)), the vendor is prohibited from making campaign
+contributions and during what prohibited period, as that term is defined in section 101(45C) of
+the Board of Ethics and Government Accountability Establishment and Comprehensive Ethics
+Reform Amendment Act of 2011, effective April 27, 2012 (D.C. Law 19-124; D.C. Official
+Code § 1-1161.01(45C));
+“(D) Placeholders identifying any portions of the items set forth in
+subparagraph (C) of this subsection withheld as confidential by the CPO pursuant to section 417;
+provided, that a redaction is sufficient as a placeholder;
+12
+
+ENROLLED ORIGINAL
+“(E) A list of each contract executed by the District for an amount less
+than $100,000, which shall include for each contract, the vendor name, a description of the goods
+or services purchased, and the dollar amount of the contract;
+“(F) Payments made by the District of Columbia government to
+contractors, searchable by purchase order number, invoice number, check number, voucher
+number, or any combination thereof that is necessary to identify a particular payment; and
+“(G) A publicly available forecast, updated quarterly, that provides a
+schedule of anticipated solicitations and contract renewals. District agencies shall be required to
+submit forecast data to OCP on a quarterly basis and shall designate a forecast coordinator to
+ensure timely and accurate submissions. The forecast shall include:
+“(i) A description of the anticipated procurement;
+“(ii) The estimated value of the procurement;
+“(iii) The anticipated solicitation release date and contract award
+date;
+“(iv) The name of the client agency; and
+“(v) Whether the procurement is for a new contract or an existing
+contract.
+“(g) Agencies not subject to the authority of the CPO shall transmit the information
+required by this section to the CPO for posting on their websites using required standardized data
+templates developed and provided by OCP.
+“(h) No later than 180 days after the effective date of this section.
+“Sec. 1104c. Clarity and comparability in solicitations.
+“(a) The CPO shall develop templates and guidance establishing a standardized
+solicitation structure for clarity and comparability.
+“(b) Each solicitation shall:
+“(1) State in plain language:
+“(A) The solicitation purpose and objectives; and
+“(B) All deliverables, evaluation factors, and performance measures for
+the solicitation;
+“(2) Provide a template or standardized format for key sections to enable
+comparison between submissions;
+“(3) Avoid open-ended or duplicative questions that hinder side-by-side
+comparison; and
+“(4) Include a clear rubric for scoring each criterion.”.
+Sec. 3. The Pay-for-Success Contract Authorization Act of 2014, effective February 26,
+2015 (D.C. Law 20-155; D.C. Official Code § 2-211.01 et seq.), is repealed.
+Sec. 4. Section 208(a)(3)(E) of the District of Columbia Procurement Practices Act of
+1985, effective February 21, 1986 (D.C. Law 6-85; D.C. Official Code § 1-301.115a(a)(3)(E)), is
+13
+
+ENROLLED ORIGINAL
+amended by striking the phrase “in accordance with section 205” and inserting the phrase “ in
+accordance with the Procurement Practices Reform Act of 2010, effective April 8, 2011 (D.C.
+Law 18-371; D.C. Official Code § 2-351.01 et seq.)” in its place.
+Sec. 5. Section 4 of the First Source Employment Agreement Act of 1984, effective June
+29, 1984 (D.C. Law 5-93; D.C. Code § 2-219.03), is amended as follows:
+(a) Subsection (c) is amended to read as follows:
+“(c) The Mayor shall transmit each winning bidder’s or offeror’s employment agreement
+to the Department of Employment Services and no work associated with the relevant government
+assistance can begin on a project or contract until the employment agreement has been accepted
+by the Department of Employment Services.”.
+(b) Subsection (e) is amended as follows:
+(1) Paragraph (1A)(F) is amended as follows:
+(A) The lead-in language of sub-subparagraph (i) is amended by striking
+the phrase “. These plans shall be evaluated and scored by the Mayor based on the criteria listed
+in sub-sub-subparagraphs (I), (II), and (III) of this sub-subparagraph. The evaluation shall be
+worth 10% of the overall score of the bid or proposal.” and inserting a period in its place.
+(B) The lead-in language of sub-subparagraph (ii) is amended by striking
+the phrase “prior to beginning work” and inserting the phrase “prior to signing the contract or
+beginning work” in its place.
+(2) Paragraph (1C)(B) is amended as follows:
+(A) The lead-in language of sub-subparagraph (i) is amended by striking
+the phrase “. These plans shall be evaluated and scored by the Mayor based on the criteria listed
+in sub-sub-subparagraphs (I), (II), and (III) of this sub-subparagraph. The evaluation shall be
+worth 10% of the overall score of the bid or proposal.” and inserting a period in its place.
+(B) The lead-in language of sub-subparagraph (ii) is amended to read as
+follows:
+“(ii) The winning bidder or offeror shall submit a revised
+employment plan to the Mayor for approval before signing the contract or beginning work
+associated with the project or contract. The revised employment plan shall include:”.
+(3) Paragraph (4) is amended as follows:
+(A) Subparagraph (C) is amended by striking the phrase “for a period of
+not more than 5 years.” and inserting the phrase “in accordance with section 907 of the
+Procurement Practices Reform Act of 2010, effective April 8, 2011 (D.C. Law 18-371; D.C.
+Official Code § 2-359.07).” in its place.
+(B) Subparagraph (D) is amended by striking the phrase “for a period of
+not more than 5 years.” and inserting the phrase “in accordance with section 907 of the
+Procurement Practices Reform Act of 2010, effective April 8, 2011 (D.C. Law 18-371; D.C.
+Official Code § 2-359.07).” in its place.
+14
+
+ENROLLED ORIGINAL
+Sec. 6. Section 2346 of the Small and Certified Business Enterprise Development and
+Assistance Act of 2005, effective October 20, 2005 (D.C. Law 16-33; D.C. Official Code § 2-
+218.46), is amended as follows:
+(a) Subsection (d) is amended as follows:
+(1) Paragraph (1) is amended to read as follows:
+“(d)(1) A bid or proposal responding to a solicitation for which a subcontracting plan is
+required by law, including an open market solicitation, shall include a subcontracting plan that
+meets the requirements of paragraph (2) of this subsection.”.
+(2) Paragraph (3) is amended to read as follows:
+“(3) A subcontracting plan required by this subsection shall be submitted at such
+time as is set forth in the solicitation. If a subcontracting plan is required for a contract under this
+act, the contract shall not be awarded to a beneficiary unless the beneficiary has submitted an
+acceptable subcontracting plan, compliant with District law, before the award. Nothing in this
+section shall preclude a contracting officer from accepting a proposed update to a subcontracting
+plan submitted by a beneficiary before award of the contract and treating the updated
+subcontracting plan as part of the beneficiary’s initial submission; provided, that the initial
+subcontracting plan and any updated subcontracting plan incorporated into the contract comply
+with the requirements of this act, including the 35% minimum subcontracting requirement
+established in subsection (a) of this section.”.
+(b) Subsection (e) is amended to read as follows:
+“(e) No beneficiary shall be allowed to amend the final subcontracting plan submitted as
+part of its bid or proposal except with the consent of the Director. Any decrease in the dollar
+volume of the subcontracted portion resulting from such amendment to the subcontracting plan
+shall inure to the benefit of the District.”.
+Sec. 7. An Act Regulating the retent on contracts with the District of Columbia, approved
+March 31, 1906 (34 Stat. 94; D.C. Official Code § 2-203.01), is repealed.
+Sec. 8. The Glazier Licensing Standards and Certification Amendment Act of 2026,
+effective September 25, 2026 (D.C. Law 26-182; 73 DCR 11359), is amended as follows:
+(a) Section 2 is amended by redesignating the second subsection (c) as subsection (d).
+(b) A new section 2a is added to read as follows:
+“Sec. 2a. Applicability.
+“(a) This act shall apply upon the date of inclusion of its fiscal effect in an approved
+budget and financial plan.
+“(b) The Chief Financial Officer shall certify the date of the inclusion of the fiscal effect
+in an approved budget and financial plan, and provide notice to the Budget Director of the
+Council of the certification.
+“(c)(1) The Budget Director shall cause the notice of the certification to be published in
+the District of Columbia Register.
+15
+
+ENROLLED ORIGINAL
+“(2) The date of publication of the notice of the certification shall not affect the
+applicability of this act.”.
+Sec. 9. Fiscal impact statement.
+The Council adopts the fiscal impact statement in the committee report as the fiscal
+impact statement required by section 4a of the General Legislative Procedures Act of 1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+Sec. 10. Effective date.
+This act shall take effect following approval by the Mayor (or in the event of veto by the
+Mayor, action by the Council to override the veto) and a 30-day period of congressional review
+as provided in section 602(c)(1) of the District of Columbia Home Rule Act, approved December
+24, 1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)(1)).
+___________________________________
+Chairman
+Council of the District of Columbia
+_________________________________
+Mayor
+District of Columbia
+16

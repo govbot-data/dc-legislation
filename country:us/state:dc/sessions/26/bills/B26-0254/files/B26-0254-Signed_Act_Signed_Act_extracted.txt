@@ -1,0 +1,239 @@
+Title: 
+Official Title: 
+Source: versions - Signed Act
+Media Type: application/pdf
+
+================================================================================
+
+ENROLLED ORIGINAL
+AN ACT
+D.C. ACT 26-485
+IN THECOUNCILOF THEDISTRICTOF COLUMBIA
+DECEMBER 7, 2026
+To amend the Private Contractor and SubcontractorPromptPaymentActof2013toprohibit
+clauses inconstruction contracts that wouldpreclude contractorsor subcontractorsfrom
+stoppingworkifthey have notbeenpaid for completed workwithin a reasonable
+timeframe, establishaprocedure and minimum timeline forcontractors and
+subcontractors to provide noticeofnonpaymentand intentto suspend work, establish
+notification requirements and timelines forowners, contractors, and subcontractorsto
+withhold paymentfordeficient items, require non-deficientitemsto be paid according to
+the act, and require owners, contractors, and subcontractorsto notify othercontractors or
+subcontractors oferrors in an invoice and provide an explanationoftheerrors.
+BE ITENACTEDBYTHE COUNCIL OFTHE DISTRICTOF COLUMBIA, That this
+act may be citedas the“Contractor’s Rightto Stop Work forNonpaymentAmendmentActof
+2026”.
+Sec. 2. The Private Contractor and Subcontractor PromptPaymentActof2013, effective
+November 5,2013 (D.C. Law20-34; D.C. Official Code § 27A-101 efseq.), is amended as
+follows:
+(a) Section2 (D.C. Official Code § 27A-101) is amended as follows:
+(1) Paragraph(1) is redesignated as paragraph (1A).
+(2)Anewparagraph (1) isadded to readas follows:
+“(1) “Billingperiod” meansa paymentcycleagreed to by the partiesor, in the
+absence ofanagreement, the calendarmonthwithin which work isperformed.”.
+(3)Newparagraphs (2A), (2B), and (2C)are addedto readas follows:
+“(2A)“Deficiency item” means:
+“(A) Unsatisfactory ordisputedjob progress;
+“(B) Defective construction work or material notremedied;
+“(C) Disputedworkmaterials; or
+“(D)Failureto comply with other material provisions ofthe
+constructioncontract.
+“(2B)“Inspector” meansacontractor orpersonauthorized or engaged by the
+‘ownerto inspectthe work performed pursuant to acontractto determine whetherthework
+completed is incompliance with the contract.
+1
+
+ENROLLED ORIGINAL
+*(2C) “Stop-work notice” meansa notice provided pursuant to section 4 or
+section 6statingthat acontractoror subcontractorwill suspend performance ifthe amount owed
+to thecontractororsubcontractor is notpaid within 10 daysafterthenotice is given.”.
+(b) Section 3 (D.C. Official Code § 27A-102) is amended asfollows:
+(1)Anew subsection (d) is added to read as follows:
+“(d) Exceptas otherwise provided for in section 4, any provision ina contractexecuted
+afterApril 30, 2027, thatdeems acontractorto be in default for suspendingwork whenthe
+contractorhas notreceived prompt paymentpursuantto this section, orwhichhas the effectof
+prohibiting acontractor from suspending work fora violation ofthissection, is void as against
+public policy.”.
+(c) Section4 (D.C. Official Code § 27A-103) is amended as follows:
+(1) The existing text isdesignated as subsection (a).
+(2) Subsection (a) is amended to read as follows:
+“(a)(1) Exceptas provided in subsections (b) and (c)ofthis section, an owner shall make
+promptpayments to the contractorasrequired by section 3. Ifan owner fails to make prompt
+payments to a contractorasrequired by section 3, the owner shall:
+“(A) Pay interestof 1.5% per month orany part ofa monthto the
+contractor onany undisputed amount not paid on time to the contractor; and
+“(B) Ifa contractor prevails in a civil action to collect interestpenalties
+froman owner, the contractorshall be awarded itscosts and disbursements, includingreasonable
+attorney’s fees, incurred in bringing the action.
+“(2)(A) If prompt paymentis not received by a contractoras required by section
+3,the contractorshall have theright to suspend performanceofany work, withoutpenalty, until
+payment is received according to the termsof the contract; provided, thatacontractor may only
+suspend performance for non-payment pursuant to this paragraph if:
+“(i)The contractorprovidesthe ownerortheowner’s authorized
+agent awritten stop-work notice statingthat at least 30 calendardays havepassedsincethe end
+ofthe billingperiod for which paymenthas not beenreceived andthatfailure to make the
+paymentin 10 calendardays may result inthe contractorsuspendingperformance;
+“(i) At the same time the contractorprovides the stop-work notice
+to theowner or the owner’s authorized agent pursuant to sub-subparagraph (i) ofthis
+subparagraph, thecontractor provides copiesofthat stop work noticeto all subcontractors with
+whom the contractorhas a directcontractual relationship;
+“(iii) At least 10 calendardays after sending the written stop work
+notice required pursuantto sub-subparagraph (i)ofthis paragraph, the contractorprovides the
+ownerortheowner's authorized agentwritten notice stating thatthecontractorissuspending
+performance until payment is received; and
+“(iv)At the same time thecontractor provideswritten noticeto the
+owner or theowner’s authorized agentpursuant to sub-subparagraph (iii) ofthis subparagraph,
+2
+
+ENROLLED ORIGINAL
+the contractorprovides copies ofthat writtennotice toall subcontractorswith whomthe
+contractorhas adirect contractual relationship.
+“(B) If the notice provisionsofsubparagraph (A)ofthisparagraph are
+satisfied, the contractor or thecontractor’s surety shall not be liable for delay or damagethatthe
+ownerora subcontractor may sufferas aresult ofthe contractor suspending performance,
+“(C) Upon resolution ofthe claimin thestop worknotice, the contractor
+shall give written noticeofthe resolution toall subcontractors withwhom the contractor hasa
+directcontractual relationship.”.
+(3) Newsubsections (b) and (c) are addedto read as follows:
+“(b)(1)Anownermay withhold payment fordeficiency items ordisputed amounts
+according tothe terms ofthecontract. Ifanownerwithholdspaymentfrom a contractor for a
+deficiency item or disputed amount, theamount withheld shall not be inexcess of:
+“(A) The costsand expenses theowner reasonably expects to incur in
+orderto cure thedeficiency item; or
+“(B) The disputed amount.
+“(2) The owner shall notify the contractorofthe deficiency item in writing within
+14 daysafterthedateonwhichthe invoice orpaymentrequest isreceived. Failure to provide
+notice pursuant to this paragraph shall constitute a waiverofthe rightto withhold payment
+conferred by paragraph (1) ofthis subsection.
+“(©)(1) Ifan invoiceorpayment request is filledout incorrectly or incompletely by a
+contractor, orif there is any otherdefect or impropriety in an invoice orpaymentrequest, the
+owner shall give writtennotice to thecontractorwithin 7 business daysofreceipt ofthe invoice
+orpaymentrequest.Thenotice shall plainly list any deficiencies contained in thecontractor's
+invoice or payment request.
+“(2)Theownershall promptly pay the contractor asrequired by section 3 when a
+revised invoice orpaymentrequest is sentfromthe contractor thatcures all deficiencies listed in
+thenotice required by paragraph (1) ofthis subsection.”.
+(d) Section 5 (D.C. Official Code § 27A-104) is amended by adding a new subsection(e)
+toread as follows:
+“(e) Except as otherwise provided for insection 6, any provision inacontract executed
+afterApril 30, 2027, thatdeems asubcontractor to be in default for suspendingwork when the
+subcontractor has notreceived promptpaymentpursuantto this section, orwhich has the effect
+ofprohibitinga subcontractor from suspending work for aviolationofthis section, is void as
+againstpublic policy.”.
+(e) Section 6 (D.C. Official Code § 27A-105) isamendedto read as follows:
+“Sec. 6. Failure to makepromptpayments to a subcontractor.
+“(a)(1) Except as provided in subsections (b) and(c) ofthis section, acontractor shall
+makepromptpayments to a subcontractor, and a subcontractorshall makepromptpaymentstoa
+lower-tiered subcontractor, as required by section 5.If a contractor fails to make prompt
+
+ROLLED ORIGINAL
+payments to subcontractor, as required by section 5, or asubcontractor failsto makeprompt
+payments to alower-tiered subcontractor, the contractororsubcontractor shall:
+“(A) Pay interestof1.5% permonthorany part ofamonthtothe
+subcontractor onany undisputed amount notpaid on time to the subcontractor; and
+“(B)If the subcontractor prevails in acivil actionto collect interest
+penalties from a contractororanother subcontractor, thesubcontractor shall be awarded itscosts
+and disbursements, includingreasonableattomey’s fees, incurred inbringingthe civil action.
+“(2)(A) Ifa contractoror subcontractor does notmake prompt payments as
+requiredby section 5 to a subcontractor, the subcontractor shall have theright to suspend
+performance ofany work, without penalty, until payment is received accordingto thetermsof
+‘the contract; provided, that asubcontractor may only suspend performance for non-payment if:
+“(i)The subcontractor provides thecontractororthe subcontractor
+awritten stop-work notice statingthatat least30 calendardays have passed since theend ofthe
+billing period for which payment has not been receivedand failureto make the payment in 10
+calendardays may result in the subcontractor suspendingperformance.
+“(ii)Atthe sametimethe subcontractor provides the stop-work
+notice tothe contractor orthe subcontractor pursuant to sub-subparagraph (i)ofthis
+subparagraph, the subcontractor provides copies ofthat stop-work notice to all subcontractors
+with whom the subcontractorhas adirect contractual relationship;
+“(iii)At least 10 calendardays aftersendingthe written stop-work
+notice requiredpursuant to sub-subparagraph (i) ofthis subparagraph, the subcontractor provides
+thecontractoror the subcontractor written notice statingthatthe subcontractor issuspending
+performanceuntil payment is received; and
+“(iv)Atthe same time the subcontractorprovides written notice to
+thecontractor orthe subcontractor pursuant to sub-subparagraph (iii)ofthis subparagraph, the
+subcontractor shallprovidecopies ofthat written notice to all subcontractors with whom the
+subcontractor has a direct contractual relationship.
+“(B)If the notice provisionsof subparagraph (A)ofthis paragraph are
+satisfied, the subcontractoror the subcontractor’s surety shall not be liable for delay ordamage
+thattheowner, the contractor, orasubcontractor may suffer as aresultofthe subcontractor
+suspendingperformance.
+*(C) Upon resolution oftheclaim in the stopwork notice, the
+subcontractor shall give written notice ofthe resolutionto all subcontractors with whomthe
+subcontractor has adirect contractual relationship.
+*(b)(1)Acontractor orsubcontractor may withhold payment fordeficiency items
+ordisputed amounts accordingto the termsofthe contract. Ifacontractor or subcontractor
+withholdspayment from a subcontractor for a deficiency itemor a disputed amount, theamount
+withheld shall notbe inexcessof:
+“(A) The costsand expenses the contractoror subcontractor reasonably
+expectsto incur in orderto cure the deficiency item; or
+4
+
+ENROLLED ORIGINAL
+“(B) The disputed amount.
+“(2) The contractororsubcontractor shall notify the subcontractor ofthe
+deficiency item inwriting within 14 days after thedate onwhichthe invoice orpayment request
+isreceived. Failure toprovidenotice pursuant to this paragraph shall constitute awaiverofthe
+rightto withhold paymentconferred by paragraph (1)ofthis subsection.
+“(c)(1)Ifan invoice orpaymentrequest is filledoutincorrectly orincompletely by a
+subcontractor, orifthere is anyotherdefect orimpropriety in an invoiceorpayment request, the
+contractoror subcontractor shall givewritten notice to the contractorwithin 7 businessdays of
+receiptof the invoice orpaymentrequest. The notice shall plainly list any deficienciescontained
+in the subcontractor’s invoice or payment request.
+“(2)Thecontractor or subcontractorshall promptly pay the subcontractor as
+required by section 5 when arevised invoice orpaymentrequest is sent from the subcontractor
+that curesall deficiencies listed in the notice required by paragraph (1)ofthis subsection.”.
+Sec. 3. Fiscal impact statement.
+The Council adoptsthe fiscal impact statementin the committee report as the fiscal
+impact statementrequiredby section 4aofthe General Legislative ProceduresActof1975,
+approved October 16, 2006 (120 Stat. 2038; D.C. Official Cod§e 1-301.47a).
+Sec. 4. Effective date.
+This act shall takeeffect following approval by the Mayor (or in the eventofveto by the
+Mayor, action by the Council to override the veto) and a30-day period ofcongressional review
+
+ENROLLED ORIGINAL.
+as provided in 602(c)(1)ofthe District ofColumbia Home RuleAct, approved December24,
+1973 (87 Stat. 813; D.C. Official Code § 1-206.02(c)()).
+Council ofthe District ofColumbia
+Mayoi
+Distridt ofColumbia
+APPROVED
+DECEMBER 7, 2026
+
+COUNCIL OF THE DISTRICTOFCOLUMBIA
+WASHINGTON, DC, 20004
+Docket No, 826.0254
+[XJITEMONCONSENTCALENDAR
+(XTACTION FirstReading,CC
+Uxivore pare: October20, 2025
+[x]voicevore ‘Approved
+RECORDEDVOTEON REQUEST
+ABSENT
+[ JROLLCALLVOTE~Result
+[GouneiMember [Aye [Nay|NV [AB [Ree|Counci Member [Aye [Nay [NV [AB [Rec [CouncilMember Aye [Nay|NV. [AB
+ChaitmanMendelson] X Henderson x R.White x
+|Alen x LewisGeorge | x Siverman
+Bond s x Nadeau x T. White x
+Felger x Parker x
+Frumin x Pinto x
+X- IndicateVote ‘AB~Absent NV.Present, NotVoting Rec-Recused
+CERTIFICATION RECORD
+Fetatvtothe Bouncl
+DocketNo.826-0254
+[DX]ITEMONCONSENTCALENDAR
+[XTACTION FinalReading,CC
+[xqvoTeDATE November10,2026
+[XJVOICEVOTE ‘Approved
+RECORDEDVOTEONREQUEST
+ABSENT
+[ ]ROLLCALLVOTE~Resut
+CounciMember [Aye [Nay|NV [AB [Ree|Counciember [Aye [Nay |W [AB [Reo[| Councwerber [Aye [Ney] NV [AB [Ree
+ChairmanMendelson) x Henderson |x Pinto x
+‘Alen x Hote x Siverman
+Bonds x LewisGeorge |X Wie x
+Flier x Nadeau x
+Frain x Parker x
+X-indicate Vote AB ~Absent NV-Prosent, Not Voting Rec-Recused
+CERTIFICATION RECORD
+W926
+Secretary oteCoun
+Date

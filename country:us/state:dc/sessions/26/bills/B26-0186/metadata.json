@@ -148,7 +148,7 @@
       }
     },
     {
-      "description": "Roundtable on B26-0186",
+      "description": "Roundtable on B26-0186 View Roundtable Record",
       "date": "2025-05-14T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
@@ -239,6 +239,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Roundtable on B26-0186 View Roundtable Record",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/57412/Hearing_Record/B26-0186-Hearing_Record3.pdf?Id=251465",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "citations": [],
@@ -260,7 +271,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:54:08Z",
+    "logs_latest_update": "2026-12-09T19:19:42Z",
     "text_extraction_latest_update": "2026-07-21T21:33:15.171060Z"
   }
 }

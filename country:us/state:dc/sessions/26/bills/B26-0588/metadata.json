@@ -149,6 +149,29 @@
       "_processing": {
         "log_file_created": "2026-11-27T20:47:00Z"
       }
+    },
+    {
+      "description": "Signed by the Mayor and Enacted with Act Number A26-0486",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law",
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T19:19:43Z"
+      }
+    },
+    {
+      "description": "Returned from Mayor",
+      "date": "2026-12-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T19:19:43Z"
+      }
     }
   ],
   "sponsorships": [
@@ -190,6 +213,17 @@
       "links": [
         {
           "url": "https://lims.dccouncil.gov/downloads/LIMS/61161/Meeting2/Enrollment/B26-0588-Enrollment1.pdf?Id=250540",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Signed Act",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/61161/Signed_Act/B26-0588-Signed_Act.pdf?Id=251457",
           "media_type": "application/pdf"
         }
       ],
@@ -251,7 +285,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:47:00Z",
+    "logs_latest_update": "2026-12-09T19:19:43Z",
     "text_extraction_latest_update": "2026-11-27T20:50:11.105153Z"
   }
 }

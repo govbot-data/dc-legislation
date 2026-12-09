@@ -75,6 +75,29 @@
       "_processing": {
         "log_file_created": "2026-11-27T21:38:41Z"
       }
+    },
+    {
+      "description": "Signed by the Mayor and Enacted with Act Number A26-0494, Expires on Mar 07, 2027",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law",
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T19:19:42Z"
+      }
+    },
+    {
+      "description": "Returned from Mayor",
+      "date": "2026-12-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T19:19:42Z"
+      }
     }
   ],
   "sponsorships": [
@@ -144,7 +167,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:38:41Z",
+    "logs_latest_update": "2026-12-09T19:19:42Z",
     "text_extraction_latest_update": "2026-11-27T21:40:55.121601Z"
   }
 }

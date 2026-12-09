@@ -73,6 +73,29 @@
       "_processing": {
         "log_file_created": "2026-11-27T21:38:41Z"
       }
+    },
+    {
+      "description": "Signed by the Mayor and Enacted with Act Number A26-0493",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "became-law",
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T19:19:43Z"
+      }
+    },
+    {
+      "description": "Returned from Mayor",
+      "date": "2026-12-08T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-09T19:19:43Z"
+      }
     }
   ],
   "sponsorships": [
@@ -119,6 +142,17 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Signed Act",
+      "links": [
+        {
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/62731/Signed_Act/B26-0864-Signed_Act.pdf?Id=251464",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [],
@@ -141,7 +175,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T21:38:41Z",
+    "logs_latest_update": "2026-12-09T19:19:43Z",
     "text_extraction_latest_update": "2026-11-27T21:45:15.240454Z"
   }
 }

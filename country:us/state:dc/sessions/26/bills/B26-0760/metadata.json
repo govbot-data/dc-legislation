@@ -108,11 +108,10 @@
       }
     },
     {
-      "description": "Transmitted to Congress, Projected Law Date is Dec 09, 2026",
+      "description": "Transmitted to Congress",
       "date": "2026-10-26T04:00:00+00:00",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [
-        "became-law",
         "receipt"
       ],
       "related_entities": [],
@@ -128,6 +127,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-11-27T21:38:41Z"
+      }
+    },
+    {
+      "description": "Law Number L26-0206 Effective from Dec 09, 2026, Expires on Jul 22, 2027",
+      "date": "2026-12-09T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:00:46Z"
       }
     }
   ],
@@ -212,7 +223,9 @@
       "note": ""
     }
   ],
-  "extras": {},
+  "extras": {
+    "lawNumber": "L26-0206"
+  },
   "jurisdiction": {
     "id": "ocd-jurisdiction/country:us/district:dc/government",
     "name": "District of Columbia",
@@ -220,7 +233,7 @@
     "division_id": "ocd-division/country:us/district:dc"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-08T16:52:34Z",
+    "logs_latest_update": "2026-12-10T21:00:46Z",
     "text_extraction_latest_update": "2026-12-08T16:53:51.830767Z"
   }
 }

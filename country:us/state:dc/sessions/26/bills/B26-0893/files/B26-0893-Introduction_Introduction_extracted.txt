@@ -1,0 +1,406 @@
+Title: 
+Official Title: 
+Source: versions - Introduction
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1 ________________________
+2 Councilmember Brooke Pinto
+3
+4
+5 A BILL
+6
+7 _________________
+8
+9
+10 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+11
+12 _________________
+13
+14
+15 To amend, on an emergency basis, the Domestic Violence Hotline Establishment Act of 2013 to
+16 add economic abuse to the definition of domestic violence; to amend Title 16 of the
+17 District of Columbia Official Code to change the automatic sealing of criminal records
+18 ten years date from the date of the conviction, to define firearm relinquishment in the
+19 case of a violation of civil protection order, to require relinquishment within 48 hours
+20 after service of process, to provide that a person relinquishing a firearm shall not be
+21 guilty of certain offenses, to authorize the Office of the Attorney General to issue
+22 subpoenas for the production of documents necessary to determine criminal contempt in
+23 certain situations; to amend the Criminalization of Non-Consensual Pornography Act of
+24 2014 to make the knowing distribution or disclosure of a false sexual image of an
+25 identifiable individual a misdemeanor when done without consent and with intent to
+26 harm, harass, degrade, sexually gratify, or obtain financial gain and a first-degree felony
+27 in certain situations, and to provide that a person shall not be guilty of unlawful
+28 distribution of false sexual images if the person is a licensee under, and engaged in
+29 activities regulated pursuant to, the Communications Act of 1934; to amend Title 23 of
+30 the District of Columbia Official Code to provide authority to detain offenders who are
+31 unlawfully present in or on private dwelling and commit certain offenses, to provide
+32 authority to detain offenders who threaten to kidnap or injure an intimate partner or
+33 damage his or her property, to establish the lethality factors a judicial officer shall
+34 consider for pretrial detention as applied exclusively to when a person is charged with the
+35 commission of an intrafamily offense or violation of a civil protection order, to establish
+36 a rebuttable presumption of detention for certain offenders who, while subject to certain
+37 protection orders, commits certain additional offenses related to the same intimate partner
+38 who requested the protection order, to repeal the sunset date for authority to detain
+39 certain violent offenders pretrial; and to amend the Freedom of Information Act of 1976
+40 to expand an exemption related to body-worn camera footage.
+41
+42 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+43 act may be cited as the “Supporting Survivors of Omnibus Emergency Amendment Act of
+44 2026”.
+1
+
+45 TITLE I. DEFINING ECONOMIC AND FINANCIAL ABUSE AND
+46 PROTECTING CHILDREN FROM ABUSE AND NEGLECT
+47 Sec. 101. Section 3032 of the Domestic Violence Hotline Establishment Act of 2013,
+48 effective December 24, 2013 (D.C. Law 20-61; D.C. Official Code § 4-551), is amended as
+49 follows:
+50 (a) Paragraph (1) is amended to read as follows:
+51 “(1)(A) “Domestic violence” means a pattern of abusive behavior in any
+52 relationship that is used by one partner to gain or maintain power and control over another
+53 intimate partner, dating partner, or family member.
+54 “(B) The term “domestic violence” includes:
+55 “(i) Physical, sexual, emotional, economic, or psychological
+56 actions or threats of actions that influence another person, including any behaviors that
+57 intimidate, manipulate, humiliate, isolate, frighten, terrorize, coerce, threaten, blame, hurt, injure,
+58 or wound someone; and
+59 “(ii) Economic abuse.”.
+60 (b) New paragraphs (3A) and (3B) are added to read as follows:
+61 “(3A) “Economic abuse” means the use of or threats of the use of force, fraud, or
+62 manipulation to coerce, impair, restrict, sabotage, interfere with or unreasonably control an
+63 individual’s ability to acquire, use, or maintain economic resources to which they are entitled,
+64 including by:
+65 “(A) Exerting undue influence or control over an individual’s financial
+66 and economic behavior or decisions, including by:
+2
+
+67 “(i) Withholding or restricting an individual’s access to, or
+68 acquisition of, money, assets, credit, or financial information without their effective consent;
+69 “(ii) Forcing default on joint or other financial obligations;
+70 “(iii) Exploiting powers of attorney, guardianship, or
+71 conservatorship;
+72 “(iv) Failing or neglecting to act in the best interests of a person to
+73 whom one has a fiduciary duty; or
+74 “(v) Threatening to expose a persons’ suspected citizenship or
+75 immigration status or the suspected citizenship or immigration status of a person’s family
+76 member to a federal, state, or local agency;
+77 “(B) Unfairly using the personal identifying information of another
+78 individual for one’s own advantage to obtain credit, a good, a service or anything of value in the
+79 name of that individual without their effective consent;
+80 “(C) Interfering with the individual’s ability to attend school
+81 or employment; or
+82 “(D) Withholding from an individual physical resources such as food,
+83 clothing, shelter, medications or services necessary to maintain the individual’s physical or
+84 mental health.
+85 “(3B) "Effective consent” means consent given by a person legally authorized to
+86 act on behalf of the person from whom consent is required and is not:
+87 “(A) Induced by force, threat, fraud, or coercion; or
+3
+
+88 “(B) Given by a person who by reason of youth, mental illness,
+89 or intellectual or developmental disability is known by the actor to be unable to make reasonable
+90 decisions.”.
+91 Sec. 102. Section 16-901 of the District of Columbia Official Code is amended by adding
+92 a new paragraph (4A) to read as follows:
+93 “(4A) “Financial abuse” means economic abuse, as that term is defined in section
+94 3032 of the Domestic Violence Hotline Establishment Act of 2013, effective December 24, 2013
+95 (D.C. Law 20-61; D.C. Official Code § 4-551).”.
+96 TITLE II. SECOND CHANCE SEALING FIX, IMPROVING GUN
+97 RELINQUISHMENT, AND GRANTING THE OFFICE OF ATTORNEY GENERAL
+98 SUPOENA POWERS FOR CRIMINAL CONTEMPT
+99 Sec. 201. Title 16 of the District of Columbia Official Code is amended as follows:
+100 (a) Section 16-805(a)(2) of the District of Columbia Official Code is amended by striking
+101 the phrase “since completion of the sentence” and inserting the phrase “since the date of the
+102 conviction” in its place.
+103 (b) Section 16-1001 is amended by adding new paragraph (12A) to read as follows:
+104 “(12A) “Relinquish” means to surrender all firearms and ammunition in the
+105 respondent’s possession or control to law enforcement or a licensed gun dealer.”.
+106 (c) Section 16-1004 is amended as follows:
+107 (1) The section heading is amended to read as follows:
+108 “§ 16–1004. Petition; temporary protection order; firearm relinquishment.”.
+109 (2) A new subsection (h-1) is added to read as follows:
+110 “(h-1)(1) If an order to relinquish under this subchapter is served by a law enforcement
+4
+
+111 officer, the firearms and ammunition shall be surrendered to that law enforcement officer at the
+112 time of service of the order if the firearms or ammunition are in the respondent’s possession or
+113 are immediately accessible at the time of service.
+114 “(2)(A) In all other cases, the respondent shall surrender all firearms and
+115 ammunition within 48 hours after the time of service of an order to relinquish under this
+116 subchapter; except, that, if the respondent is served while incarcerated, the respondent shall
+117 surrender all firearms and ammunition within 48 hours after release from incarceration.
+118 “(B) When surrendering firearms and ammunition under this paragraph,
+119 the respondent shall transport the firearms and ammunition, in accordance with § 22-4504.02, to:
+120 “(i) Any police district, police station, or central police
+121 headquarters; or
+122 “(ii) The business premises of a licensed gun dealer.
+123 “(3) If a respondent peaceably relinquishes any firearms or ammunition pursuant
+124 to an order issued under this subchapter, such relinquishment shall preclude the arrest and
+125 prosecution of the respondent for violating, with respect to the firearms or ammunition
+126 surrendered, only:
+127 “(A) § 7-2502.01;
+128 “(B) § 7-2506.01;
+129 “(C) §§ 22-4503 and 22-4504(a) and (a-1); and
+130 “(D) § 22-4504.02, only to the extent that the violation arises
+131 solely from the transportation of an unregistered firearm or ammunition for relinquishment
+132 pursuant to an order issued under this subchapter.
+133 “(4) The relinquishment of any firearm or ammunition pursuant to this subchapter
+5
+
+134 shall not constitute a voluntary surrender for the purposes of § 7-2507.05.”.
+135 (d) Section 16-1005 is amended as follows:
+136 (1) Subsection (c)(10) is amended by striking the phrase “relinquish possession of
+137 any firearms or ammunition” and inserting the phrase “relinquish possession of any firearms or
+138 ammunition, in accordance with § 16-1004(h-1),” in its place.
+139 (2) A new subsection (j) is added to read as follows:
+140 “(j) Upon petitioner filing a verified motion for criminal contempt, the Office of the
+141 Attorney General may issue subpoenas, pursuant to § 1-301.88c, for the production of documents
+142 necessary to determine whether to proceed with contempt charges stemming from the alleged
+143 violations. Any subpoena for records from a company or application providing telephone,
+144 computer, internet, or electronic communication service must be limited to the subscriber’s,
+145 customer’s, or end user’s:
+146 “(1) Names (including subscriber names, usernames, and screen names);
+147 “(2) Addresses (including mailing addresses, residential addresses, business
+148 addresses, and e-mail addresses);
+149 “(3) Local and long-distance telephone connection records, call detail logs, toll
+150 logs, and text detail logs;
+151 “(4) Records of session times and durations, and the temporarily assigned network
+152 addresses (such as IP addresses) associated with those sessions;
+153 “(5) Length of service (including start date) and types of service utilized;
+154 “(6) Telephone or instrument numbers (including MAC addresses, Electronic
+155 Serial Numbers (“ESN”), Mobile Electronic Identity Numbers (“MEIN”), Mobile Equipment
+156 Identifier (“MEID”), Mobile Identification Numbers (“MIN”), Subscriber Identity Modules
+6
+
+157 (“SIM”), MSISDN, International Mobile Subscriber Identifiers (“IMSI”), or International Mobile
+158 Station Equipment Identities (“IMEI”));
+159 “(7) Other subscriber numbers or identities (including registration IP addresses);
+160 “(8) Means and source of payment for such service (including any credit card or
+161 bank account number) and billing records; and
+162 “(9) Any documents explaining how to read the records including application of
+163 time zones.”.
+164 TITLE III. COMBATTING THE DISSEMINATION OF NON-CONSENSUAL
+165 SEXUAL IMAGES GENERATED BY TECHNOLOGY
+166 Sec. 301. The Criminalization of Non-Consensual Pornography Act of 2014, effective
+167 May 7, 2015 (D.C. Law 20-275; D.C. Official Code § 22-3051 et seq.), is amended as follows:
+168 (a) Section 2 (D.C. Official Code § 22-3051) is amended by adding new paragraphs (1A)
+169 and (1B) to read as follows:
+170 “(1A) “Distribute” means granting another person the ability to exercise dominion
+171 control over the image.
+172 “(1B) “False sexual image” means a sexual image or audio recording created or
+173 altered through the use of digital technology that is so realistic a reasonable person would believe
+174 depicts speech or conduct of the person depicted and the production of which was substantially
+175 dependent upon technical means, rather than the ability of another person to physically or
+176 verbally impersonate such individual.”.
+177 (b) A new section 5a is added to read as follows:
+178 “Sec. 5a. Unlawful distribution of false sexual imagery.
+179 “(a)(1) First-degree unlawful distribution of false sexual imagery — It shall be unlawful
+7
+
+180 in the District of Columbia for a person to knowingly distribute or disclose one or more false
+181 sexual images of another identified or identifiable person when, in addition to satisfying the
+182 elements described in subsection (b)(1) of this section, the person commits the violation:
+183 “(A) Within 5 years of one or more prior convictions of unlawful
+184 distribution of false sexual imagery under this section; or
+185 “(B) Is reckless as to the fact that the person depicted is:
+186 “(i) Under 16 years of age and the defendant is at least 4 years
+187 older than the person depicted; or
+188 “(ii) Under 18 years of age and the defendant is at least 4 years
+189 older than the complainant and in a position of trust with or authority over the person depicted.
+190 “(2) A person who violates this subsection shall be guilty of a felony and, upon
+191 conviction, shall be fined no more than the amount set forth in section 101 of the Criminal Fine
+192 Proportionality Amendment Act of 2012, effective June 11, 2013 (D.C. Law 19-317; D.C.
+193 Official Code § 22-3571.01), or incarcerated for no more than 2 years, or both.
+194 “(b)(1) Second-degree unlawful distribution of false sexual imagery — It shall be
+195 unlawful in the District of Columbia for a person to knowingly distribute or disclose one or more
+196 false sexual images of another identified or identifiable person when:
+197 “(A) It is to a person other than the person depicted, including making the
+198 image accessible on the internet to a person other than the person being depicted;
+199 “(B) The person depicted did not consent to the disclosure or distribution
+200 of the false sexual image; and
+201 “(C) The person discloses or distributed the false sexual image with the
+202 intent to:
+8
+
+203 “(i) Alarm, sexually abuse, humiliate, harass, or degrade the person
+204 depicted;
+205 “(ii) Sexually arouse or gratify a person; or
+206 “(iii) Receive financial gain as a result of the distribution or
+207 display.
+208 “(2) A person who violates this subsection shall be guilty of a misdemeanor and,
+209 upon conviction, shall be fined no more than the amount set forth in section 101 of the Criminal
+210 Fine Proportionality Amendment Act of 2012, effective June 11, 2013 (D.C. Law 19-317; D.C.
+211 Official Code § 22- 3571.01), or incarcerated for no more than 180 days, or both.”.
+212 (c) Section 6 (D.C. Official Code § 22-3055) is amended by adding a new subsection (c)
+213 to read as follows:
+214 “(c) A person shall not be guilty of unlawful distribution of false sexual imagery under
+215 section 5a if the person is a licensee, as that term is fined in section 3 of the Communications Act
+216 of 1934, approved June 19, 1934 (48 Stat. 1065; 47 U.S.C. § 153), and engaged in activities
+217 regulated pursuant to the Communications Act of 1934, approved June 19, 1934 (48 Stat. 1064;
+218 47 U.S.C. § 151 et seq.).”.
+219 (d) Section 7 (D.C. Official Code § 22-3056) is amended by striking the phrase “or 5 if”
+220 and inserting the phrase “5, or 5a if” in its place.
+221 (e) Section 8 (D.C. Official Code § 22-3057) is amended by striking the phrase “or 5
+222 shall” and inserting the phrase “5, or 5a shall” in its place.
+223 Sec. 302. Section 2(6) of the Victims of Violent Crime Compensation Act of 1996,
+224 effective April 9, 1997 (D.C. Law 11-243; D.C. Official Code § 4-501(6)), is amended as
+225 follows:
+9
+
+226 (a) Subparagraph (FFF) is amended by striking the phrase “; and” and inserting a
+227 semicolon in its place.
+228 (b) Subparagraph (GGG) is amended by striking the period and inserting the phrase “;
+229 and” in its place.
+230 (c) New subparagraphs (HHH), (III), (JJJ), and (KKK) are added to read as follows:
+231 “(HHH) First-degree unlawful publication, as described in section 4 of the
+232 Criminalization of Non-Consensual Pornography Act of 2014, effective May 7, 2015 (D.C. Law
+233 20-275; D.C. Official Code § 22-3053);
+234 “(III) Second-degree unlawful publication, as described in section 5 of the
+235 Criminalization of Non-Consensual Pornography Act of 2014, effective May 7, 2015 (D.C. Law
+236 20-275; D.C. Official Code § 22-3054);
+237 “(JJJ) First-degree unlawful distribution of false sexual imagery, as
+238 described in section 5 of the Criminalization of Non-Consensual Pornography Act of 2014, as
+239 approved by the Committee on Judiciary and Public Safety on November 23, 2026 (Committee
+240 print of Bill 26-835); and
+241 “(KKK) Second-degree unlawful distribution of false sexual imagery, as
+242 described in section 5 of the Criminalization of Non-Consensual Pornography Act of 2014, as
+243 approved by the Committee on Judiciary and Public Safety on November 23, 2026 (Committee
+244 print of Bill 26-835).”.
+245 Sec. 303. Section 2(5) of the District of Columbia Protection of Minors Act of 1982,
+246 effective March 9, 1983 (D.C. Law 4-173; D.C. Official Code § 22-3101(5)), is amended as
+247 follows:
+10
+
+248 (a) Subparagraph (D) is amended by striking the phrase “; or” and inserting a semicolon
+249 in its place.
+250 (b) Subparagraph (E) is amended by striking the period and inserting the phrase “; or” in
+251 its place.
+252 (c) A new subparagraph (F) is added to read as follows:
+253 “(F) Actual or simulated non-penetrative sexual contact between the
+254 unclothed genitals of two individuals.”.
+255 TITLE IV. COURT CONSIDERATION OF LETHALITY FACTORS,
+256 UNLAWFUL ENTRY, FELONY THREATS AGAINST INTIMATE PARTNERS, AND
+257 REBUTTABLE PRESUMPTION FOR RELEASE-REVOCATION FOR CERTAIN
+258 OFFENSES AGAINST INTIMATE PARTNERS
+259 Sec. 401. Title 23 of the District of Columbia Official Code is amended as follows:
+260 (a) Section 23-1322 is amended as follows:
+261 (1) Subsection (b)(1) is amended as follows:
+262 (A) Subparagraph (C) is amended by striking the phrase “; or” and
+263 inserting a semicolon in its place.
+264 (B) Subparagraph (D) is amended by striking the period and inserting a
+265 semicolon in its place.
+266 (C) New subparagraphs (E) and (F) are added to read as follows:
+267 “(E) The person, while unlawfully present in or on the private dwelling or
+268 part of such dwelling, committing, against the lawful resident of the private dwelling, an assault
+269 pursuant to § 22-404, stalking pursuant to § 22-3133, or threats to do bodily harm pursuant to §
+11
+
+270 22-407 and there is a serious risk that the person will threaten, injure, or intimidate, or attempt to
+271 threaten, injure, or intimidate the lawful resident of the private dwelling; or
+272 “(F) Threatening to kidnap or injure an intimate partner, as that term is
+273 defined in §16-1001, or physically damage the intimate partner’s property under § 22-1810 while
+274 being subject to a current, and having been served with, a non-expired temporary protection
+275 order or civil protection order, anti-stalking order, stay away order, no contact order, or any valid
+276 foreign protection order, as that term is defined in § 16-1041(2), for which the intimate partner
+277 requested the order, and there is a serious risk that the person will threaten, injure, or intimidate,
+278 or attempt to threaten, injure, or intimidate the intimate partner.”.
+279 (2) A new paragraph (3) is added to read as follows:
+280 “(3) When a person charged with the commission of any intrafamily offense or a
+281 violation of a civil protection order or anti-stalking order appears before the court, the judicial
+282 officer shall, in determining whether any condition or combination of conditions of release will
+283 reasonably assure the appearance of the person as required and the safety of any other person and
+284 the community, take into account information available concerning the following:
+285 “(A) Whether the person charged, at the time of the alleged offense, was
+286 subject to the terms of a protection order or previously was convicted of or pleaded guilty to an
+287 intrafamily offense or a violation of a protection order, or any substantially similar offense under
+288 the laws of any other jurisdiction; and
+289 “(B) In determining an order for pretrial detention or conditions of release
+290 under this section, the judicial officer shall consider all of the following information as available
+291 to the court, in addition to any other circumstances considered by the court:
+292 “(i) Whether the judicial officer finds there is probable cause to
+12
+
+293 believe that the person committed domestic violence, intrafamily offense, or other violent
+294 crimes;
+295 “(ii) Whether the judicial officer finds there is probable cause to
+296 believe that the person has a history of prior convictions for violating the orders of any court or
+297 governmental entity;
+298 “(iii) Whether the judicial officer finds there is probable cause to
+299 believe that the person is a threat to the physical safety of any other person;
+300 “(iv) Whether the judicial officer finds there is probable cause to
+301 believe that the person has access to dangerous weapons or a history of using dangerous
+302 weapons;
+303 “(v) Whether the judicial officer finds there is probable cause to
+304 believe that the person has a history of abusing alcohol or any controlled substance;
+305 “(vi) The severity and duration of the alleged history of violence,
+306 to the extent the judicial officer finds there is probable cause to substantiate, and whether the
+307 alleged violence included serious physical injury, sexual assault, strangulation, abuse during the
+308 alleged victim's pregnancy, abuse of pets, or forcible entry to gain access to the alleged victim;
+309 “(vii) Whether the judicial officer finds there is probable cause to
+310 believe that a termination of the relationship or the initiation of a divorce proceeding between the
+311 person and the alleged victim has recently occurred or is pending;
+312 “(viii) Whether the judicial officer finds there is probable cause to
+313 believe that the person has exhibited obsessive or controlling behaviors toward the alleged
+314 victim, including stalking, surveillance, or isolation of the alleged victim; and
+315 “(ix) Any information contained in the complaint and any police
+13
+
+316 reports, affidavits, or other documents accompanying the complaint.”.
+317 (b) Section 23-1329(b)(2) is amended to read as follows:
+318 “(2) There shall arise a rebuttable presumption that no condition or combination
+319 of conditions will assure the safety of any other person or the community if there is probable
+320 cause to believe that, while on release, the person:
+321 “(A) Committed a dangerous or violent crime, as defined by § 23-1331;”
+322 “(B) While being subject to a current, and having been served with, a non-
+323 expired temporary protection order or civil protection order, anti-stalking order, stay away order,
+324 no contact order, or any valid foreign protection order, as that term is defined in § 16-1041(2),
+325 for which the intimate partner requested the order, committed one of the following offenses
+326 against the same intimate partner, as that term is defined in § 16-1001(6A), while on release for
+327 a crime of violence or dangerous crime against the same intimate partner:
+328 “(i) A threat to kidnap or injure or physically damage the property
+329 of any person under § 22-1810;
+330 “(ii) A threat to do bodily harm pursuant to § 22-407;
+331 “(iii) Stalking pursuant to § 22-3133; or
+332 “(iv) Assault pursuant to § 22-404; or
+333 “(C) Committed an offense under the laws of any other jurisdiction
+334 substantially similar to an offense described in subparagraph (A) or (B) of this paragraph.”.
+335 TITLE V. PERMANENT CODIFICATION OF SECURE DC TRIAL
+336 PROVISIONS
+337 Sec. 501. The Secure DC Omnibus Amendment Act of 2024, effective June 8, 2024
+338 (D.C. Law 25-175; 71 DCR 2732), is amended as follows:
+14
+
+339 (a) Section 18(c)(2) is repealed.
+340 (b) Section 30(k) is repealed.
+341 TITLE VI. VICTIM PRIVACY.
+342 Sec. 601. Section 204(a)(2A)(B) of the Freedom of Information Act of 1976, effective
+343 March 29, 1977 (D.C. Law 1-96; D.C. Official Code § 2-534(a)(2A)(B)), is amended to read as
+344 follows:
+345 “(B) Related to an incident involving domestic violence, as that term is
+346 defined in section 3032(1) of the Domestic Violence Hotline Establishment Act of 2013,
+347 effective December 24, 2013 (D.C. Law 20-61; D.C. Official Code § 4-551(1)), an intrafamily
+348 offense, as that term is defined in D.C. Official Code § 16-1001(8), human trafficking, as that
+349 term is defined in sections 102, 103, or 104 of the Prohibition Against Human Trafficking
+350 Amendment Act of 2010, effective October 23, 2010 (D.C. Law 18-239; D.C. Official Code §
+351 22-1832, 22-1833, or 22-1834), stalking, as that term is defined in section 503 of the Omnibus
+352 Public Safety and Justice Amendment Act of 2009, effective December 10, 2009 (D.C. Law 18-
+353 88; D.C. Official Code § 22-3133), or sexual assault, as that term is defined in D.C. Official
+354 Code § 23-1907(a)(9); except, that a body-worn camera recording shall not be exempt from
+355 disclosure under this subparagraph in cases where the requestor is an alleged victim of the
+356 incident recorded.”.
+357 TITLE VII. FISCAL IMPACT STATEMENT, EFFECTIVE DATE.
+358 Sec. 701. Fiscal impact statement.
+359 The Council adopts the fiscal impact statement of the Budget Director as the fiscal impact
+360 statement required by section 4a of the General Legislative Procedures Act of 1975, approved
+361 October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+15
+
+362 Sec. 702. Effective date.
+363 This act shall take effect following approval by the Mayor (or in the event of veto by the
+364 Mayor, action by the Council to override the veto), and shall remain in effect for no longer than
+365 90 days, as provided for emergency acts of the Council of the District of Columbia in section
+366 412(a) of the District of Columbia Home Rule Act, approved December 24, 1973 (87 Stat. 788;
+367 D.C. Official Code § 1-204.12(a)).
+16

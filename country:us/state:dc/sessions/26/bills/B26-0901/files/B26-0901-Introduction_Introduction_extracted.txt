@@ -1,0 +1,79 @@
+Title: 
+Official Title: 
+Source: versions - Introduction
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+2
+3
+4 Councilmember Brooke Pinto Councilmember Matthew Frumin
+5
+6
+7
+8 A BILL
+9
+10 __________
+11
+12 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+13
+14 _________________
+15
+16 To amend, on an emergency basis, Chapter 8 of Title 47 of the District of Columbia Official Code
+17 to expand the eligibility area for Housing in Downtown tax abatements to support office-
+18 to-residential conversions in the upper Wisconsin Avenue corridor and to change the
+19 definition of “repositioning” to clarify eligibility for Office to Anything tax abatements.
+20
+21 BE IT ENACTED BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+22 act may be cited as the “Vacant Property Conversion Emergency Amendment Act of 2026”.
+23 Sec. 2. Section 47-860.01(2) of the District of Columbia Official Code is amended by
+24 adding a new subparagraph (C-1) to read as follows:
+25 “(C-1) The geographic area beginning at the intersection of Western Avenue NW
+26 and Military Road NW, continuing east along Military Road NW to 42nd Street NW; continuing
+27 south along 42nd Street NW to Fessenden Street NW; continuing east along Fessenden Street NW
+28 to 41st Street NW; continuing south along 41st Street NW to Chesapeake Street NW; continuing
+29 east along Chesapeake Street NW to 40th Street NW; continuing south along 40th Street NW to
+30 Albemarle Street NW; continuing east along Albemarle Street NW to 39th Street NW; continuing
+31 south along 39th Street NW to Warren Street NW; continuing east along Warren Street NW to
+32 38th Street NW; continuing south along 38th Street NW to Van Ness Street NW; continuing west
+33 along Van Ness Street NW to 41st Street NW; continuing north along 41st Street NW to Nebraska
+1
+
+34 Avenue NW; continuing northeast along Nebraska Avenue NW to Warren Street NW; continuing
+35 west along Warren Street NW to 42nd Street NW; continuing north along 42nd Street NW to
+36 Chesapeake Street NW; continuing west along Chesapeake Street NW to River Road NW;
+37 continuing northwest along River Road NW to 44th Street NW; continuing north along 44th Street
+38 NW to Harrison Street NW; continuing west along Harrison Street NW to 45th Street NW;
+39 continuing north along 45th Street NW to Western Avenue NW; and thence continuing northeast
+40 along Western Avenue NW to Military Road NW;”.
+41 Sec. 3. Section 47-870(3)(A) of the District of Columbia Official Code is amended to read
+42 as follows:
+43 “(3)(A) “Repositioning” means a construction, reconstruction, alteration, or
+44 renovation to a property:
+45 “(I) With a minimum of 50,000 square feet; or
+46 “(II) That yields a minimum of 50,000 square feet; and
+47 “(ii) That results in:
+48 “(I) The conversion of the property from a primarily non-residential
+49 use to a new use that is not residential;
+50 “(II) An upgrade in at least 50,000 square feet of office space to
+51 class A or higher from a class below class A; or
+52 “(III) The redevelopment of a non-residential property that has
+53 remained unoccupied for at least one year, other than a conversion of property to or from a
+54 primarily residential use.”.
+55 Sec. 4. Fiscal impact statement.
+2
+
+56 The Council adopts the fiscal impact statement of the Budget Director as the fiscal impact
+57 statement required by section 4a of the General Legislative Procedures Act of 1975, approved
+58 October 16, 2006 (120 Stat. 2038; D.C. Official Code § 1-301.47a).
+59 Sec. 5. Effective date.
+60 This act shall take effect following approval by the Mayor (or in the event of veto by the
+61 Mayor, action by the Council to override the veto) and shall remain in effect for no longer than 90
+62 days, as provided for emergency acts of the Council of the District of Columbia in section 412(a)
+63 of the District of Columbia Home Rule Act, approved December 24, 1973 (87 Stat. 788; D.C.
+64 Official Code § 1-204.12(a)).
+3

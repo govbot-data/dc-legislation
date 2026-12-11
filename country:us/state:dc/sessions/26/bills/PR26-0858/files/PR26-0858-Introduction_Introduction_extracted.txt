@@ -1,0 +1,77 @@
+Title: 
+Official Title: 
+Source: versions - Introduction
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+2
+3
+4 Councilmember Brooke Pinto Councilmember Matthew Frumin
+5
+6
+7
+8
+9 A PROPOSED RESOLUTION
+10
+11 _________
+12
+13
+14 IN THE COUNCIL OF THE DISTRICT OF COLUMBIA
+15
+16 __________________
+17
+18
+19 To declare the existence of an emergency with respect to the need to amend Chapter 8 of Title 47
+20 of the District of Columbia Official Code to expand the geographic area in which certain
+21 property redevelopment may be eligible for Tax Abatements for Housing in Downtown
+22 and to change the definition of “repositioning” to expand eligibility for tax abatement made
+23 available for Central Washington Activation Projects.
+24
+25 RESOLVED, BY THE COUNCIL OF THE DISTRICT OF COLUMBIA, That this
+26 resolution may be cited as the “Vacant Property Conversion Emergency Declaration Resolution of
+27 2026”.
+28 Sec. 2. (a) The Housing in Downtown program catalyzes new residential development
+29 downtown by providing a 20-year tax abatement for commercial-to-residential conversions.
+30 Housing in Downtown simultaneously addresses the District’s oversupply of office space and
+31 undersupply of housing by diversifying uses in what was originally a limited eligibility zone. In
+32 the Fiscal Year 2026 Budget Support Act of 2025 (“FY26 BSA”), the District expanded the
+33 definition of that zone to include any “Any other portion of the District with a concentration of
+34 commercial office property and high commercial vacancy rates, as designated by the Mayor.”
+1
+
+35 (b) In coordination with the Office of the Deputy Mayor for Planning and Economic
+36 Development, the Committee on Human Services has identified the upper Wisconsin Avenue
+37 corridor in Ward 3 as a commercial area with higher-than-normal commercial vacancy rates. The
+38 Executive has been working to update the regulations governing Housing in Downtown to include
+39 the Wisconsin Avenue corridor since spring of 2026. The significant delay in this rulemaking has
+40 created a need for emergency legislation to allow projects in this corridor to deliver.
+41 (c) Several fully entitled commercial-to-residential conversions in this area have stalled
+42 and may not deliver without the abatement provided by Housing in Downtown. These projects
+43 would deliver housing to an area in desperate need of additional supply and a ward seeking to do
+44 its part to address the District’s affordable housing crisis. With $16 million unspent in the Fiscal
+45 Year 2027 abatement amount funded by the Council, if the program’s allocation is not used to
+46 support these projects, it is unlikely to be used for others. Emergency Council action is necessary
+47 to ensure this funding achieves its intended purpose of increasing the District’s housing supply by
+48 rightsizing its office supply.
+49 (d) Emergency Council action is also necessary to ensure that funds devoted to the Office
+50 to Anything program achieve their intended purpose of repositioning non-residential space into
+51 new commercial, entertainment, retail, or other non-residential uses. The Central Washington
+52 Activation Projects Temporary Tax Abatement provided through Office to Anything supports
+53 critical redevelopments by providing a 15-year property tax freeze. Unfortunately, when the
+54 Council amended the legislation governing Office to Anything in the Fiscal Year 2027 Budget
+55 Support Act of 2026 (“FY27 BSA”), a new definition of “repositioning” intended to enable several
+56 projects to benefit from the program instead foreclosed those projects’ participation. Emergency
+2
+
+57 Council action will preserve these projects’ ability to participate by clarifying the definition of
+58 “repositioning” in the BSA.
+59 Sec. 3. The Council of the District of Columbia determines that the circumstances
+60 enumerated in section 2 constitute emergency circumstances making it necessary that the Vacant
+61 Property Conversion Emergency Amendment Act of 2026 should be adopted after a single reading.
+62 Sec. 4. This resolution shall take effect immediately.
+3
